@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T00:57:41Z",
+  "generated": "2026-11-29T08:17:35Z",
   "feeds": [
     {
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
@@ -196,28 +196,82 @@
       "ok": true,
       "items": [
         {
-          "title": "'Blank cheque to destroy democracy': Rahul hits out at PM Modi over delimitation",
-          "link": "https://timesofindia.indiatimes.com/india/rahul-calls-delimitation-bill-a-blank-cheque-to-pm-modi-to-destroy-democracy-loot-nation/articleshow/136255274.cms",
-          "date": "29 Nov 2026",
-          "summary": "Rahul Gandhi accused the BJP of attempting to manipulate the electoral landscape by increasing Lok Sabha seats. He argued that this proposed change favors the BJP and undermines democratic processes. Gandhi expressed concerns that the delimitation process woul…"
-        },
-        {
-          "title": "Eisenkot summons Netanyahu for talks, sets 24-hour test for rotation offer",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/if-likud-is-ready-for-genuine-unity-eisenkot-gives-netanyahu-24-hrs-for-coalition-talks-after-pm-proposes-unity-govt/articleshow/136257813.cms",
-          "date": "29 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "DMK, NCP-Sharad back govt; all 3 bills listed on Lok Sabha agenda for Monday",
+          "title": "How delimitation Bill will hand NDA a potent weapon in run-up to state polls",
           "link": "https://timesofindia.indiatimes.com/india/nda-tantalisingly-close-to-mustering-two-thirds-lok-sabha-majority-to-pass-bills/articleshow/136255177.cms",
           "date": "29 Nov 2026",
           "summary": "Lok Sabha has listed three bills aimed at increasing its maximum strength from 550 to 850. Support has come from unlikely sources, including DMK and BRS of Telangana. The opposition appears disorganized, with some factions remaining ambivalent while others exp…"
         },
         {
-          "title": "'Arokara': Karthigai Deepam lit at Thiruparankundram Deepathoon amid tight security",
-          "link": "https://timesofindia.indiatimes.com/city/madurai/deepam-lit-up-thiruparankundram-deepathoon-hill-under-crpf-guard-devotees-erupt-in-celebration/articleshow/136253197.cms",
-          "date": "28 Nov 2026",
-          "summary": "Karthigai Deepam was lit at Deepathoon under the supervision of two retired judges on Saturday evening. The ceremony attracted many devotees, evoking emotional responses as the flame was visible from below. Security was managed by the Central Reserve Police Fo…"
+          "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms",
+          "date": "29 Nov 2026",
+          "summary": ""
+        },
+        {
+          "title": "After months of holding back, Pakistan moves to honour Saudi defence pact",
+          "link": "https://timesofindia.indiatimes.com/world/pakistan/after-months-of-inaction-pakistan-finally-moves-to-honour-saudi-defence-pact/articleshow/136262024.cms",
+          "date": "29 Nov 2026",
+          "summary": ""
+        },
+        {
+          "title": "Delimitation Bill tests INDIA bloc unity; Sonia, Rahul, Kharge lead last-minute push",
+          "link": "https://timesofindia.indiatimes.com/india/sonia-rahul-kharge-to-meet-stalin-to-reverse-dmk-decision-to-support-delimitation-bill/articleshow/136260330.cms",
+          "date": "29 Nov 2026",
+          "summary": ""
+        },
+        {
+          "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
+          "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
+          "date": "29 Nov 2026",
+          "summary": ""
+        },
+        {
+          "title": "How underwater internet cables are helping researchers listen to endangered whales",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/researchers-are-using-underwater-internet-cables-to-save-endangered-whales-as-they-can-eavesdrop-on-multiple-species-including-the-worlds-largest-and-are-also-call-to-action-for-/articleshow/136261128.cms",
+          "date": "29 Nov 2026",
+          "summary": "Researchers are utilizing underwater internet cables to monitor whale calls in real-time for conservation purposes. This innovative method, known as distributed acoustic sensing, has successfully detected calls from various whale species. The recent detection…"
+        },
+        {
+          "title": "Canada ban on religious symbols for some public workers stays; Sikh, Muslim bodies upset",
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/canada-ban-on-religious-symbols-for-some-public-workers-stays/articleshow/136257888.cms",
+          "date": "29 Nov 2026",
+          "summary": "Canadian Supreme Court upheld Quebec Bill 21, which restricts public sector workers from wearing religious symbols. Sikh and Muslim organizations expressed disappointment, stating the ruling forces individuals to choose between faith and employment. The World…"
+        },
+        {
+          "title": "Brazilian zoo celebrates first Spix's macaw chick after rare parrot vanished from the wild",
+          "link": "https://timesofindia.indiatimes.com/science/wildlife/a-rare-blue-parrot-disappeared-from-the-wild-around-2000-a-brazilian-zoo-that-took-in-27-spixs-macaws-in-2023-has-announced-its-first-chick-born-weighing-just-12-4-grams-after-an-assisted-hatch/articleshow/136261329.cms",
+          "date": "29 Nov 2026",
+          "summary": "Hope, a Spix's macaw chick, has hatched at the São Paulo Zoo, symbolizing a major step forward in conservation efforts. This event is critical as the species has been extinct in the wild for 20 years. The zoo's focused investments in breeding facilities and po…"
+        },
+        {
+          "title": "India has world's most vibrant capital market after US, says Jefferies report",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/india-has-worlds-most-vibrant-capital-market-after-us-says-jefferies-report/articleshow/136262065.cms",
+          "date": "29 Nov 2026",
+          "summary": "India's capital market has become increasingly vibrant, now ranked second globally after the United States. This growth has been supported by a relatively closed capital account, protecting local exchanges from foreign outflows. The report suggests that India'…"
+        },
+        {
+          "title": "A sister stuck in Riyadh, a family waiting in India: The human cost of Saudi flight ban",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/a-sister-stuck-in-riyadh-a-family-waiting-in-india-the-human-cost-of-saudi-flight-ban/articleshow/136215848.cms",
+          "date": "27 Nov 2026",
+          "summary": "Due to the intensifying violence in the region, Air India and multiple airlines have decided to suspend all flights to Saudi Arabia until the end of November. This disruption has left many Indian families in turmoil, unable to reunite during critical times of…"
+        },
+        {
+          "title": "‘No entry for pastors’: 5 tribal villages in Chhattisgarh put up boards",
+          "link": "https://timesofindia.indiatimes.com/city/raipur/no-entry-for-pastors-5-tribal-villages-in-chhattisgarh-put-up-boards-trigger-religious-freedom-row/articleshow/136225074.cms",
+          "date": "27 Nov 2026",
+          "summary": "Five tribal villages in Jashpur district, Chhattisgarh, have made headlines by installing boards prohibiting Christian pastors and nuns from entering their territories, a decision endorsed by local leaders to preserve indigenous culture. This controversial act…"
+        },
+        {
+          "title": "Odisha tribal girl returns home with gold medal after completing postgraduate studies",
+          "link": "https://timesofindia.indiatimes.com/life-style/people/a-tribal-girl-who-left-a-remote-odisha-village-to-join-school-in-2009-went-on-to-complete-her-postgraduate-studies-with-a-gold-medal-now-pursuing-a-phd-minati-jhodia-has-returned-home-to-a-heros-welcome/articleshow/136122511.cms",
+          "date": "29 Nov 2026",
+          "summary": "Minati Jhodia, adorned with a gold medal for her postgraduate studies, has triumphantly returned to her village in Odisha. Initially grappling with homesickness, she carved out a new life in Bhubaneswar while studying at the Kalinga Institute of Social Science…"
+        },
+        {
+          "title": "Spanish PhD student traps 7 clouded tiger cats, first to GPS-collar species",
+          "link": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
+          "date": "29 Nov 2026",
+          "summary": "Spanish researcher Amaia Autor became the first to capture and GPS-track wild clouded oncillas in Costa Rica, successfully trapping seven of the elusive 2-kg cats. Her research is providing new information about their movements, habitat preferences and conserv…"
         },
         {
           "title": "As Microsoft offers buyouts to 60,000, staff turns Satya Nadella's words against him",
@@ -226,82 +280,82 @@
           "summary": "As Microsoft offers buyouts to 60,000 employees across India, the US, UK and Canada, a group of its workers is reminding CEO Satya Nadella of his own words. Their open letter quotes his line that \"everyone is a stakeholder in AI,\" and demands a say in how the…"
         },
         {
-          "title": "Iowa explosion: No lead detected in drinking water, environmental tests continue",
-          "link": "https://timesofindia.indiatimes.com/world/us/iowa-blast-epa-finds-no-lead-contamination-in-drinking-water-further-test-results-awaited/articleshow/136257511.cms",
+          "title": "1915 Victorian railway cottage bought for A$65k, restored and listed for A$369k",
+          "link": "https://timesofindia.indiatimes.com/world/us/the-owners-of-a-1915-weatherboard-railway-cottage-in-country-victoria-bought-it-for-65000-in-2020-restored-it-keeping-its-high-ceilings-and-timber-walls-and-have-now-listed-it-for-369000/articleshow/136221578.cms",
           "date": "29 Nov 2026",
-          "summary": "Initial testing by the EPA showed no lead contamination in public drinking water supplies following controlled explosions in Iowa. The explosions involved nearly five tonnes of lead-based explosives at an Army depot, prompting precautionary evacuations. Despit…"
+          "summary": "A charming weatherboard railway cottage in Cohuna, which dates back a century, has undergone a stunning restoration and is now listed for sale. The current owners bought it in August 2020 for just $65,000 and made substantial renovations. With an asking price…"
         },
         {
-          "title": "Suspect extradited from Ivory Coast in alleged Oregon romance scam topping $707k",
-          "link": "https://timesofindia.indiatimes.com/world/us/in-2020-an-oregon-victim-allegedly-sent-over-707000-to-a-dating-site-match-claiming-his-grandson-had-been-kidnapped-and-he-owned-6-million-in-gold-six-years-later-the-suspect-has-been-extradited-from-ivory-coast/articleshow/136219341.cms",
+          "title": "'Are you supporting this man?' Raut targets NCP (SP), shares Shah's old video on Pawar",
+          "link": "https://timesofindia.indiatimes.com/india/are-you-supporting-this-man-raut-targets-ncp-sp-shares-amit-shahs-old-video-on-sharad-pawar/articleshow/136258982.cms",
           "date": "29 Nov 2026",
-          "summary": "A Liberian man accused of cheating an Oregon resident out of $707,000 through a dating-site scam has been extradited from Côte d'Ivoire. He allegedly claimed his grandson had been kidnapped and that he owned $6 million worth of gold."
+          "summary": ""
         },
         {
-          "title": "India’s rain map changing: Dry west gets wetter, parts of east see decline",
-          "link": "https://timesofindia.indiatimes.com/city/bhubaneswar/indias-rain-map-changing-dry-west-gets-wetter-parts-of-east-see-decline/articleshow/136250140.cms",
-          "date": "28 Nov 2026",
-          "summary": "The rainfall landscape in India is changing dramatically, showing that normally dry regions are becoming more saturated while others see a reduction in rainfall. A comprehensive analysis of rainfall data spanning 124 years, from 1901 to 2024, underscores these…"
-        },
-        {
-          "title": "Sonia Gandhi in '80 voter roll when she wasn’t an Indian, Delhi Police informs court",
-          "link": "https://timesofindia.indiatimes.com/india/sonia-gandhi-in-80-voter-roll-when-she-wasnt-an-indian-delhi-police-informs-court/articleshow/136257175.cms",
+          "title": "Road blockades, arson in Bangladesh as Awami League calls nationwide shutdown",
+          "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladeshs-awami-league-calls-two-day-lockdown-amid-tensions-over-sheikh-hasinas-return/articleshow/136261283.cms",
           "date": "29 Nov 2026",
-          "summary": "The Delhi Police has reported to the court regarding Sonia Gandhi's citizenship, revealing that she held Italian nationality until April 30, 1983. This information arises from concerns about her voter registration prior to acquiring Indian citizenship. The inq…"
+          "summary": "Bangladesh's Awami League has begun a two-day nationwide lockdown due to rising political tensions. Authorities are concerned about the planned return of former Prime Minister Sheikh Hasina next month. Major cities are experiencing road blockades and political…"
         },
         {
-          "title": "'World Cups are special, ODIs will be here for a long time': Chris Harris | Exclusive",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/world-cups-are-so-special-odis-will-be-here-for-a-long-time-chris-harris-exclusive/articleshow/136254990.cms",
+          "title": "'My parents came out of India for first time': Jurel after his 88 helps India recover",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/my-parents-came-out-of-india-for-the-first-time-dhruv-jurel-after-his-fighting-88-helps-india-recover-against-new-zealand/articleshow/136261022.cms",
           "date": "29 Nov 2026",
-          "summary": "In this TimesofIndia.com exclusive, Chris Harris shares his insights on how cricket has transformed, particularly in the realms of batting and bowling strategies. He points out the trend towards player specialisation, resulting in a decline in genuine all-roun…"
+          "summary": "Dhruv Jurel’s fighting 88 helped India recover from 117/7 to post 246 against New Zealand in the second Test. His crucial partnerships with the tail reduced India’s deficit to 110 runs. New Zealand ended day three at 133/3, extending their overall lead to 243.…"
         },
         {
-          "title": "Unlicensed Brooklyn tow operator accused of holding cars for up to $30k in fees",
-          "link": "https://timesofindia.indiatimes.com/world/us/brooklyn-prosecutors-say-an-unlicensed-tow-operator-took-damaged-vehicles-from-crash-scenes-and-refused-to-return-them-unless-owners-paid-large-storage-fees-of-up-to-30000/articleshow/136221490.cms",
+          "title": "Man stops EMI to evict estranged wife, his ‘uncle buys house in auction’",
+          "link": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-wife-alleges-husband-let-bank-auction-home-to-evict-her/articleshow/136254175.cms",
           "date": "29 Nov 2026",
-          "summary": "Steven Ventura and State to State Automotive LLC face serious charges of grand larceny and more. Allegedly, they towed cars from accident sites and demanded outrageous storage fees. Many victims reported being forced to pay fees that far surpassed the worth of…"
+          "summary": "An estranged couple is embroiled in a legal battle over a bungalow mortgage in Vadodara. The husband stopped making loan payments, leading to property auction by the bank. The wife claims she was displaced and that the auction involved collusion. A Vadodara se…"
         },
         {
-          "title": "Washington woman's $69.8k tree-cutting award reopened; damages still in dispute",
-          "link": "https://timesofindia.indiatimes.com/world/us/a-washington-woman-won-a-69802-65-default-judgment-after-accusing-her-neighbour-of-cutting-trees-on-their-shared-boundary-years-later-the-damages-were-reopened-and-a-2026-appeal-failed-to-settle-the-amount/articleshow/136243854.cms",
+          "title": "'Feeding off taxpayers' money': CJP's Dipke targets Centre over delimitation Bill",
+          "link": "https://timesofindia.indiatimes.com/india/feeding-off-taxpayers-money-cjps-dipke-targets-centre-over-delimitation-bill/articleshow/136261253.cms",
           "date": "29 Nov 2026",
-          "summary": "A Washington woman secured a $69,802.65 default judgment against her neighbour for cutting trees along their shared property boundary. Years later, the neighbour sought to reduce the amount to zero, but a 2026 appeals court rejected his challenge because his a…"
+          "summary": ""
         },
         {
-          "title": "US labels his company a security threat; 82-year-old Chinese billionaire hits back",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/82-year-old-chinese-billionaire-whose-company-has-been-designated-as-national-security-threat-to-the-us-sent-thanks-message-to-american-government-says-keep-your-nvidia-chips-you-have-helped-us-to-/articleshow/136257440.cms",
+          "title": "After SIR, why CEC Gyanesh Kumar is facing oppn backlash over delimitation Bill",
+          "link": "https://timesofindia.indiatimes.com/india/blank-cheque-to-gyanesh-kumar-why-is-cec-facing-fresh-backlash-on-delimitation-bill-after-sir-row/articleshow/136259526.cms",
           "date": "29 Nov 2026",
-          "summary": "Ren Zhengfei, founder of Huawei, shared insights on how US trade sanctions have propelled China toward greater technological independence. Since the implementation of sanctions in 2019, the company has adapted by fostering a strong domestic ecosystem. With a k…"
+          "summary": ""
         },
         {
-          "title": "Stormy Castle: Welsh 4-bed home built into hillside on 13.5 acres asks £2.5m",
-          "link": "https://timesofindia.indiatimes.com/real-estate/news/a-welsh-property-called-stormy-castle-has-gone-on-sale-for-2-5-million-its-four-bedroom-home-is-built-into-a-hillside-across-13-5-acres-overlooking-the-gower-coast/articleshow/136227491.cms",
+          "title": "Father seeks Mumbai flat where daughter lived for 35 years; Bombay HC comes to aid",
+          "link": "https://timesofindia.indiatimes.com/city/mumbai/40-year-old-mumbai-woman-daughter-from-fathers-1st-marriage-faces-losing-home-she-has-lived-in-for-35-years-with-her-3-daughters-after-her-dad-seeks-flats-possession-through-senior-citizens-tribunal-bombay-hc-steps-in-stays-order/articleshow/136261596.cms",
           "date": "29 Nov 2026",
-          "summary": "Stormy Castle, a stunning award-winning residence in Gower, is officially on the market for £2.5 million. Nestled across 13.55 acres, this magnificent property boasts four spacious bedrooms and five luxurious bathrooms, complemented by ample reception areas. D…"
+          "summary": "A 40-year-old woman secured temporary relief from the Bombay High Court regarding an eviction claim filed by her 69-year-old father. After residing in Uttar Pradesh for over 20 years, he sought possession of their Mumbai flat. The high court halted a tribunal…"
         },
         {
-          "title": "29 years on, Ulfa member gets life term in Sanjay Ghose murder case",
-          "link": "https://timesofindia.indiatimes.com/city/guwahati/29-years-on-ulfa-member-gets-life-term-in-sanjay-ghose-murder-case/articleshow/136249913.cms",
-          "date": "28 Nov 2026",
-          "summary": "Phatik Hatimota was sentenced to life imprisonment by a special CBI court for kidnapping and murdering Sanjay Ghose. Ghose, a social activist, was abducted from Majuli island in July 1997 and killed that same night. The court's verdict follows a lengthy legal…"
-        },
-        {
-          "title": "Texas man says police jailed him 30 days over name mix-up; court dismisses case",
-          "link": "https://timesofindia.indiatimes.com/world/us/texas-man-jailed-for-30-days-due-to-police-mistaken-identity-court-dismisses-his-case/articleshow/136244105.cms",
+          "title": "World Cadet: India's next chess generation shines as Mani, Gumudavelly bag gold",
+          "link": "https://timesofindia.indiatimes.com/sports/chess/indias-next-chess-generation-shines-as-sarbartho-mani-and-nakshatra-gumudavelly-bag-gold-at-world-cadet-championship/articleshow/136259903.cms",
           "date": "29 Nov 2026",
-          "summary": "Kevin Jay Smith was wrongfully arrested after a Beaumont police officer confused him with another person. The officer selected the wrong name while preparing incident reports, leading to an arrest warrant. After 30 days in jail, Smith's wrongful detention was…"
+          "summary": "India enjoyed a successful outing at the FIDE World Cadet Championship 2026 in Batumi, Georgia, with Sarbartho Mani and Nakshatra Gumudavelly winning gold in the Under-10 Open and Girls categories. Divi Bijesh added a bronze in the Under-12 Girls section. AICF…"
         },
         {
-          "title": "Patrick and Brittany Mahomes’ KC Current support struggling families",
-          "link": "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-and-brittany-mahomes-325-million-kc-current-stepped-up-for-struggling-families-with-400-gallons-of-milk-and-fresh-produce/articleshow/136190971.cms",
-          "date": "27 Nov 2026",
-          "summary": "Patrick and Brittany Mahomes' Kansas City Current has extended its impact beyond soccer through community initiatives. In September 2024, the club partnered with Dairy Farmers of America, Harvesters and United Way to distribute 400 gallons of milk and fresh pr…"
+          "title": "25 men attack Dalit wedding procession in Agra over Ambedkar songs",
+          "link": "https://timesofindia.indiatimes.com/city/agra/25-men-attack-dalit-wedding-procession-with-rods-in-agra-over-ambedkar-songs-groom-pulled-off-horse/articleshow/136259615.cms",
+          "date": "29 Nov 2026",
+          "summary": "In a Dalit wedding procession in Agra, a group of men attacked the baraatis after objecting to loud music. The groom, Parimal Singh, was pulled down from his horse and assaulted during the incident. Local villagers hurled casteist slurs at the baraatis, leadin…"
         },
         {
-          "title": "Jason Kelce’s real estate journey: From $680k home to $6 million estate",
-          "link": "https://timesofindia.indiatimes.com/sports/nfl/news/from-a-680000-home-to-a-nearly-6-million-estate-jason-kelces-biggest-investment-is-his-familys-future/articleshow/136189029.cms",
-          "date": "27 Nov 2026",
-          "summary": "Jason and Kylie Kelce's Pennsylvania property expansion reflects their changing family needs as they raise four daughters. What began as a $680,000 home has grown into a nearly $6 million estate through multiple neighbouring property purchases. The couple want…"
+          "title": "Jurel fights, Bumrah ends wicket drought but New Zealand still in driver's seat",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/dhruv-jurel-fights-jasprit-bumrah-ends-wicket-drought-but-new-zealand-still-in-drivers-seat/articleshow/136260418.cms",
+          "date": "29 Nov 2026",
+          "summary": "Dhruv Jurel's fighting 88 helped India claw their way out of trouble, while Jasprit Bumrah finally broke his wicket drought. But New Zealand tightened their grip on the Christchurch Test, extending their lead to 243 runs with seven wickets in hand."
+        },
+        {
+          "title": "Mann Ki Baat episode 140: From cyber fraud to AI, what PM Modi said",
+          "link": "https://timesofindia.indiatimes.com/india/mann-ki-baat-episode-140-from-cyber-fraud-to-ai-what-pm-modi-said/articleshow/136260596.cms",
+          "date": "29 Nov 2026",
+          "summary": ""
+        },
+        {
+          "title": "Indian-origin author Deepak Chopra, wife face nearly $1.8m federal tax lien: Report",
+          "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/indian-origin-wellness-author-deepak-chopra-wife-face-nearly-1-8-million-federal-tax-lien-report/articleshow/136260545.cms",
+          "date": "29 Nov 2026",
+          "summary": "Wellness author Deepak Chopra and his wife are reportedly facing claims of nearly $1.8 million in unpaid taxes. The IRS has filed a lien for $1.47 million owed between 2014 and 2016. Additionally, the couple has not paid property taxes since June 2025, amassin…"
         },
         {
           "title": "Honeytrap in Haryana gang war? India to tap Thai cops",
@@ -310,70 +364,16 @@
           "summary": "In a startling turn of events, Janhvi is under suspicion for orchestrating a honeytrap that led to a gruesome quadruple murder in Rohtak. Reports suggest that she fled to Thailand shortly after, with Indian agencies noting that her passport was issued alarming…"
         },
         {
-          "title": "Women are 49% of India, but only 14% of Parliament now",
-          "link": "https://timesofindia.indiatimes.com/india/women-are-49-of-india-but-only-14-of-parliament-now/articleshow/136257271.cms",
+          "title": "Delhi gasps as air quality slips to very poor after two weeks",
+          "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-gasps-as-air-quality-slips-to-very-poor-after-two-weeks/articleshow/136252744.cms",
           "date": "29 Nov 2026",
-          "summary": "The 2029 Lok Sabha elections are poised to usher in a groundbreaking 33 percent women's quota in Parliament. This pivotal change aims to boost female representation, as women currently only hold 14 percent of parliamentary seats despite constituting nearly hal…"
-        },
-        {
-          "title": "'Hard to digest': Ex-India star slams Gambhir&amp; management over Jadeja's omission",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/hard-to-digest-ex-india-star-slams-gautam-gambhir-and-team-management-over-ravindra-jadejas-omission/articleshow/136257439.cms",
-          "date": "29 Nov 2026",
-          "summary": "Hanuma Vihari has voiced criticism regarding India's decision to exclude Ravindra Jadeja from the Tests against New Zealand. Vihari argues that Jadeja's experience and performance in SENA conditions make him a preferable choice. He points out that Washington S…"
-        },
-        {
-          "title": "Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/finance-ministry-says-inflation-to-face-upside-risks-in-coming-month/articleshow/136257398.cms",
-          "date": "29 Nov 2026",
-          "summary": "Retail inflation in India has surpassed the Reserve Bank of India's target, reaching 6.1% in October. The increase is attributed to rising food prices and ongoing demand from festivals and weddings. While domestic economic activity appears strong, oil prices a…"
-        },
-        {
-          "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
-          "link": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
-          "date": "28 Nov 2026",
-          "summary": "The NDA government has called a special session of Parliament to discuss crucial matters, including the Delimitation Bill. This move has put opposition unity on trial as key members reassess their stance on the legislation. Significant support has emerged from…"
-        },
-        {
-          "title": "No urgency to stay Tata Sons board meet says Bombay high court",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/bombay-hc-allows-tata-sons-board-meeting-on-november-30-says-no-urgent-relief-warranted/articleshow/136249560.cms",
-          "date": "28 Nov 2026",
           "summary": ""
         },
         {
-          "title": "Tata Sons files caveats in Bombay high court, Supreme Court",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-files-caveats-in-bombay-high-court-supreme-court/articleshow/136257466.cms",
+          "title": "Chethan Kumar in Parallax: China is extending its reach in space, India needs strategy",
+          "link": "https://timesofindia.indiatimes.com/science/china-is-extending-its-reach-in-space-india-needs-a-strategy/articleshow/136258068.cms",
           "date": "29 Nov 2026",
-          "summary": "Tata Sons has submitted caveats to the Bombay High Court and the Supreme Court regarding Tata Trusts. These measures ensure Tata Sons can present its case if appeals arise. An interim order permits a board meeting while making sure that all decisions abide by…"
-        },
-        {
-          "title": "Denmark explores defence cooperation with India",
-          "link": "https://timesofindia.indiatimes.com/defence/news/denmark-explores-defence-cooperation-with-india/articleshow/136257291.cms",
-          "date": "29 Nov 2026",
-          "summary": "India and Denmark have adopted a Joint Action Plan for the years 2027-31 to strengthen their bilateral cooperation. The two nations discussed enhancing collaboration in various sectors, including defence and renewable energy. They recognized the importance of…"
-        },
-        {
-          "title": "Congress in near isolation as INDIA bloc allies take divergent path on bill",
-          "link": "https://timesofindia.indiatimes.com/india/congress-in-near-isolation-as-india-bloc-allies-take-divergent-path-on-bill/articleshow/136257319.cms",
-          "date": "29 Nov 2026",
-          "summary": "Major leaders and key allies were conspicuously absent from the latest INDIA bloc meeting, generating concern. JMM's MP revealed uncertainty over the delimitation bill, preferring to wait for expert advice. Rahul Gandhi highlighted that NCP's support for the b…"
-        },
-        {
-          "title": "Smaller urban seats in new Lok Sabha, more focus on civic issues?",
-          "link": "https://timesofindia.indiatimes.com/india/smaller-urban-seats-in-new-lok-sabha-more-focus-on-civic-issues/articleshow/136257375.cms",
-          "date": "29 Nov 2026",
-          "summary": "The expansion of Lok Sabha to 850 seats will potentially enhance urban political representation. It aims to address issues such as urban planning, waste management, and public transport in rapidly growing cities. Experts suggest that creating smaller constitue…"
-        },
-        {
-          "title": "Upper hand for Lower House, Lok Sabha-Rajya Sabha balance to get skewed",
-          "link": "https://timesofindia.indiatimes.com/india/upper-hand-for-lower-house-lok-sabha-rajya-sabha-balance-to-get-skewed/articleshow/136257361.cms",
-          "date": "29 Nov 2026",
-          "summary": "The proposed Constitution amendment bill seeks to boost the Lok Sabha's size by 50 percent, leading to a larger Council of Ministers. This shift could alter the dynamics between the Lok Sabha and Rajya Sabha, as an expanded Lok Sabha may hinder the latter's le…"
-        },
-        {
-          "title": "Amit Shah targets SP as he cites delimitation’s benefits for UP",
-          "link": "https://timesofindia.indiatimes.com/india/amit-shah-targets-sp-as-he-cites-delimitations-benefits-for-up/articleshow/136255308.cms",
-          "date": "29 Nov 2026",
-          "summary": "Amit Shah recently discussed the delimitation bill, underlining its importance for better representation in the Uttar Pradesh assembly. He asserted that the bill would bring the government closer to the citizens. Notably, it aims to bolster women's presence in…"
+          "summary": ""
         }
       ]
     },
@@ -1152,6 +1152,18 @@
       "ok": true,
       "items": [
         {
+          "title": "More Cyberattacks. But Will They Force Us To Better Secure Our Systems?",
+          "link": "https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "29 Nov 2026",
+          "summary": "\"Several high-profile institutions, including federal U.S. government agencies, have been hit by cyberattacks in recent weeks,\" reports CBS News: Sources reported Friday that the U.S. Air Force had a data breach on its flagship cloud computing platform. The CI…"
+        },
+        {
+          "title": "Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night",
+          "link": "https://news.slashdot.org/story/26/11/29/0313254/trump-backed-world-liberty-crypto-token-fell-around-50-friday-night?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "29 Nov 2026",
+          "summary": "Reuters reports: The cryptocurrency token of Trump family-backed World Liberty Financial (WLFI) lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets. The token, which has lost more than 90% of its value since it s…"
+        },
+        {
           "title": "AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds",
           "link": "https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "28 Nov 2026",
@@ -1228,18 +1240,6 @@
           "link": "https://news.slashdot.org/story/26/11/26/041231/nyt-warns-photographers-not-to-update-photoshop-over-ai-features?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "27 Nov 2026",
           "summary": "The New York Times is instructing freelance photographers not to use Adobe Photoshop 2027 (version 28.0.0 and subsequent updates), warning that its new AI features operate \"in ways that may not be apparent to users\" and \"can result in metadata identifying phot…"
-        },
-        {
-          "title": "S&amp;P Warns Nvidia's Board May Be Compromised",
-          "link": "https://news.slashdot.org/story/26/11/25/2340213/sp-warns-nvidias-board-may-be-compromised?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "26 Nov 2026",
-          "summary": "S&amp;P Global Ratings has placed Nvidia's AA credit rating on downgrade watch, warning that Jensen Huang's departure and subsequent reinstatement as CEO exposed weaknesses in the company's corporate governance and board oversight. \"We believe the long tenure…"
-        },
-        {
-          "title": "Australia Passes Tough Legislation Requiring Big Tech to Preempt Foreseeable Harms",
-          "link": "https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "26 Nov 2026",
-          "summary": "Australia's Parliament has passed the Digital Duty of Care Act, requiring online platforms to proactively identify and mitigate foreseeable harms or face potentially billions of dollars in fines. The Record reports: Platforms are required to detect and decreas…"
         }
       ]
     },
@@ -1569,184 +1569,184 @@
       "ok": true,
       "items": [
         {
-          "title": "acppool added to PyPI",
-          "link": "https://pypi.org/project/acppool/",
+          "title": "traceharbor added to PyPI",
+          "link": "https://pypi.org/project/traceharbor/",
           "date": "29 Nov 2026",
-          "summary": "A worker pool for coding agents (Claude Code, Codex, any ACP agent), steered by a human."
+          "summary": "Local-first observability, debugging and replay workbench for AI agents."
         },
         {
-          "title": "fast-hrv added to PyPI",
-          "link": "https://pypi.org/project/fast-hrv/",
+          "title": "pydantic-ai-kosa8 added to PyPI",
+          "link": "https://pypi.org/project/pydantic-ai-kosa8/",
           "date": "29 Nov 2026",
-          "summary": "Heart rate variability (HRV) from ECG in Rust, with Python bindings: R peaks, artifact handling, NeuroKit2-equivalent metrics, live streaming, per-window validity verdicts"
+          "summary": "kosa8 Cloud microVM sandboxes as Pydantic AI workspaces"
         },
         {
-          "title": "hatvis added to PyPI",
-          "link": "https://pypi.org/project/hatvis/",
+          "title": "moxi-usage added to PyPI",
+          "link": "https://pypi.org/project/moxi-usage/",
           "date": "29 Nov 2026",
-          "summary": "Hypergraph analysis and visualization toolbox: representations, interchange (HIF), similarity-based (HAT-VIS) and force-directed (HyperGodot) layouts, matrix and set views, s-walk centralities, clustering, frequent patterns, motifs, null models, combinatorial…"
+          "summary": "Placeholder for moxi-usage, part of Moxi. Not released yet: install a later version."
         },
         {
-          "title": "python-carimakanhalal added to PyPI",
-          "link": "https://pypi.org/project/python-carimakanhalal/",
+          "title": "moxi-ui added to PyPI",
+          "link": "https://pypi.org/project/moxi-ui/",
           "date": "29 Nov 2026",
-          "summary": "Asynchronous Python client for CariMakanHalal (carimakanhalal.com) JAKIM-certified halal food directory"
+          "summary": "Placeholder for moxi-ui, part of Moxi. Not released yet: install a later version."
         },
         {
-          "title": "harness-builder added to PyPI",
-          "link": "https://pypi.org/project/harness-builder/",
+          "title": "moxi-tunnel added to PyPI",
+          "link": "https://pypi.org/project/moxi-tunnel/",
           "date": "29 Nov 2026",
-          "summary": "Vendor-neutral AI Agent Engineering Harness CLI and Antigravity plugin"
+          "summary": "Placeholder for moxi-tunnel, part of Moxi. Not released yet: install a later version."
         },
         {
-          "title": "lucid-toolkit added to PyPI",
-          "link": "https://pypi.org/project/lucid-toolkit/",
+          "title": "moxi-statusline added to PyPI",
+          "link": "https://pypi.org/project/moxi-statusline/",
           "date": "29 Nov 2026",
-          "summary": "Unified, modular & extensible toolkit for low-rank subspace LLM behavioral realignment"
+          "summary": "Placeholder for moxi-statusline, part of Moxi. Not released yet: install a later version."
         },
         {
-          "title": "sovgate added to PyPI",
-          "link": "https://pypi.org/project/sovgate/",
+          "title": "botvow added to PyPI",
+          "link": "https://pypi.org/project/botvow/",
           "date": "29 Nov 2026",
-          "summary": "Official Sovgate Python SDK. Coming soon."
+          "summary": "Create and verify co-signed BotVow receipts for agent-to-agent deliveries."
         },
         {
-          "title": "tlsvigil added to PyPI",
-          "link": "https://pypi.org/project/tlsvigil/",
+          "title": "nwnet added to PyPI",
+          "link": "https://pypi.org/project/nwnet/",
           "date": "29 Nov 2026",
-          "summary": "Get warned before a TLS certificate or a domain expires — runs on your own GitHub Actions."
+          "summary": "Small-world network based protein orthogroup inference pipeline."
         },
         {
-          "title": "rgmin added to PyPI",
-          "link": "https://pypi.org/project/rgmin/",
+          "title": "eqdisco added to PyPI",
+          "link": "https://pypi.org/project/eqdisco/",
           "date": "29 Nov 2026",
-          "summary": "Free-threaded geometry optimizer: a nanobind wheel around the rgmin staticlib."
+          "summary": "Equation discovery in Python: genetic programming, GP-OLS, symbolic regression, sparse and Bayesian structure identification, SINDy and NARX models, physical units and shape constraints, simplification, uncertainty, sensitivity, visualization, code export and…"
         },
         {
-          "title": "bijective-strategy added to PyPI",
-          "link": "https://pypi.org/project/bijective-strategy/",
+          "title": "mcpdoctor-py added to PyPI",
+          "link": "https://pypi.org/project/mcpdoctor-py/",
           "date": "29 Nov 2026",
-          "summary": "The protocol a strategy speaks, for strategies written in Python."
+          "summary": "Diagnose why an MCP server won't connect: audit your client configs, resolve commands the way GUI apps see them, run the real handshake, and get the exact cause and fix."
         },
         {
-          "title": "n3-marker-ea3b1c added to PyPI",
-          "link": "https://pypi.org/project/n3-marker-ea3b1c/",
+          "title": "factql added to PyPI",
+          "link": "https://pypi.org/project/factql/",
           "date": "29 Nov 2026",
-          "summary": "Benign campaign install-time marker probe (N3)."
+          "summary": "Python client for the FactQL API: answers from your data, with the query that ran, the rows and the lineage, or a decline with a reason."
         },
         {
-          "title": "rdp-kit-client added to PyPI",
-          "link": "https://pypi.org/project/rdp-kit-client/",
+          "title": "speech-bubble-mcp added to PyPI",
+          "link": "https://pypi.org/project/speech-bubble-mcp/",
           "date": "29 Nov 2026",
-          "summary": "A small cross-platform Tkinter launcher for the FreeRDP 3 SDL remote desktop client"
+          "summary": "Lettering for comics and manga videos: speech bubbles, thought balloons and captions on stills or video, as an MCP server."
         },
         {
-          "title": "tokenhound added to PyPI",
-          "link": "https://pypi.org/project/tokenhound/",
-          "date": "28 Nov 2026",
-          "summary": "Find the AI keys your coding agents have spread, see which are live and what they cost, and stop them going public."
+          "title": "vfife added to PyPI",
+          "link": "https://pypi.org/project/vfife/",
+          "date": "29 Nov 2026",
+          "summary": "Explicit structural solver (VFIFE) for bridges, from construction stages to earthquake and collapse"
         },
         {
-          "title": "gestion-ecole-nzali237 added to PyPI",
-          "link": "https://pypi.org/project/gestion-ecole-nzali237/",
-          "date": "28 Nov 2026",
-          "summary": "Package Python de gestion des etudiants"
+          "title": "VEX-STT added to PyPI",
+          "link": "https://pypi.org/project/vex-stt/",
+          "date": "29 Nov 2026",
+          "summary": "text-to-speech package. the 0.1 version isn`t working"
         },
         {
-          "title": "syspulse-monitor added to PyPI",
-          "link": "https://pypi.org/project/syspulse-monitor/",
-          "date": "28 Nov 2026",
-          "summary": "Cross-platform real-time hardware & system telemetry (CPU, GPU, RAM, Disk, Network, Battery) with a clean terminal dashboard and Python API."
+          "title": "eod-market-data added to PyPI",
+          "link": "https://pypi.org/project/eod-market-data/",
+          "date": "29 Nov 2026",
+          "summary": "Canonical EOD market-data CSV time-series store, exchange-calendar awareness, split-boundary guards, and pluggable multi-source price/FX/rate feeds"
         },
         {
-          "title": "wokcloud-sdk added to PyPI",
-          "link": "https://pypi.org/project/wokcloud-sdk/",
-          "date": "28 Nov 2026",
-          "summary": "SDK oficial em Python para a API v1 da WokCloud (zero dependências externas)."
+          "title": "student-manager-domo added to PyPI",
+          "link": "https://pypi.org/project/student-manager-domo/",
+          "date": "29 Nov 2026",
+          "summary": "一个用于学生成绩管理的小软件"
         },
         {
-          "title": "mfabric added to PyPI",
-          "link": "https://pypi.org/project/mfabric/",
-          "date": "28 Nov 2026",
-          "summary": "Zero-config mutual-TLS 1.3 OpenAI mesh router for every computer you own."
+          "title": "ibkr-flex-accounting added to PyPI",
+          "link": "https://pypi.org/project/ibkr-flex-accounting/",
+          "date": "29 Nov 2026",
+          "summary": "Strict, resumable Interactive Brokers Flex Web Service v3 accounting, reconciliation, and market-projection engine"
         },
         {
-          "title": "urlquery-api added to PyPI",
-          "link": "https://pypi.org/project/urlquery-api/",
-          "date": "28 Nov 2026",
-          "summary": "Python client for the urlquery v2 API: URL analysis reports, search, reputation, Host Profile, YARA and monitoring"
+          "title": "xeditor added to PyPI",
+          "link": "https://pypi.org/project/xeditor/",
+          "date": "29 Nov 2026",
+          "summary": "A local Markdown, code, and document editor"
         },
         {
-          "title": "trishula-mcp-shield added to PyPI",
-          "link": "https://pypi.org/project/trishula-mcp-shield/",
-          "date": "28 Nov 2026",
-          "summary": "MCP Protocol Security Scanner & Runtime WAF. Zero-dependency AST verification, SHA3-512 Merkle attestation, SARIF 2.1.0."
+          "title": "drumsd added to PyPI",
+          "link": "https://pypi.org/project/drumsd/",
+          "date": "29 Nov 2026",
+          "summary": "Holds the drumsd name on PyPI. drumsd itself is a Linux daemon installed from a signed release; the Python SDK is drums-sdk."
         },
         {
-          "title": "zipseal added to PyPI",
-          "link": "https://pypi.org/project/zipseal/",
-          "date": "28 Nov 2026",
-          "summary": "Write files and folders into AES-256 zips, optionally split into self-contained parts under a size cap."
+          "title": "finance-ai-quality-benchmark added to PyPI",
+          "link": "https://pypi.org/project/finance-ai-quality-benchmark/",
+          "date": "29 Nov 2026",
+          "summary": "Reproducible benchmark for evaluating AI answers to financial-statement questions: numeric accuracy and exact source traceability."
         },
         {
-          "title": "ghostai-sdk added to PyPI",
-          "link": "https://pypi.org/project/ghostai-sdk/",
-          "date": "28 Nov 2026",
-          "summary": "Name reservation for the GhostAI project by Dymium, Inc."
+          "title": "repoflow-mcp added to PyPI",
+          "link": "https://pypi.org/project/repoflow-mcp/",
+          "date": "29 Nov 2026",
+          "summary": "MCP server that helps you learn an open-source Python repo before you contribute: understand the code, follow its rules, run its tests safely, and learn from real bugs."
         },
         {
-          "title": "ghostai-mcp-scan added to PyPI",
-          "link": "https://pypi.org/project/ghostai-mcp-scan/",
-          "date": "28 Nov 2026",
-          "summary": "Name reservation for the GhostAI project by Dymium, Inc."
+          "title": "findbrokenlinks added to PyPI",
+          "link": "https://pypi.org/project/findbrokenlinks/",
+          "date": "29 Nov 2026",
+          "summary": "Async broken-link crawler with pluggable checks and reporters"
         },
         {
-          "title": "ghostai-mcp added to PyPI",
-          "link": "https://pypi.org/project/ghostai-mcp/",
-          "date": "28 Nov 2026",
-          "summary": "Name reservation for the GhostAI project by Dymium, Inc."
+          "title": "heystella added to PyPI",
+          "link": "https://pypi.org/project/heystella/",
+          "date": "29 Nov 2026",
+          "summary": "Voice control for the Atari 2600. Say a word and the console sees a joystick move."
         },
         {
-          "title": "pricegraph-cli added to PyPI",
-          "link": "https://pypi.org/project/pricegraph-cli/",
-          "date": "28 Nov 2026",
-          "summary": "Official PriceGraph UK command-line interface for product discovery and price comparison"
+          "title": "cvprism added to PyPI",
+          "link": "https://pypi.org/project/cvprism/",
+          "date": "29 Nov 2026",
+          "summary": "Turn everyday work across many computers into evidence-backed, role-specific CVs."
         },
         {
-          "title": "trainhiro-sdk added to PyPI",
-          "link": "https://pypi.org/project/trainhiro-sdk/",
-          "date": "28 Nov 2026",
-          "summary": "The Python SDK for Hiro"
+          "title": "django-validation-lifecycle added to PyPI",
+          "link": "https://pypi.org/project/django-validation-lifecycle/",
+          "date": "29 Nov 2026",
+          "summary": "Declarative validation rules for Django models."
         },
         {
-          "title": "dokime-sdk added to PyPI",
-          "link": "https://pypi.org/project/dokime-sdk/",
-          "date": "28 Nov 2026",
-          "summary": "Remote Dokime plugin authoring and generated gRPC clients."
+          "title": "agent-crashtest added to PyPI",
+          "link": "https://pypi.org/project/agent-crashtest/",
+          "date": "29 Nov 2026",
+          "summary": "Crash-test your AI agent's MCP tool calls: after a lost response, did the refund happen once, twice, or not at all?"
         },
         {
-          "title": "google-workspace-headless-mcp added to PyPI",
-          "link": "https://pypi.org/project/google-workspace-headless-mcp/",
-          "date": "28 Nov 2026",
-          "summary": "Headless Google Workspace MCP server — 56 tools across Calendar, Gmail, Drive, Docs, Sheets, Slides, Tasks, Forms and Keep, using service account auth with domain-wide delegation. No interactive OAuth."
+          "title": "algovoi-vcs-conformance added to PyPI",
+          "link": "https://pypi.org/project/algovoi-vcs-conformance/",
+          "date": "29 Nov 2026",
+          "summary": "Conformance test suite for AlgoVoi VCS addons"
         },
         {
-          "title": "package-tedenou added to PyPI",
-          "link": "https://pypi.org/project/package-tedenou/",
-          "date": "28 Nov 2026",
-          "summary": "Un package de mathématiques simples"
+          "title": "algovoi-doc-archive-azure-kv added to PyPI",
+          "link": "https://pypi.org/project/algovoi-doc-archive-azure-kv/",
+          "date": "29 Nov 2026",
+          "summary": "Azure Key Vault and Managed HSM key custody for the AlgoVoi Verifiable Archive, using an envelope-wrapped Falcon-1024 signing key"
         },
         {
-          "title": "illume-mcp added to PyPI",
-          "link": "https://pypi.org/project/illume-mcp/",
-          "date": "28 Nov 2026",
-          "summary": "Local stdio launcher that connects MCP clients to a hosted Illume server"
+          "title": "monika-greeting added to PyPI",
+          "link": "https://pypi.org/project/monika-greeting/",
+          "date": "29 Nov 2026",
+          "summary": "A tiny Python library with handy greeting helpers."
         },
         {
-          "title": "livr-to-pydantic added to PyPI",
-          "link": "https://pypi.org/project/livr-to-pydantic/",
-          "date": "28 Nov 2026",
-          "summary": "Convert LIVR (Language Independent Validation Rules) JSON schemas into Pydantic v2 models"
+          "title": "llama-index-memory-recallic added to PyPI",
+          "link": "https://pypi.org/project/llama-index-memory-recallic/",
+          "date": "29 Nov 2026",
+          "summary": "Recallic as long-term memory of LlamaIndex agents: self-hosted, no LLM calls for memory, says when it has no record."
         }
       ]
     }
