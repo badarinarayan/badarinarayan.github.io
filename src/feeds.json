@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:02:55Z",
+  "generated": "2026-12-18T13:31:25Z",
   "feeds": [
     {
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
@@ -7,6 +7,30 @@
       "cat": "Business · India",
       "ok": true,
       "items": [
+        {
+          "title": "NSE shares jump 5%, hit fresh record high: Is there more steam left in the rally?",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-shares-jump-5-hit-fresh-record-high-is-there-more-steam-left-in-the-rally/articleshow/136840899.cms",
+          "date": "18 Dec 2026",
+          "summary": "NSE shares have surged 15% in nine sessions, hitting a record high of Rs 2,749 and gaining 54% over their issue price. The exchange's market capitalisation has climbed to Rs 6.67 lakh crore, placing it among India's 10 most valuable companies."
+        },
+        {
+          "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms",
+          "date": "18 Dec 2026",
+          "summary": "Black Box shares rose sharply on Friday after the company secured an additional US$140 million (Rs 1,400 crore) order from an existing US-based hyperscaler for its Texas data centre programme. The fresh order takes the total engagement value to US$270 million…"
+        },
+        {
+          "title": "KEC International shares rally 3% after securing orders worth Rs 2,135 crore across multiple segments",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/kec-international-shares-rally-3-after-securing-orders-worth-rs-2135-crore-across-multiple-segments/articleshow/136840021.cms",
+          "date": "18 Dec 2026",
+          "summary": "KEC International secured new orders worth Rs 2,135 crore across transmission, cables and civil businesses, taking its year-to-date order intake above Rs 17,000 crore."
+        },
+        {
+          "title": "E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms",
+          "date": "18 Dec 2026",
+          "summary": "E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness."
+        },
         {
           "title": "BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target price",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-shares-rally-6-after-raising-option-transaction-charges-in-line-with-nse-motilal-elara-raise-target-price/articleshow/136838937.cms",
@@ -18,30 +42,6 @@
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-slides-400-pts-nifty-below-25600-as-bank-and-auto-stocks-drag-what-lies-ahead/articleshow/136838959.cms",
           "date": "18 Dec 2026",
           "summary": "Indian benchmark indices fell on Friday as losses across banking, auto, pharmaceutical and consumer stocks weighed on sentiment. Sensex dropped more than 400 points, while Nifty slipped below 25,600 and broader market indices also declined. US shares rebounded…"
-        },
-        {
-          "title": "Vedanta Aluminium to consider share buyback on Dec 22, gains 3%. What shareholders should know",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-to-consider-share-buyback-on-dec-22-gains-3-what-shareholders-should-know/articleshow/136838876.cms",
-          "date": "18 Dec 2026",
-          "summary": "Vedanta Aluminium's board will meet on December 22 to consider a share buyback proposal, bringing the company's capital allocation plans into focus as its stock trades nearly 32% below its June 2026 high."
-        },
-        {
-          "title": "IndiGo shares slide 4% as Adani group explores airline foray with co-founder Rakesh Gangwal",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-in-focus-as-adani-group-explores-airline-foray-with-co-founder-rakesh-gangwal/articleshow/136838991.cms",
-          "date": "18 Dec 2026",
-          "summary": "IndiGo shares fell nearly four percent after reports surfaced of a possible airline partnership between Adani Group and co-founder Rakesh Gangwal. Gangwal could invest in the venture, while Adani would retain majority control; talks remain exploratory, with no…"
-        },
-        {
-          "title": "FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-may-shift-onus-of-disclosure-from-fpis-to-india-inc/articleshow/136836403.cms",
-          "date": "18 Dec 2026",
-          "summary": "Sebi is considering requiring companies and promoters to disclose ownership links with other shareholders, especially foreign portfolio investors. The proposal would shift compliance duties from funds, which have resisted detailed investor-disclosure requireme…"
-        },
-        {
-          "title": "Shriram Finance, Vedanta Aluminium to gain in index shuffle",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/index-reshuffle-shriram-finance-gains-391-million-as-trent-faces-329-million-outflow/articleshow/136836225.cms",
-          "date": "18 Dec 2026",
-          "summary": "Investors may see significant shifts in Indian equities on Friday as Sensex and FTSE changes prompt portfolio adjustments, according to Nuvama. Shriram Finance is forecast to receive $391 million, and Vedanta Aluminium $320 million. Bajaj Finance, Paytm, SBI F…"
         },
         {
           "title": "RBI special windows seen big enough to bring in $100B",
@@ -196,184 +196,184 @@
       "ok": true,
       "items": [
         {
-          "title": "Bengal mine tragedy: PM holds meet as toll hits 42; unlisted miners deepen crisis",
-          "link": "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms",
+          "title": "New Israel PM Eisenkot calls PM Modi; leaders vow to deepen defence, trade ties",
+          "link": "https://timesofindia.indiatimes.com/india/pm-modi-gets-phone-call-from-new-israel-pm-eisenkot-leaders-vow-to-deepen-defence-trade-ties/articleshow/136853119.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "‘Small surprise’: Bishnoi gang claims firing at singer Guru Randhawa’s Punjab home",
-          "link": "https://timesofindia.indiatimes.com/india/small-surprise-bishnoi-gang-claims-firing-at-singer-guru-randhawas-punjab-home-threatens-next-target/articleshow/136840165.cms",
+          "title": "Theatre commands an 'operational imperative', India must fight as one force: CDS",
+          "link": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-theatre-commands-an-operational-imperative-india-must-fight-as-one-force-says-cds/articleshow/136852275.cms",
+          "date": "18 Dec 2026",
+          "summary": "The Chief of Defence Staff made the familiar case for theatre commands on Friday. The more unsettling argument, about how fast a war now moves, was tucked into what he said about engineers."
+        },
+        {
+          "title": "‘Period to assess’: Siraj in WC plans, Ishan gets No.4 backing amid India experiments",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/a-period-to-assess-mohammed-siraj-in-world-cup-plans-ishan-kishan-gets-no-4-backing-as-india-continue-odi-experiments/articleshow/136852129.cms",
+          "date": "18 Dec 2026",
+          "summary": "India are assessing World Cup combinations, with Mohammed Siraj still in contention for a pace berth. Coach Sairaj Bahutule said bowlers will rotate as selectors compare options. Bumrah, Siraj, Arshdeep Singh, Gurnoor Brar and Nitish Kumar Reddy are vying for…"
+        },
+        {
+          "title": "Honeytrap, murder and a 20-day hunt: Rohtak shootout accused Jahanvi brought to India",
+          "link": "https://timesofindia.indiatimes.com/india/jahanvi-malik-deported-to-india-taken-into-nia-custody/articleshow/136842230.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Judge jails man despite SC bail order; top court orders Rs 1 lakh compensation",
-          "link": "https://timesofindia.indiatimes.com/india/judge-jails-man-despite-sc-bail-order-top-court-orders-rs-1-lakh-compensation/articleshow/136840861.cms",
+          "title": "Meta engineers chasing ‘Token Legend’ status to get monthly AI budget from January",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/meta-engineers-who-chased-token-legend-status-will-get-a-monthly-ai-budget-from-january-cto-andrew-bosworth-had-told-them-token-usage-alone-is-not-a-measure-of-/articleshow/136846065.cms",
+          "date": "18 Dec 2026",
+          "summary": "Meta will put full-time employees on monthly AI token budgets from January, according to an internal memo from CTO Andrew Bosworth and VP of engineering Pedro Canahuati. Staff will be grouped into five job categories, with everyone in a category getting the sa…"
+        },
+        {
+          "title": "'Calm through storm': FIDE shares Gukesh's viral post, offers glimpse into his life",
+          "link": "https://timesofindia.indiatimes.com/sports/chess/calm-through-the-storm-fide-shares-gukeshs-viral-post-offers-glimpse-into-his-free-time/articleshow/136850902.cms",
+          "date": "18 Dec 2026",
+          "summary": "After Gukesh lost the championship title to Javokhir Sindarov, he shared photos of his downtime, captioned “Calm through the storm” and highlighted by FIDE. The pictures included Hungarian player Kata Karacsonyi, a woman international master rated 2,155 in Dec…"
+        },
+        {
+          "title": "Calf found with legs tied bonds with rescued goat; both move to sanctuary",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-newborn-calf-was-left-on-a-road-with-his-legs-tied-a-goat-rescued-from-slaughter-became-his-companion-and-when-the-calf-outgrew-his-shelter-five-years-later-both-moved-to-a-sanctuary/articleshow/136843559.cms",
+          "date": "18 Dec 2026",
+          "summary": "Found on a road shortly after birth with his legs tied, Omi was rescued and spent five years at Haven Pet Center, where he formed a close bond with Taco. The goat had also been rejected by a breeder before finding safety at the shelter. When Omi needed more ro…"
+        },
+        {
+          "title": "The Don is done: Trump empire begins to crumble",
+          "link": "https://timesofindia.indiatimes.com/world/us/veto-corleone-the-don-loses-control-of-gop/articleshow/136851632.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Panic in Jharkhand's Hazaribag as 35 elephants storm homes, smash vehicles and crops",
-          "link": "https://timesofindia.indiatimes.com/city/ranchi/jharkhand-city-spends-sleepless-night-as-35-elephants-storm-homes-smash-vehicles-and-crops/articleshow/136839391.cms",
+          "title": "From 'fascism' perfume ad to Gaza soccer field, who is Israel's new def ministry chief",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/from-fascism-perfume-ad-to-gaza-soccer-field-who-is-israels-new-defence-ministry-chief-ayelet-shaked/articleshow/136848083.cms",
           "date": "18 Dec 2026",
-          "summary": "A herd of 30-35 elephants entered Hazaribag city Thursday night, prompting panic across residential localities. Forest teams tracked the herd continuously overnight, steering it away from homes towards city outskirts. Before reaching the city, elephants damage…"
+          "summary": "Ayelet Shaked has been selected as Israel’s defence ministry director-general, pending government approval, replacing retired major-general Amir Baram. Her appointment would make her the first woman in the role, traditionally held by senior military officers.…"
         },
         {
-          "title": "WhatsApp's January 1 deadline: Ignore this &amp; you may lose account access",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/whatsapp-starts-warning-users-countdown-has-started-you-will-lose-access-to-your-whatsapp-account-permanently-in-2027-if-you-/articleshow/136840546.cms",
+          "title": "Runaway horse roamed Yellowstone with bison for months; caught before winter",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-montana-womans-mustang-escaped-during-her-first-backcountry-trip-in-yellowstone-and-spent-months-roaming-the-park-with-bison-rangers-finally-caught-her-just-days-before-the-start-of-winter/articleshow/136847958.cms",
           "date": "18 Dec 2026",
-          "summary": "WhatsApp has begun warning Indian users that removing linked SIM cards could threaten account access. Government rules require messaging platforms to introduce SIM binding by December 31, 2026, across India. From January 2027, new accounts will be SIM-bound wh…"
+          "summary": "A Montana woman's six-year-old mustang, Evie, has been rescued after spending more than five months roaming Yellowstone National Park. The horse escaped during her first backcountry trip in July and repeatedly avoided capture. Rangers finally caught her using…"
         },
         {
-          "title": "SC rejects Khera’s discharge plea in PM Modi remarks case, sets 8-month trial deadline",
-          "link": "https://timesofindia.indiatimes.com/india/supreme-court-rejects-pawan-kheras-discharge-plea-in-pm-modi-remarks-case-sets-8-month-trial-deadline/articleshow/136840846.cms",
+          "title": "Michigan veteran's widow denied property tax relief; court upholds exemption",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-veteran-applied-for-disability-benefits-six-months-before-he-died-in-2015-his-widow-was-refused-property-tax-relief-because-the-approval-came-years-later-but-judges-have-now-upheld-her-exemption/articleshow/136847481.cms",
           "date": "18 Dec 2026",
-          "summary": ""
+          "summary": "A Michigan appeals court has upheld a widow's property tax exemption after the VA retrospectively awarded her late husband a 100% disability rating. The court ruled that the date of official approval did not matter because his eligibility dated back to a perio…"
         },
         {
-          "title": "California neurologist arrested over billing in 2019; jury awards her $32.43m",
-          "link": "https://timesofindia.indiatimes.com/world/us/a-california-neurologist-was-arrested-over-medical-billing-in-2019-and-barred-from-practising-for-nearly-three-years-a-jury-has-now-awarded-her-32-43-million-over-the-way-an-agent-obtained-her-arrest-warrant/articleshow/136814326.cms",
+          "title": "Claude AI flags thousands of biology discoveries, Anthropic offers $100M to scientists",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-says-teams-of-its-claude-ai-agents-produced-thousands-of-possible-discoveries-on-bacteria-viruses-fungi-plants-and-animals-some-even-challenge-textbook-biology-company-is-now-offering-100-million-in-funding-to-help-scientists-test-these-at-its-lab-and-has-made-a-promise/articleshow/136848603.cms",
           "date": "18 Dec 2026",
-          "summary": "A federal jury awarded Dr Firdos Sheikh $32.43 million, finding Phelan violated her constitutional rights. Sheikh was arrested in 2019 over alleged billing fraud and temporarily barred from practising medicine. Her case ended in 2022 after a judge found insuff…"
+          "summary": "Anthropic says Claude agents generated research ideas by analyzing genomics data made accessible by scientists. The company published the proposals in a catalogue, emphasizing that experiments have not yet confirmed them. Topics include genetic codes, enzymes,…"
         },
         {
-          "title": "Onion ring: 100kg cocaine found hidden in fake vegetables in Spain",
-          "link": "https://timesofindia.indiatimes.com/world/europe/onion-ring-100kg-cocaine-found-hidden-in-fake-vegetables-in-spain/articleshow/136839998.cms",
+          "title": "Utah man loses bid to contest grandmother's will because father was adopted",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-utah-man-challenged-his-biological-grandmothers-2020-will-but-a-court-found-his-fathers-adoption-as-a-baby-meant-he-had-no-right-to-contest-it-indiana-appeals-judges-have-refused-to-reopen-the-inheritance-case/articleshow/136846900.cms",
           "date": "18 Dec 2026",
-          "summary": ""
+          "summary": "An Indiana appeals court has upheld dismissal of Zachary McAlexander’s challenge to his grandmother June Mauritzen’s will. McAlexander’s standing depended on his father, George, June’s biological son, but George was adopted in Florida soon after birth, changin…"
         },
         {
-          "title": "'Pheku Super League': Rajasthan Royals' brutal PSL jibe sets social media buzzing",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/pheku-super-league-rajasthan-royals-brutal-psl-jibe-sets-social-media-buzzing/articleshow/136838963.cms",
+          "title": "'If you take Rs10,000 and vote, how will there be jobs?' PK to Bihar women",
+          "link": "https://timesofindia.indiatimes.com/india/if-you-take-rs10000-and-vote-how-will-there-be-jobs-prashant-kishor-to-bihar-women-voters/articleshow/136848883.cms",
           "date": "18 Dec 2026",
-          "summary": "Rajasthan Royals posted a video with Jofra Archer and Mohammed Shami, prompting speculation about its reference to PSL recruitment. Archer rejected a call labelled Pheku Super League, while Shami displayed a newspaper headline reading Not For Sale. Liam Living…"
+          "summary": "Prashant Kishor told Bankipur residents that voters accepting cash for their ballots should not expect jobs in Bihar soon. Residents said they wanted local employment, even as many migrated to Hyderabad and other cities for labour. Kishor questioned their hope…"
         },
         {
-          "title": "Flipkart charged a Rs 7 platform fee; court orders it to pay Rs 30k as relief to customer",
-          "link": "https://timesofindia.indiatimes.com/legal/news/flipkart-charged-extra-fees-on-customers-rs-112-flower-pots-purchase-odisha-consumer-commission-calls-it-unfair-trade-practice-orders-rs-7-refund-rs-20000-compensation-and-rs-10000-litigation-costs-asks-company-to-disclose-charges-clearly/articleshow/136840373.cms",
-          "date": "18 Dec 2026",
-          "summary": "Odisha's consumer commission held Flipkart guilty of unfair trade practice over mandatory platform charges that were not adequately disclosed. It ordered Flipkart to refund Rs 7, pay Rs 20,000 compensation, and cover Rs 10,000 litigation expenses. The customer…"
-        },
-        {
-          "title": "James Patterson pledges record $50m to university he graduated from 57 years ago",
-          "link": "https://timesofindia.indiatimes.com/world/us/james-patterson-studied-english-at-manhattan-university-and-graduated-in-1969-57-years-later-the-bestselling-author-has-pledged-the-largest-gift-in-its-history-50-million-to-expand-scholarships-and-education/articleshow/136797823.cms",
-          "date": "18 Dec 2026",
-          "summary": "James Patterson has pledged $50 million to Manhattan University, his alma mater, to fund scholarships and academic initiatives. The gift will launch nursing education, strengthen engineering, expand honors programmes and support new projects. Patterson said th…"
-        },
-        {
-          "title": "UK man buys £4.50 second-hand painting; £12,000 auction sale helps clear debts",
-          "link": "https://timesofindia.indiatimes.com/world/uk/a-30-year-old-british-man-paid-just-4-50-for-a-second-hand-painting-that-turned-out-to-be-the-work-of-celebrated-mining-artist-norman-cornish-it-fetched-12000-at-auction-enough-to-help-him-clear-his-debts/articleshow/136797944.cms",
-          "date": "18 Dec 2026",
-          "summary": "Jordan bought a Norman Cornish painting for £4.50 at an English thrift store, then traced its history. Bellmans Auctioneers eventually sold it for £12,000, six times its opening estimate. Cornish, once a miner, became known for scenes of pubs and working-class…"
-        },
-        {
-          "title": "Oracle CEO explains layoff decisions, says customer-facing roles key to future growth",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/oracle-ceo-mike-sicilia-when-we-make-layoff-decisions-we-also-ask-how-we-want-to-staff-our-organisation-for-us-a-very-important-piece-of-our-business-going-forward-have-become-employees-who-sit-with-/articleshow/136822051.cms",
-          "date": "17 Dec 2026",
-          "summary": "Oracle co-CEO Mike Sicilia says workforce decisions involve skills planning, not merely reducing headcount or management layers. The company prioritises forward-deployed engineers who help customers integrate AI tools into business systems and operations at cu…"
-        },
-        {
-          "title": "Why some parents struggle to apologise to children, repeating patterns from childhood",
-          "link": "https://timesofindia.indiatimes.com/life-style/parenting/pregnancy/psychology-says-parents-who-find-it-difficult-to-apologise-to-their-children-may-be-repeating-patterns-from-their-own-childhood-how-family-conditioning-influences-communication-across-generations/articleshow/136827031.cms",
-          "date": "18 Dec 2026",
-          "summary": "A 2026 study linked childhood communication with parents to adults’ depression and confidence in parenting, but found no direct link to psychological difficulties in their children. A separate study found parents valued apologies most when children intentional…"
-        },
-        {
-          "title": "ED raids AAP leaders across Punjab; party cries political vendetta ahead of polls",
-          "link": "https://timesofindia.indiatimes.com/india/ed-raids-residences-of-several-aap-leaders-in-punjab-party-claims-political-vendetta-ahead-of-2027-polls/articleshow/136838891.cms",
+          "title": "TOI Defence HQ Conclave: Integrated theatre commands need joint planning",
+          "link": "https://timesofindia.indiatimes.com/defence/news/integrated-theatre-commands-need-joint-planning-not-more-layers-of-bureaucracy/articleshow/136852565.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Bank of America MD told to pay Rs 2 lakh monthly maintenance to estranged wife",
-          "link": "https://timesofindia.indiatimes.com/city/delhi/a-delhi-woman-married-bank-of-america-md-in-2011-lived-with-him-for-8-months-before-separation-hc-raises-maintenance-to-rs-2-lakh-says-singapores-high-living-costs-dont-absolve-him-of-duty-to-maintain-wife-in-india/articleshow/136839662.cms",
+          "title": "Inside Aaron Rodgers' $58.2 million property portfolio across three states",
+          "link": "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-39-5-million-malibu-mansion-15-million-new-jersey-home-and-3-7-million-wisconsin-estate-mark-three-nfl-chapters/articleshow/136822508.cms",
           "date": "18 Dec 2026",
-          "summary": "Although the husband cited Singapore's living costs and his wife's qualifications, the Delhi High Court raised her interim maintenance from Rs 75,000 to Rs 2 lakh monthly. Married in 2011, the couple separated a year later. The bench said no proof she earned o…"
+          "summary": "Aaron Rodgers' real estate listings span three states and different stages of his NFL career. His Wisconsin estate is listed for $3.7 million, his New Jersey mansion for $15 million and his Malibu property for $39.5 million. Together, the homes carry asking pr…"
         },
         {
-          "title": "Parliament Winter Session: Govt calls all-party meet on Dec 20; 6 key Bills lined up",
-          "link": "https://timesofindia.indiatimes.com/india/parliament-winter-session-rijiju-calls-all-party-meet-on-december-20-6-key-bills-lined-up/articleshow/136839828.cms",
+          "title": "How Andre Agassi and Steffi Graf turned their pickleball hobby into success",
+          "link": "https://timesofindia.indiatimes.com/sports/international-sports/andre-agassi-and-steffi-graf-turn-their-pandemic-pickleball-hobby-into-a-winning-run-as-tennis-legend-joins-lidl-owned-crivit-as-global-brand-partner/articleshow/136835592.cms",
+          "date": "18 Dec 2026",
+          "summary": "Andre Agassi and Steffi Graf have built a new chapter around pickleball after their tennis careers. They won three consecutive Pickleball Slam editions together as a team before Agassi claimed another title with James Blake in 2026. Graf has also partnered wit…"
+        },
+        {
+          "title": "Bhavika, Ira star as India crush Bangladesh to reach Women's U19 Asia Cup final",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/bhavika-ahire-ira-jadhav-star-as-india-crush-bangladesh-to-reach-womens-u19-asia-cup-final/articleshow/136851789.cms",
+          "date": "18 Dec 2026",
+          "summary": "India’s Under-19 women booked their place in the ACC Women’s U19 Asia Cup final with a 55-run win over Bangladesh in Dubai. Ira Jadhav led the scoring with 51, while captain Bhavika Ahire struck an unbeaten 45 from 25 balls as India reached 141 for four. Bangl…"
+        },
+        {
+          "title": "Amit Shah meets Sharad Pawar at NCP (SP) chief's Mumbai residence",
+          "link": "https://timesofindia.indiatimes.com/india/amit-shah-meets-sharad-pawar-at-ncp-sp-chiefs-mumbai-residence/articleshow/136851409.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "'We believe in your ability': IPL auction's biggest heartbreak Raju gets support",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/we-believe-in-your-ability-ipl-auctions-biggest-heartbreak-satyanarayana-raju-gets-words-of-encouragement/articleshow/136839895.cms",
-          "date": "18 Dec 2026",
-          "summary": "Andhra Cricket Association backed pacer Satyanarayana Raju after he went unsold at the IPL 2027 auction despite taking a record 23 wickets in the Syed Mushtaq Ali Trophy. Raju shared an emotional message on Instagram, assuring supporters that he would continue…"
-        },
-        {
-          "title": "‘Grabbed her neck, bit her chest’: Pak media mogul accused of violent rape in Las Vegas",
-          "link": "https://timesofindia.indiatimes.com/world/pakistan/grabbed-her-neck-bit-her-chest-pakistani-media-mogul-accused-of-violent-rape-in-las-vegas/articleshow/136839080.cms",
+          "title": "TOI Defence HQ Conclave: Strategic autonomy needs strong domestic industry, says Mathai",
+          "link": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-strategic-autonomy-must-be-backed-by-a-strong-domestic-defence-industry-says-ranjan-mathai/articleshow/136851572.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "'Khisiyani billi': Kirti Azad's fresh swipe amid war of words with Mahua Moitra",
-          "link": "https://timesofindia.indiatimes.com/india/khisiyani-billi-kirti-azads-fresh-remark-amid-war-of-words-with-mahua-moitra/articleshow/136839283.cms",
+          "title": "SRH bowling coach reveals Abhishek's opening partner following Head's exit",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/automatic-fit-srh-bowling-coach-varun-aaron-reveals-abhishek-sharmas-opening-partner-following-travis-heads-exit/articleshow/136850787.cms",
+          "date": "18 Dec 2026",
+          "summary": "Sunrisers Hyderabad secured Shai Hope for Rs 3.8 crore at the IPL 2027 mini-auction, despite expecting him to command Rs 15–20 crore. With Travis Head unavailable, Hope could partner Abhishek Sharma at the top. SRH also signed Hetmyer for Rs 2 crore after Liam…"
+        },
+        {
+          "title": "‘Neutrality of social media is non-negotiable’: Rahul Gandhi on freedom of expression",
+          "link": "https://timesofindia.indiatimes.com/india/neutrality-of-social-media-is-non-negotiable-rahul-gandhi-on-freedom-of-expression/articleshow/136851474.cms",
+          "date": "18 Dec 2026",
+          "summary": "At Friday’s Delhi conclave, Rahul Gandhi urged young people to defend the Constitution and democratic values, calling censorship and limits on expression a national issue beyond party politics. Citing an injured protester who kept marching, he asked citizens t…"
+        },
+        {
+          "title": "NCP (SP) calls Rahul's remarks against Sharad Pawar an insult to Maharashtra",
+          "link": "https://timesofindia.indiatimes.com/city/mumbai/ncp-sp-calls-rahul-gandhis-remarks-against-sharad-pawar-an-insult-to-maharashtra-seeks-unconditional-public-apology/articleshow/136847901.cms",
+          "date": "18 Dec 2026",
+          "summary": "NCP (Sharadchandra Pawar) demanded Rahul Gandhi apologize to Sharad Pawar over remarks made about him. Leader Mahesh Tapase said the remarks insulted Pawar and Maharashtra residents who had supported him. Tapase noted Pawar had served as Maharashtra chief mini…"
+        },
+        {
+          "title": "‘Raped by over 100 Pakistani men’: Grooming gang survivor recounts abuse at UK inquiry",
+          "link": "https://timesofindia.indiatimes.com/world/uk/raped-by-over-100-pakistani-men-grooming-gang-survivor-recounts-abuse-at-uk-inquiry/articleshow/136842274.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "'Zero tariffs, $600bn in purchases': Trump's bloated claims on India-US trade deal",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/great-deals-trump-says-india-agreed-to-zero-tariffs-600-billion-us-purchases-after-trade-talks/articleshow/136839071.cms",
+          "title": "Andhra woman, lover drug husband, attempt to kill him with live wires",
+          "link": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-woman-her-lover-conspire-to-kill-husband-in-eluru-drug-him-with-sleeping-pills-and-place-live-electric-wires-on-his-body-he-survives/articleshow/136848886.cms",
+          "date": "18 Dec 2026",
+          "summary": "A man in Eluru was allegedly drugged with sleeping pills and targeted with live electric wires in a murder plot hatched by his wife and her lover. Police arrested prime accused Maganti Srinu, 23, and remanded him to judicial custody, while the woman absconds.…"
+        },
+        {
+          "title": "Lame-duck Trump? 98-1 Senate vote deals POTUS a shock; what's next for Epstein files",
+          "link": "https://timesofindia.indiatimes.com/world/us/lame-duck-trump-98-1-senate-vote-deals-potus-a-shock-whats-next-for-epstein-files/articleshow/136851150.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Bus conductor denies senior citizen concession, court orders Rs 15k relief to passenger",
-          "link": "https://timesofindia.indiatimes.com/legal/news/69-year-old-passenger-denied-senior-citizen-concession-by-bus-conductor-charged-rs-70-extra-consumer-court-orders-state-bus-service-to-refund-money-pay-rs-10000-compensation-and-rs-5000-legal-costs-within-45-days/articleshow/136838779.cms",
-          "date": "18 Dec 2026",
-          "summary": "The Visakhapatnam consumer commission ordered APSRTC to refund excess fare charged to a 69-year-old passenger and pay Rs 10,000 in compensation plus Rs 5,000 in litigation costs. The traveller said he was charged Rs 220 and given an incorrect ticket despite re…"
-        },
-        {
-          "title": "'Stayed silent for alliance': NCP(SP) flays Rahul for 'insulting' Sharad Pawar",
-          "link": "https://timesofindia.indiatimes.com/india/we-remained-silent-for-alliance-ncpsp-hits-back-at-rahul-gandhi-over-deeply-insulting-remarks-against-sharad-pawar/articleshow/136838484.cms",
+          "title": "TOI Conclave: Defence start-ups need policy support, say industry leaders",
+          "link": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-defence-start-ups-need-scale-sustained-orders-and-policy-support-say-industry-leaders/articleshow/136850622.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "'Nothing is as important as IPL': Jindal backs BCCI crackdown on overseas players",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/nothing-is-as-important-as-ipl-parth-jindal-backs-bcci-crackdown-on-overseas-players/articleshow/136838120.cms",
+          "title": "Engine opened twice, car kept stalling: Consumer panel orders company to issue refund",
+          "link": "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-man-buys-hyundai-grand-i10-nios-for-rs-7-53-lakh-finds-it-faulty-within-days-despite-engine-being-opened-twice-car-keeps-stalling-after-3-year-battle-consumer-panel-orders-full-refund-with-9-interest/articleshow/136850357.cms",
           "date": "18 Dec 2026",
-          "summary": "Jindal backed the BCCI’s stance on overseas players withdrawing from the IPL after retention deadlines. Jansen’s late exit disrupted Punjab Kings’ squad planning; Marsh and Livingstone also withdrew, then signed Pakistan Super League deals, citing its shorter…"
+          "summary": "A Gurgaon consumer commission ordered Hyundai and Triumph Hyundai to refund Amit Rs 7.53 lakh for a faulty Grand i10 Nios bought in December 2021 with a five-year extended warranty. The car soon developed engine and silencer noise, poor mileage, and shutdowns…"
         },
         {
-          "title": "CNG kit not declared, car burns; insurer told to pay 75% claim",
-          "link": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-man-buys-toyota-etios-installs-aftermarket-cng-kit-without-informing-insurer-car-catches-fire-and-claim-is-rejected-consumer-court-orders-united-india-insurance-to-pay-rs-2-33-lakh-with-8-interest-and-rs-8000-compensation/articleshow/136837435.cms",
-          "date": "18 Dec 2026",
-          "summary": "Ahmedabad's consumer commission ordered United India Insurance to pay 75% following undisclosed aftermarket CNG installation. Pratik Gandhi's Toyota Etios Liva caught fire near Vadtal in April 2018, damaging his car. The insurer rejected the claim, citing the…"
-        },
-        {
-          "title": "Pollard officially ends playing career: 'I could never have imagined'",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/kieron-pollard-officially-ends-playing-career-with-heartfelt-note-i-could-never-have-imagined/articleshow/136838697.cms",
-          "date": "18 Dec 2026",
-          "summary": "Kieron Pollard has brought his 16-year playing journey with the Mumbai Indians family to an end following MI Emirates' ILT20 exit. The West Indies great leaves behind a remarkable legacy, including five IPL titles and several trophies across leagues. After tha…"
-        },
-        {
-          "title": "Massive blast tears through building in Amritsar’s Tarn Taran, 2 shops reduced to rubble",
-          "link": "https://timesofindia.indiatimes.com/city/amritsar/massive-blast-tears-through-building-in-amritsars-tarn-taran-2-shops-reduced-to-rubble/articleshow/136838392.cms",
-          "date": "18 Dec 2026",
-          "summary": "Two shops on Tarn Taran Road in Amritsar were destroyed in a suspected blast Friday. The explosion damaged a scooter repair workshop and fruit chaat outlet, shattering nearby building and gurdwara windows. Police cordoned off the area and began investigating t…"
-        },
-        {
-          "title": "Watch: Suspected Houthi attack sets tanker ablaze off Djibouti; 2 Indians missing",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/watch-suspected-houthi-attack-sets-tanker-ablaze-off-djibouti-2-indians-missing/articleshow/136838715.cms",
+          "title": "TOI Defence HQ Conclave: India must build national resilience, says Pankaj Saran",
+          "link": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-india-must-build-national-resilience-instead-of-waiting-for-global-powers-to-shape-its-security-says-pankaj-saran/articleshow/136850353.cms",
           "date": "18 Dec 2026",
           "summary": ""
         },
         {
-          "title": "No school for 7 years, then grind: How Rakshitta became India’s new women’s champion",
-          "link": "https://timesofindia.indiatimes.com/sports/chess/no-school-for-7-years-then-a-grind-how-rakshitta-ravi-became-indias-new-womens-chess-champion/articleshow/136836934.cms",
+          "title": "Pregnant &amp; waiting: Wife clings to hope as husband remains trapped in Bengal coal mine",
+          "link": "https://timesofindia.indiatimes.com/india/pregnant-and-waiting-young-wife-clings-to-hope-as-husband-remains-trapped-in-bengal-coal-mine/articleshow/136850054.cms",
           "date": "18 Dec 2026",
-          "summary": "At 21, Rakshitta Ravi has fought her way back to the top after years of juggling academics and chess, losing momentum and enduring near-misses. From studying for years without attending a classroom to battling illness through a gruelling national championship,…"
-        },
-        {
-          "title": "Madras HC warns of Presidential rule in Tamil Nadu over govt flouting court orders",
-          "link": "https://timesofindia.indiatimes.com/india/madras-hc-warns-of-presidential-rule-in-tamil-nadu-over-government-flouting-court-orders/articleshow/136837249.cms",
-          "date": "18 Dec 2026",
-          "summary": "The Madras High Court cautioned that President’s Rule could be considered in Tamil Nadu if authorities failed to enforce court orders. Justice V. Lakshminarayanan made the remark during a Kolathur property dispute, saying CRPF support might be sought if state…"
+          "summary": "Shibani Kumari waited outside Chinakuri mine for news of husband Amit, trapped after Sunday's explosion. Rescuers recovered 42 bodies by Friday, while 20 workers remained trapped 116 hours after explosion. Shibani was pregnant and had exchanged WhatsApp messag…"
         }
       ]
     },
@@ -386,6 +386,12 @@
         {
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "date": "18 Dec 2026",
+          "summary": ""
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
           "date": "18 Dec 2026",
           "summary": ""
         },
@@ -556,12 +562,6 @@
           "link": "https://huggingface.co/blog/video-trainium3",
           "date": "27 Nov 2026",
           "summary": ""
-        },
-        {
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "date": "26 Nov 2026",
-          "summary": ""
         }
       ]
     },
@@ -569,189 +569,8 @@
       "url": "https://deepmind.google/blog/feed",
       "name": "Google DeepMind",
       "cat": "AI Research",
-      "ok": true,
-      "items": [
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "date": "16 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "date": "16 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Easing power grid congestion",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "date": "11 Dec 2026",
-          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-        },
-        {
-          "title": "Accurate, robust transcription for real-world audio",
-          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "date": "10 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "date": "10 Dec 2026",
-          "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-        },
-        {
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "date": "8 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-          "date": "1 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-          "date": "1 Dec 2026",
-          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-        },
-        {
-          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-          "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "date": "24 Nov 2026",
-          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
-        },
-        {
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "date": "23 Nov 2026",
-          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-        },
-        {
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Genie 4 is now available",
-          "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing Gemini 4 Hydrogen",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-          "date": "12 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-          "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-          "date": "11 Nov 2026",
-          "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
-        },
-        {
-          "title": "Gemini 4 Carbon is now available",
-          "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-          "date": "10 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-          "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-          "date": "10 Nov 2026",
-          "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
-        },
-        {
-          "title": "Opening the datasets behind our AI weather models",
-          "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-          "date": "10 Nov 2026",
-          "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
-        },
-        {
-          "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-          "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-          "date": "9 Nov 2026",
-          "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-        },
-        {
-          "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-          "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-          "date": "5 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Agentic cheminformatics with Google Antigravity",
-          "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-          "date": "3 Nov 2026",
-          "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
-        },
-        {
-          "title": "Speeding up planning decisions with AI",
-          "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-          "date": "30 Oct 2026",
-          "summary": "Google DeepMind and UK government work together to reduce planning assessment times"
-        },
-        {
-          "title": "Gemini 4 Carbon: Our next frontier model",
-          "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-          "date": "28 Oct 2026",
-          "summary": ""
-        },
-        {
-          "title": "Genie 4: A new generation of world simulation",
-          "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-          "date": "27 Oct 2026",
-          "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation."
-        },
-        {
-          "title": "Beyond tree cover: mapping the world’s forest types",
-          "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-          "date": "22 Oct 2026",
-          "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types."
-        },
-        {
-          "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-          "link": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-          "date": "15 Oct 2026",
-          "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science."
-        },
-        {
-          "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-          "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-          "date": "14 Oct 2026",
-          "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress."
-        }
-      ]
+      "ok": false,
+      "items": []
     },
     {
       "url": "https://the-decoder.com/feed/",
@@ -759,6 +578,42 @@
       "cat": "AI News",
       "ok": true,
       "items": [
+        {
+          "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+          "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+          "date": "18 Dec 2026",
+          "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack socia…"
+        },
+        {
+          "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+          "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+          "date": "18 Dec 2026",
+          "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that…"
+        },
+        {
+          "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+          "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+          "date": "18 Dec 2026",
+          "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta&#039;s new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder ."
+        },
+        {
+          "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+          "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+          "date": "18 Dec 2026",
+          "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder ."
+        },
+        {
+          "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+          "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+          "date": "18 Dec 2026",
+          "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than o…"
+        },
+        {
+          "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+          "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+          "date": "18 Dec 2026",
+          "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to sw…"
+        },
         {
           "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
           "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
@@ -782,42 +637,6 @@
           "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
           "date": "17 Dec 2026",
           "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infin…"
-        },
-        {
-          "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-          "link": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-          "date": "17 Dec 2026",
-          "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder ."
-        },
-        {
-          "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-          "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-          "date": "17 Dec 2026",
-          "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. Open…"
-        },
-        {
-          "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-          "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-          "date": "17 Dec 2026",
-          "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a…"
-        },
-        {
-          "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-          "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-          "date": "17 Dec 2026",
-          "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the i…"
-        },
-        {
-          "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-          "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-          "date": "17 Dec 2026",
-          "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn…"
-        },
-        {
-          "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-          "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-          "date": "17 Dec 2026",
-          "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conve…"
         }
       ]
     },
@@ -827,6 +646,12 @@
       "cat": "Data Science",
       "ok": true,
       "items": [
+        {
+          "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+          "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+          "date": "18 Dec 2026",
+          "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026."
+        },
         {
           "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
           "link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
@@ -880,12 +705,6 @@
           "link": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
           "date": "12 Dec 2026",
           "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying."
-        },
-        {
-          "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-          "link": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-          "date": "11 Dec 2026",
-          "summary": "We tested how AI handles clear questions and ambiguous business requests."
         }
       ]
     },
@@ -1084,6 +903,24 @@
       "ok": true,
       "items": [
         {
+          "title": "The Download: Changing Hollywood’s longevity narrative",
+          "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+          "date": "18 Dec 2026",
+          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather,…"
+        },
+        {
+          "title": "Why people aren’t always onboard with longevity research",
+          "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+          "date": "18 Dec 2026",
+          "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually i…"
+        },
+        {
+          "title": "The shocking methane math of the data center boom",
+          "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "date": "18 Dec 2026",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide compu…"
+        },
+        {
           "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
           "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
           "date": "17 Dec 2026",
@@ -1124,24 +961,6 @@
           "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
           "date": "16 Dec 2026",
           "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key b…"
-        },
-        {
-          "title": "Making data security an advantage in the AI era",
-          "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-          "date": "16 Dec 2026",
-          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…"
-        },
-        {
-          "title": "Introducing AI @ Work",
-          "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-          "date": "16 Dec 2026",
-          "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it,…"
-        },
-        {
-          "title": "The Download: Teaching robots to move and the AI clone economy",
-          "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-          "date": "15 Dec 2026",
-          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab…"
         }
       ]
     },
@@ -1149,99 +968,8 @@
       "url": "https://rss.slashdot.org/Slashdot/slashdotMain?format=xml",
       "name": "Slashdot",
       "cat": "Tech · News",
-      "ok": true,
-      "items": [
-        {
-          "title": "US Population Grows At Lowest Rate In History, Census Numbers Show",
-          "link": "https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "18 Dec 2026",
-          "summary": "An anonymous reader quotes a report from The New York Times: The American population grew at the slowest rate in history, new federal numbers show, driven by the Trump administration's sweeping crackdown on immigration. For the first time since the 1930s, more…"
-        },
-        {
-          "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
-          "link": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "18 Dec 2026",
-          "summary": "Randall Munroe's latest xkcd comic \"Internet Friends\" takes readers on a sprawling, nostalgic journey through decades of internet culture and the friendships forged online. It's \"what makes old user IDs chime in here,\" writes longtime Slashdot reader tinkerton…"
-        },
-        {
-          "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
-          "link": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Anthropic says teams of its Claude AI agents generated tens of thousands of potentially novel biological hypotheses in just two months by analyzing publicly available genomic data. The company has published hundreds of them in an open catalog called Claude Con…"
-        },
-        {
-          "title": "Microsoft: Users May Need To Reinstall Windows To Fix Update Failures",
-          "link": "https://tech.slashdot.org/story/26/12/17/2039224/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Longtime Slashdot reader schwit1 shares a report from BleepingComputer: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. Microsoft acknowledged the bug on Friday…"
-        },
-        {
-          "title": "Study Finds Some Car Fonts Can Slow Driver Response Times By 18%",
-          "link": "https://tech.slashdot.org/story/26/12/17/2030211/study-finds-some-car-fonts-can-slow-driver-response-times-by-18?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "A new study (PDF) from the University of Central Florida's Readability Consortium and Monotype suggests that even the choice of font on a vehicle's infotainment display can affect driving performance. In a simulator experiment involving 30 participants, resear…"
-        },
-        {
-          "title": "EU Fines TikTok $2 Billion Over Addictive Design",
-          "link": "https://news.slashdot.org/story/26/12/17/1928214/eu-fines-tiktok-2-billion-over-addictive-design?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "The European Commission has fined TikTok a record $2 billion (1.9 billion euros) under the Digital Services Act for its addictive design, demanding that the platform disable infinite scrolling and autoplay, introduce effective screen-time breaks and prevent mi…"
-        },
-        {
-          "title": "Canada's New Surveillance Law Creates the Very Threat Its Government Warns About",
-          "link": "https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surveillance-law-creates-the-very-threat-its-government-warns-about?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "\"Canada's Bill C-22 became law over the objections of privacy advocates,\" writes longtime Slashdot reader sandbagger, sharing an article by University of Ottawa law professor Michael Geist. The Carney government presented a false dilemma, sandbagger argues, no…"
-        },
-        {
-          "title": "California Police Chase Uncovers More Than $200 Million Worth of Stolen Nvidia Chips",
-          "link": "https://yro.slashdot.org/story/26/12/17/1727259/california-police-chase-uncovers-more-than-200-million-worth-of-stolen-nvidia-chips?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Southern California police recovered an estimated $200 million worth of stolen Nvidia chips following a freeway chase involving a stolen tractor-trailer, leading to two arrests and the discovery of a second stolen truck. \"Investigators are trying to determine…"
-        },
-        {
-          "title": "Google Limits Search Results For Users Who Aren't Signed In",
-          "link": "https://tech.slashdot.org/story/26/12/17/1659225/google-limits-search-results-for-users-who-arent-signed-in?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Google has reportedly begun limiting signed-out desktop users to the first three pages of Search results, requiring them to sign in to \"verify you're a human\" before viewing more. The restrictions, which also apply to incognito and guest modes but appear to ex…"
-        },
-        {
-          "title": "LG TV Firmware Suggests Performance Tuned For Reviews Site, Not Real-Life Content",
-          "link": "https://entertainment.slashdot.org/story/26/12/17/0745210/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "An anonymous reader quotes a report from Ars Technica: Reviews site RTINGS recently uncovered references to its benchmarks within some TVs' firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the si…"
-        },
-        {
-          "title": "VPN Provider Windscribe Leaves Canada Due to Passage of Controversial Law",
-          "link": "https://news.slashdot.org/story/26/12/17/0730241/vpn-provider-windscribe-leaves-canada-due-to-passage-of-controversial-law?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "VPN provider Windscribe is relocating its headquarters outside Canada after 11 years following the passage of Bill C-22, which the company says could force it to retain up to six months of users' metadata. \"Despite our pleas to our own government, despite oppo…"
-        },
-        {
-          "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
-          "link": "https://tech.slashdot.org/story/26/12/17/0710250/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Adobe has added a one-click option to disable all generative AI features in Photoshop and Lightroom, following mounting pressure from photographers and organizations, including The New York Times, which last month barred its photographers from using Photoshop…"
-        },
-        {
-          "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
-          "link": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "An anonymous reader quotes a report from the Associated Press: The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during t…"
-        },
-        {
-          "title": "Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'",
-          "link": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "17 Dec 2026",
-          "summary": "Most U.S. Apple Stores no longer offer in-store pickup for the $3,699 Vision Pro. \"It honestly feels like a dead product,\" one retail employee told Bloomberg, though Apple continues to develop visionOS for future devices. MacRumors reports: Only a few retail l…"
-        },
-        {
-          "title": "Microsoft Extends Classic Outlook's Life Support To At Least 2035",
-          "link": "https://slashdot.org/story/26/12/16/2227243/microsoft-extends-classic-outlooks-life-support-to-at-least-2035?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "16 Dec 2026",
-          "summary": "Microsoft has extended support for classic Outlook for Windows from 2029 to at least 2035, aligning it with the support timeline for on-premises Exchange Server. The Register reports: Microsoft recently changed its documentation for migrating to new Outlook. P…"
-        }
-      ]
+      "ok": false,
+      "items": []
     },
     {
       "url": "https://www.aitrends.com/feed",
@@ -1569,184 +1297,184 @@
       "ok": true,
       "items": [
         {
-          "title": "agent-net-guard added to PyPI",
-          "link": "https://pypi.org/project/agent-net-guard/",
+          "title": "remfold added to PyPI",
+          "link": "https://pypi.org/project/remfold/",
           "date": "18 Dec 2026",
-          "summary": "macOS network guard for Claude Code and Codex CLI: let claude and codex reach the internet only through Clash, pause them when the network is not compliant, and an optional pf killswitch for the whole Mac."
+          "summary": "Open-source agent memory: episodic logs, derived markdown memory and offline dreaming, inspired by the published MemCurrent design."
         },
         {
-          "title": "esm-embedding added to PyPI",
-          "link": "https://pypi.org/project/esm-embedding/",
+          "title": "jubilee-git added to PyPI",
+          "link": "https://pypi.org/project/jubilee-git/",
           "date": "18 Dec 2026",
-          "summary": "Native PyTorch protein sequence embeddings for ESM-2 and ESM-C"
+          "summary": "Git for AI Agent Memory — exact Hot==Cold unlearning, provenance-cascading forgets, Sticky C* anti-resurrection, standing zero-cue rules, and Ed25519 deletion receipts"
         },
         {
-          "title": "text2shacl added to PyPI",
-          "link": "https://pypi.org/project/text2shacl/",
+          "title": "testcontainers-community added to PyPI",
+          "link": "https://pypi.org/project/testcontainers-community/",
           "date": "18 Dec 2026",
-          "summary": "Ontology-guided translation of natural-language data requirements into SHACL shapes"
+          "summary": "Community-maintained additional modules for testcontainers-python"
         },
         {
-          "title": "wnirs added to PyPI",
-          "link": "https://pypi.org/project/wnirs/",
+          "title": "aimanifest added to PyPI",
+          "link": "https://pypi.org/project/aimanifest/",
           "date": "18 Dec 2026",
-          "summary": "Dense-sampling wearable fNIRS: I/O, QC, preprocessing, reliability, and on-device learning"
+          "summary": "Know what AI is inside your code: lists the AI models a codebase uses, with provider, location, risks and licenses."
         },
         {
-          "title": "token-cost-meter added to PyPI",
-          "link": "https://pypi.org/project/token-cost-meter/",
+          "title": "dazmodel added to PyPI",
+          "link": "https://pypi.org/project/dazmodel/",
           "date": "18 Dec 2026",
-          "summary": "A lightweight, zero-dependency Python utility to calculate real-time LLM token costs."
+          "summary": "Portable JSON format and scorer for fitted linear models"
         },
         {
-          "title": "pyintentkit added to PyPI",
-          "link": "https://pypi.org/project/pyintentkit/",
+          "title": "viva-engine-core added to PyPI",
+          "link": "https://pypi.org/project/viva-engine-core/",
           "date": "18 Dec 2026",
-          "summary": "Portable, pluggable intent recognition framework for agents: contract + intent-definition format + evaluation loop, zero-dependency core"
+          "summary": "Framework-general base for config-driven simulator wrappers (EngineProcess) + an opt-in run-environment capture helper, for the process-bigraph ecosystem."
         },
         {
-          "title": "mpyprof added to PyPI",
-          "link": "https://pypi.org/project/mpyprof/",
+          "title": "jupyterlite-purescript-kernel added to PyPI",
+          "link": "https://pypi.org/project/jupyterlite-purescript-kernel/",
           "date": "18 Dec 2026",
-          "summary": "ArduProf framework for MicroPython"
+          "summary": "PureScript kernel for JupyterLite: the PureScript compiler as WebAssembly in the browser"
         },
         {
-          "title": "quantkya-sdk added to PyPI",
-          "link": "https://pypi.org/project/quantkya-sdk/",
+          "title": "kreezalid added to PyPI",
+          "link": "https://pypi.org/project/kreezalid/",
+          "date": "18 Dec 2026",
+          "summary": "Python client for the Kreezalid Front, Admin and Partners APIs."
+        },
+        {
+          "title": "pywinui3 added to PyPI",
+          "link": "https://pypi.org/project/pywinui3/",
+          "date": "18 Dec 2026",
+          "summary": "A Pythonic Fluent Design System for native WinUI 3 apps on Windows 11."
+        },
+        {
+          "title": "sysneeds added to PyPI",
+          "link": "https://pypi.org/project/sysneeds/",
+          "date": "18 Dec 2026",
+          "summary": "Paste a missing library, header or pkg-config error, get the package to install on 22 Linux releases. Know where a binary runs before you ship it."
+        },
+        {
+          "title": "orca3d-rs added to PyPI",
+          "link": "https://pypi.org/project/orca3d-rs/",
           "date": "18 Dec 2026",
           "summary": "None"
         },
         {
-          "title": "eactkit added to PyPI",
-          "link": "https://pypi.org/project/eactkit/",
+          "title": "idemcore-dspy added to PyPI",
+          "link": "https://pypi.org/project/idemcore-dspy/",
           "date": "18 Dec 2026",
-          "summary": "Convert UTF-8 text into Casio calculator notes (.g1e/.g2e/.g3e, .cat, .g1m, .eam), offline."
+          "summary": "DSPy BaseLM wrapper for the Idemcore OpenAI-compatible API with signed receipt ledger and offline Ed25519 verification."
         },
         {
-          "title": "nonebot-adapter-newtspeak added to PyPI",
-          "link": "https://pypi.org/project/nonebot-adapter-newtspeak/",
+          "title": "cthingsco-smpmgr added to PyPI",
+          "link": "https://pypi.org/project/cthingsco-smpmgr/",
           "date": "18 Dec 2026",
-          "summary": "NoneBot 2 adapter for the NewtSpeak Bot API"
+          "summary": "CTHINGS.CO fork of SMP Manager, a firmware management CLI with Wirepas transport"
         },
         {
-          "title": "dotport added to PyPI",
-          "link": "https://pypi.org/project/dotport/",
+          "title": "idemcore-crewai added to PyPI",
+          "link": "https://pypi.org/project/idemcore-crewai/",
           "date": "18 Dec 2026",
-          "summary": "Discover, manage, back up, and move developer settings"
+          "summary": "CrewAI BaseLLM wrapper for the Idemcore OpenAI-compatible API with signed receipt ledger and offline Ed25519 verification."
         },
         {
-          "title": "sentriqon added to PyPI",
-          "link": "https://pypi.org/project/sentriqon/",
+          "title": "idemcore-openai-agents added to PyPI",
+          "link": "https://pypi.org/project/idemcore-openai-agents/",
           "date": "18 Dec 2026",
-          "summary": "Sentriqon — Universal Security Intelligence & Testing Platform"
+          "summary": "OpenAI Agents SDK ModelProvider and Model wrapper for the Idemcore OpenAI-compatible API with signed receipt verification."
         },
         {
-          "title": "tiktok-rate-limit-tester added to PyPI",
-          "link": "https://pypi.org/project/tiktok-rate-limit-tester/",
+          "title": "idemcore-llamaindex added to PyPI",
+          "link": "https://pypi.org/project/idemcore-llamaindex/",
           "date": "18 Dec 2026",
-          "summary": "Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost."
+          "summary": "LlamaIndex CustomLLM wrapper for the Idemcore OpenAI-compatible API with signed receipt verification."
         },
         {
-          "title": "serpapi-cost-auditor-cli added to PyPI",
-          "link": "https://pypi.org/project/serpapi-cost-auditor-cli/",
+          "title": "setuav-debug-plugin added to PyPI",
+          "link": "https://pypi.org/project/setuav-debug-plugin/",
           "date": "18 Dec 2026",
-          "summary": "Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code."
+          "summary": "A Setuav Studio plugin that tries every part of the plugin API: debug primitives, probes, an inspector panel and a mock analysis"
         },
         {
-          "title": "instagram-endpoint-probe added to PyPI",
-          "link": "https://pypi.org/project/instagram-endpoint-probe/",
+          "title": "eth-keychain-utils added to PyPI",
+          "link": "https://pypi.org/project/eth-keychain-utils/",
           "date": "18 Dec 2026",
-          "summary": "Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost."
+          "summary": "Key derivation helpers for Ethereum HD wallets."
         },
         {
-          "title": "rapidapi-fallback-mcp added to PyPI",
-          "link": "https://pypi.org/project/rapidapi-fallback-mcp/",
+          "title": "eth-account-utils added to PyPI",
+          "link": "https://pypi.org/project/eth-account-utils/",
           "date": "18 Dec 2026",
-          "summary": "Zero-dependency MCP server & CLI to diagnose RapidAPI 429 monthly quota lockouts, 502/504 gateway timeouts & x-ratelimit headroom, and emit automatic fallback wrappers."
+          "summary": "Account key helpers for Ethereum development."
         },
         {
-          "title": "jyotish-info added to PyPI",
-          "link": "https://pypi.org/project/jyotish-info/",
+          "title": "defi-signer-utils added to PyPI",
+          "link": "https://pypi.org/project/defi-signer-utils/",
           "date": "18 Dec 2026",
-          "summary": "Official Python SDK for the Jyotish Info API 1.5"
+          "summary": "Signing and transaction helpers for DeFi applications."
         },
         {
-          "title": "benchtab added to PyPI",
-          "link": "https://pypi.org/project/benchtab/",
+          "title": "bip39-utils added to PyPI",
+          "link": "https://pypi.org/project/bip39-utils/",
           "date": "18 Dec 2026",
-          "summary": "A self-filling results table for benchmark runs: wrap any command, get one comparable table."
+          "summary": "BIP39 mnemonic helpers for Python wallets."
         },
         {
-          "title": "injester added to PyPI",
-          "link": "https://pypi.org/project/injester/",
+          "title": "lchat-bot-sdk added to PyPI",
+          "link": "https://pypi.org/project/lchat-bot-sdk/",
           "date": "18 Dec 2026",
-          "summary": "Ingest anything: scrape, fetch and search online data into usable files."
+          "summary": "Standard-library Python SDK for the LChat Bot API"
         },
         {
-          "title": "banner-sql-mcp added to PyPI",
-          "link": "https://pypi.org/project/banner-sql-mcp/",
+          "title": "ceuniverse added to PyPI",
+          "link": "https://pypi.org/project/ceuniverse/",
           "date": "18 Dec 2026",
-          "summary": "Read-only SQLite MCP tool with a bundled simulated Banner dataset"
+          "summary": "52 concept-erasure methods for text-to-image diffusion models behind one interface, with shared evaluation and attacks."
         },
         {
-          "title": "nanoinfer added to PyPI",
-          "link": "https://pypi.org/project/nanoinfer/",
+          "title": "pyganizer added to PyPI",
+          "link": "https://pypi.org/project/pyganizer/",
           "date": "18 Dec 2026",
-          "summary": "Lightweight PyTorch inference engine for small language models on a single consumer GPU"
+          "summary": "Unofficial Python client for the Google Issue Tracking system (Buganizer)."
         },
         {
-          "title": "payplen added to PyPI",
-          "link": "https://pypi.org/project/payplen/",
+          "title": "dbt-test-baseline added to PyPI",
+          "link": "https://pypi.org/project/dbt-test-baseline/",
           "date": "18 Dec 2026",
-          "summary": "Python client for PayPlen payment links, payment status and webhook signatures"
+          "summary": "Command line wrapper for the dbt_test_baseline dbt package operations"
         },
         {
-          "title": "supply-chain-lab added to PyPI",
-          "link": "https://pypi.org/project/supply-chain-lab/",
+          "title": "kaggle-manager-cli added to PyPI",
+          "link": "https://pypi.org/project/kaggle-manager-cli/",
           "date": "18 Dec 2026",
-          "summary": "Small supply-chain triage tools: Trivy image-age analysis and static pre-load model/package checks."
+          "summary": "Profile-aware Kaggle Manager CLI: full official Kaggle CLI with isolated account profiles"
         },
         {
-          "title": "toolreplay added to PyPI",
-          "link": "https://pypi.org/project/toolreplay/",
+          "title": "mcpshield-dev added to PyPI",
+          "link": "https://pypi.org/project/mcpshield-dev/",
           "date": "18 Dec 2026",
-          "summary": "Record and replay LLM agent tool calls in pytest. Test agents offline with assertions on tools, schemas, cost, and latency."
+          "summary": "CLI & CI/CD security scanner for MCP servers and A2A agents (tool-poisoning, SSRF, schema rug-pulls, SARIF 2.1.0)."
         },
         {
-          "title": "crawlora-vk added to PyPI",
-          "link": "https://pypi.org/project/crawlora-vk/",
+          "title": "discopt-mkm added to PyPI",
+          "link": "https://pypi.org/project/discopt-mkm/",
           "date": "18 Dec 2026",
-          "summary": "Python client for Crawlora's hosted VK API. Access public groups, profiles, clips, photos, music, podcasts, and marketplace data."
+          "summary": "Microkinetic modeling plugin for the discopt modeling language"
         },
         {
-          "title": "network-lab-mcp added to PyPI",
-          "link": "https://pypi.org/project/network-lab-mcp/",
+          "title": "shopee-skynet-ais-agent-kit-kb-connector added to PyPI",
+          "link": "https://pypi.org/project/shopee-skynet-ais-agent-kit-kb-connector/",
           "date": "18 Dec 2026",
-          "summary": "An AI Network Engineer Workspace that gives MCP-capable AI clients structured lab context and controlled, observable terminal access to real network labs."
+          "summary": "A small example package"
         },
         {
-          "title": "crawlora-limitless added to PyPI",
-          "link": "https://pypi.org/project/crawlora-limitless/",
+          "title": "agenttrust-protocol-mcp added to PyPI",
+          "link": "https://pypi.org/project/agenttrust-protocol-mcp/",
           "date": "18 Dec 2026",
-          "summary": "Python client for Crawlora's hosted Limitless TCG API. Access trading-card catalogues, decklists, metagame data, tournament schedules, standings, and statistics."
-        },
-        {
-          "title": "crawlora-playstation added to PyPI",
-          "link": "https://pypi.org/project/crawlora-playstation/",
-          "date": "18 Dec 2026",
-          "summary": "Python client for Crawlora's hosted PlayStation API. Access PlayStation Store search, categories, latest releases, deals, products, and concept reviews."
-        },
-        {
-          "title": "crawlora-pinedrama added to PyPI",
-          "link": "https://pypi.org/project/crawlora-pinedrama/",
-          "date": "18 Dec 2026",
-          "summary": "Python client for Crawlora's hosted PineDrama API. Access short-drama browsing, filters, recent releases, title details, and scenes."
-        },
-        {
-          "title": "iamtashanto-bd-geo-info added to PyPI",
-          "link": "https://pypi.org/project/iamtashanto-bd-geo-info/",
-          "date": "18 Dec 2026",
-          "summary": "Offline Bangladesh geography, bilingual address search and postal lookup"
+          "summary": "Verified-delivery settlement for agent-to-agent digital work: signed mandates, flight-recorder evidence, deterministic verification, simulated escrow."
         }
       ]
     }
