@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T02:55:58Z",
+  "generated": "2026-12-20T08:55:37Z",
   "feeds": [
     {
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
@@ -7,6 +7,30 @@
       "cat": "Business · India",
       "ok": true,
       "items": [
+        {
+          "title": "Dividends, stock split &amp; bonus issue: GAIL among 3 stocks turning ex-record date this Christmas week. Do you own any?",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dividends-stock-split-bonus-issue-gail-among-3-stocks-turning-ex-record-date-this-christmas-week-do-you-own-any/articleshow/136889652.cms",
+          "date": "20 Dec 2026",
+          "summary": "Around three companies have scheduled record dates for bonus issues, stock splits and dividends during the holiday-shortened week of December 21–25. Investors must hold the shares in their demat accounts by the respective record dates to qualify for these corp…"
+        },
+        {
+          "title": "Wealth Erosion! 5 penny stocks plunge up to 66% in last 1-yr. Do you own any?",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
+          "date": "20 Dec 2026",
+          "summary": ""
+        },
+        {
+          "title": "MF NFOs: Two new funds will open for subscription this week. Check details",
+          "link": "https://economictimes.indiatimes.com/mf/analysis/mutual-fund-nfos-2-new-funds-will-open-for-subscription-this-week-check-dates-and-key-details/slideshow/136889259.cms",
+          "date": "20 Dec 2026",
+          "summary": "Two passive funds from the same fund houses open for subscription this week, according to ACE MF data. The Motilal Oswal Nifty Energy Index Fund opens on 22 December and closes on 31 December."
+        },
+        {
+          "title": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-nifty-bulls-deliver-a-santa-claus-rally-5-factors-to-decide-d-streets-fate-this-week/articleshow/136889273.cms",
+          "date": "20 Dec 2026",
+          "summary": "Indian equities head into a holiday-shortened week on a cautious note, with the Nifty 50 down about 0.75% and the Sensex about 1.12% last week and the Nifty still short of 26,000."
+        },
         {
           "title": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
@@ -18,30 +42,6 @@
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
           "date": "19 Dec 2026",
           "summary": "Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Technical indicators signal resilience but no decisive breakout. Financial services, IT and PSU banks retain relative strength, while selective stock picking and profit…"
-        },
-        {
-          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/pharma-stocks-soar/slideshow/136873033.cms",
-          "date": "19 Dec 2026",
-          "summary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. The rally has been driven by growing optimism around the global GLP-1 weight loss drug opportunity, parti…"
-        },
-        {
-          "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
-          "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
-          "date": "19 Dec 2026",
-          "summary": "Bitcoin faces mounting pressure as rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. With government bonds offering nearly 5% returns, the cryptocurrency’s lack of income, declining prices and weakening investor de…"
-        },
-        {
-          "title": "Saurabh Mukherjea-led Marcellus Mutual Fund files draft document with Sebi for its first fund, a flexi cap fund",
-          "link": "https://economictimes.indiatimes.com/mf/mf-news/saurabh-mukherjea-led-marcellus-mutual-fund-files-draft-document-with-sebi-for-its-first-fund-a-flexi-cap-fund/articleshow/136872732.cms",
-          "date": "19 Dec 2026",
-          "summary": "Marcellus Mutual Fund has filed its draft papers with SEBI for its first offering, a flexi cap fund. Managed by Krishnan V R, the scheme will use a rule-based stock selection strategy, forensic screening and invest across market capitalisations."
-        },
-        {
-          "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short liquidations",
-          "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoin-trades-at-47k-after-rallying-over-5-in-a-day-as-us-stock-gains-fuel-crypto-recovery-and-short-liquidations/articleshow/136873072.cms",
-          "date": "19 Dec 2026",
-          "summary": "Bitcoin surged 5.73% to $47,170 as gains in US equities boosted crypto sentiment and triggered short liquidations. Ethereum climbed over 10%, while global crypto market capitalisation rose 4.5%. However, extreme investor fear and medium-term losses cloud recov…"
         },
         {
           "title": "RBI special windows seen big enough to bring in $100B",
@@ -196,52 +196,76 @@
       "ok": true,
       "items": [
         {
-          "title": "Shubman creates history, becomes 1st batter with 3 ODI scores of 150-plus in a year",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/shubman-gill-scripts-history-becomes-first-batter-to-achieve-unprecedented-odi-feat/articleshow/136881501.cms",
-          "date": "20 Dec 2026",
-          "summary": "Shubman Gill set an ODI record in 2026, scoring three innings of at least 150 runs. His unbeaten 172 against Sri Lanka secured India’s nine-wicket victory in the decider. He also made 154 against Afghanistan and an unbeaten 223 against West Indies. Gill and Vi…"
-        },
-        {
-          "title": "Watch: Stone-pelting, bonfires, chaos as thousands protest Eisenkot govt in Israel",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-protests-turn-violent-thousands-rally-against-eisenkot-govt-as-netanyahu-calls-for-ouster-watch/articleshow/136888329.cms",
+          "title": "OTP breached, 1,113 transfers: How Rs 92cr was stolen from Bank of Maharashtra",
+          "link": "https://timesofindia.indiatimes.com/india/otp-breached-1113-transfers-how-rs-92cr-was-stolen-from-bank-of-maharashtra/articleshow/136891369.cms",
           "date": "20 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Time to prepare a different kind of military: CDS Gen NS Raja Subramani",
-          "link": "https://timesofindia.indiatimes.com/defence/news/time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja-subramani/articleshow/136884731.cms",
-          "date": "20 Dec 2026",
-          "summary": "At a defence conclave, CDS NS Raja Subramani urged India to strengthen military and societal systems for future wars, arguing that nations quick to absorb, adapt and deploy technology gain an advantage. Delegates discussed theatre commands, warfare technology,…"
-        },
-        {
-          "title": "Australia’s home affairs unit hacked in non-stop wave of attacks",
-          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/australias-home-affairs-department-reports-cyberattack-amid-spate-of-attacks-on-major-firms/articleshow/136888181.cms",
+          "title": "Iran bans GTA VI over violence, sexual content",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/iran-bans-gta-vi-over-violence-sexual-content/articleshow/136892221.cms",
           "date": "20 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Palantir CEO Alex Karp says he can spot future 'Mafia' members in 2 minutes",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/palantir-ceo-alex-karp-says-that-he-can-tell-within-two-minutes-if-someone-can-be-part-of-the-popular-palantir-mafia-says-if-you-ask-the-question-that-stanford-harvard-yale-person-has-answered-a-thousand-times-all-you-are-/articleshow/136869837.cms",
+          "title": "Rajasthan civic body VP dies after woman pins him down in bathtub at Jaipur hotel",
+          "link": "https://timesofindia.indiatimes.com/city/jaipur/woman-held-after-police-say-jhanwar-was-pushed-into-bathtub-pinned-down/articleshow/136882016.cms",
           "date": "19 Dec 2026",
-          "summary": "Palantir CEO Alex Karp says he can often tell within two minutes whether a job candidate is right for the company. Rather than prestigious degrees or rehearsed interview answers, Karp looks for independent thinkers with exceptional strengths in specific areas,…"
+          "summary": "Jaipur police arrested Atifa after Narayan Jhanwar died during an alleged altercation at a hotel. Police said both had consumed alcohol before an argument reportedly escalated into a physical confrontation. Atifa allegedly pushed Jhanwar into a bathtub and res…"
         },
         {
-          "title": "Rs 138 crore! Travis Head offered record-breaking deal by PSL",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/rs-138-crore-travis-head-offered-record-breaking-deal-by-psl-franchise-multan-sultans/articleshow/136888191.cms",
+          "title": "Parallax: Science needs the freedom to fail",
+          "link": "https://timesofindia.indiatimes.com/science/science-needs-the-freedom-to-fail/articleshow/136888384.cms",
           "date": "20 Dec 2026",
-          "summary": "Australia batter Travis Head has reportedly received an offer from Multan Sultans worth AUD 23.2 million. If accepted, the deal would run across three years, begin in 2028 and set a franchise cricket record. Broadcaster 7Cricket said the offer came from the te…"
+          "summary": ""
         },
         {
-          "title": "Washington appeals court awards Seattle home to father, reverses $378,115 payout",
-          "link": "https://timesofindia.indiatimes.com/world/us/a-seattle-woman-who-never-married-her-sons-father-was-awarded-378115-from-the-west-seattle-house-they-shared-but-a-washington-appeals-court-has-reversed-it-and-given-him-the-entire-home/articleshow/136871632.cms",
+          "title": "California bans popular kitchen 'accessory' made with engineered stone",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/california-becomes-first-us-state-to-announce-ban-on-popular-kitchen-accessory-made-with-engineered-stone-australia-did-it-in-2024-as-fears-grow-of-/articleshow/136892030.cms",
           "date": "20 Dec 2026",
-          "summary": "A Washington appeals court overturned Laura Keys’s property award, ruling Zachary Warren owns the California Avenue home. Warren bought the West Seattle house in 2013, before the couple lived together, using his own funds. After their 2020 separation, Keys rec…"
+          "summary": "California approved an emergency ban on engineered stone with high silica content, effective February 2027. State reports cited over 700 worker silicosis cases and at least 40 deaths since 2019. Cutting and polishing countertops releases silica particles worke…"
         },
         {
-          "title": "Sisters object to father's pension for unmarried woman; HC orders its release",
-          "link": "https://timesofindia.indiatimes.com/city/guwahati/an-unmarried-tripura-woman-was-denied-fathers-family-pension-after-her-two-married-sisters-objected-to-its-transfer-her-father-a-police-constable-died-in-1978-and-the-high-court-has-now-ordered-authorities-to-release-pension-within-three-months/articleshow/136888209.cms",
+          "title": "Thousands of Indian tech professionals return from US amid H-1B visa uncertainty",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/thousands-of-indian-tech-professionals-return-from-us-amid-h-1b-visa-uncertainty/articleshow/136892142.cms",
           "date": "20 Dec 2026",
-          "summary": "The Tripura High Court ordered family pension for an unmarried woman after her mother's death. Her father, a Tripura Police constable, died in 1978, and her mother received family pension. After her mother's death, she applied for transfer with certificates co…"
+          "summary": "Indian professionals are returning from the United States as uncertainty over H-1B rules, technology layoffs, and immigration policy reshapes career plans. TeamLease reported returns rising from 9,700 in 2024 to 15,100 in 2025, with visa concerns and job cuts…"
+        },
+        {
+          "title": "Homeless Alabama student earns 4.5 GPA; wins four-year Harvard scholarship",
+          "link": "https://timesofindia.indiatimes.com/world/us/meet-jaiden-craig-the-alabama-student-experiencing-homelessness-who-earned-a-4-5-gpa-and-scored-33/36-on-the-act-how-he-secured-a-four-year-scholarship-to-harvard/articleshow/136871022.cms",
+          "date": "20 Dec 2026",
+          "summary": ""
+        },
+        {
+          "title": "'I had a chat with Gambhir and Gill': Ishan Kishan on batting at No. 4",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/i-had-a-chat-with-gautam-gambhir-and-shubman-gill-ishan-kishan-on-batting-at-no-4/articleshow/136892239.cms",
+          "date": "20 Dec 2026",
+          "summary": "Shubman Gill and Virat Kohli shared an unbeaten 273-run stand to guide India to a nine-wicket win in the series decider at the Narendra Modi Stadium in Ahmedabad. India chased down the target of 312 with 16 balls to spare and won the three-match series 2-1."
+        },
+        {
+          "title": "Vishal Sikka sees huge AI opportunity, but Indian universities worry him",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/vishal-sikka-sees-enormous-opportunity-with-ai-and-that-there-is-enough-work-for-everybody-to-transform-the-world-as-we-know-it-but-says-what-keeps-him-awake-at-night-is-that-universities-in-india-are-/articleshow/136890367.cms",
+          "date": "20 Dec 2026",
+          "summary": "Vishal Sikka said artificial intelligence offered major opportunities, but warned that Indian universities continued teaching skills machines could perform. He questioned degrees focused on administering Cisco routers and building Power BI dashboards, saying A…"
+        },
+        {
+          "title": "Rs 2.5-crore aircraft parts stolen from Air India, 15 ex-employees, 2 firms named in FIR",
+          "link": "https://timesofindia.indiatimes.com/city/delhi/15-persons-2-firms-named-in-air-india-aircraft-spares-theft-complaint/articleshow/136882866.cms",
+          "date": "20 Dec 2026",
+          "summary": "Delhi Police has opened an investigation into alleged theft and illegal sale of Air India aircraft components. The FIR names an unknown accused, although Air India identified 15 individuals and two companies in its complaint. The case emerged after attempted p…"
+        },
+        {
+          "title": "Punjab-born teen builds $50 smart glasses to help blind people avoid obstacles",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-punjab-born-18-year-old-student-in-california-built-smart-glasses-that-vibrate-to-warn-blind-people-of-obstacles-after-a-friend-lost-her-sight-in-a-crash-each-pair-costs-about-50-and-he-has-donated-every-pair-he-made/articleshow/136890262.cms",
+          "date": "20 Dec 2026",
+          "summary": "After Kapoor developed EchoPath glasses when a friend lost her sight in a car accident. A camera detects obstacles, while vibrations tell wearers their direction and distance. Kapoor builds each pair himself using 3D-printed frames and components that cost abo…"
+        },
+        {
+          "title": "Mississippi farmer planted cover crops in 1979; wins $10k award 47 years later",
+          "link": "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms",
+          "date": "20 Dec 2026",
+          "summary": "The Taylor family received the 2026 Mississippi Leopold Conservation Award for decades of farmland stewardship. Sledge Taylor began planting cover crops in 1979, shaping the family's approach for generations. At Buckeye Farms, crops, cattle, timber, grazing an…"
         },
         {
           "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning: AI may fool us",
@@ -250,46 +274,22 @@
           "summary": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned from Google, warning that AI is moving faster than AI safety research can keep up. He says AI models are getting better at hiding their thinking, and that reading their step-by-step reas…"
         },
         {
-          "title": "Christmas truce broken: 3 Kuki festival shoppers shot at in Manipur, 2 of them critical",
-          "link": "https://timesofindia.indiatimes.com/city/guwahati/jolt-to-xmas-truce-appeal-as-firing-injures-3-kuki-zo-shoppers-in-manipur/articleshow/136883505.cms",
+          "title": "British Army veteran turns Michael Jackson obsession into 150,000-ticket career",
+          "link": "https://timesofindia.indiatimes.com/world/uk/he-watched-michael-jackson-every-day-at-four-served-in-the-british-army-in-iraq-at-17-and-now-sells-150000-tickets-how-craig-harrison-turned-his-childhood-obsession-into-a-thriving-tribute-career/articleshow/136859302.cms",
+          "date": "18 Dec 2026",
+          "summary": "A childhood obsession with Michael Jackson turned former British soldier Craig Harrison into a successful tribute performer. After discovering Jackson at four and serving in Iraq, he began performing in local pubs before building his own production, Man in the…"
+        },
+        {
+          "title": "'Character, conviction': Gambhir's special post after India's ODI series win",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/character-conviction-and-collective-effort-gautam-gambhirs-special-post-after-indias-odi-series-win-over-sri-lanka/articleshow/136889300.cms",
           "date": "20 Dec 2026",
-          "summary": "Three Kuki-Zo people were shot while returning from Christmas shopping in Manipur’s Kangpokpi district, ending a five-week lull. Two women remained critically injured, while a man suffered a hand wound and lost a finger. Police revised an initial death report,…"
+          "summary": "India head coach Gautam Gambhir celebrated the team's 2-1 ODI series win over Sri Lanka, praising their performance on X: \"Character, conviction and collective effort! Well done, Team India!\" Shubman Gill (172*) and Virat Kohli (107*) shared an unbeaten 273-ru…"
         },
         {
-          "title": "Rhode Island captain's fish tag reveals bluefin tuna grew 85-fold in weight",
-          "link": "https://timesofindia.indiatimes.com/world/us/a-rhode-island-boat-captain-spent-decades-tagging-fish-to-track-their-movements-one-of-his-tags-recovered-by-a-canadian-fisherman-in-2013-revealed-that-a-young-bluefin-had-grown-more-than-85-fold-in-weight/articleshow/136884004.cms",
+          "title": "All-party meet: Congress seeks special debate on tribal unrest, SIR in Parliament",
+          "link": "https://timesofindia.indiatimes.com/india/all-party-meet-congress-seeks-special-debate-on-tribal-unrest-sir-in-parliament/articleshow/136890932.cms",
           "date": "20 Dec 2026",
-          "summary": "In 1997, Al Anderson tagged and released a 14-pound bluefin tuna near Rhode Island. A Nova Scotia fisherman recaught the fish in 2013, now weighing more than 1,200 pounds—an increase of over 1,186 pounds. Though its route remained unknown, the tag provided a r…"
-        },
-        {
-          "title": "NY homeowners built garage taller than allowed; court upholds denial of waiver",
-          "link": "https://timesofindia.indiatimes.com/world/us/in-2023-new-york-homeowners-built-a-detached-two-car-garage-that-was-taller-than-allowed-and-sat-in-front-of-their-house-the-town-refused-to-grant-exceptions-and-appeals-judges-have-now-upheld-that-decision/articleshow/136877387.cms",
-          "date": "19 Dec 2026",
-          "summary": "New York appeals judges upheld the denial of variances for the Loscos’ detached garage. It exceeded height limits and stood closer to the street than the couple’s Levittown home. Hempstead’s board rejected the application after a public hearing in September 20…"
-        },
-        {
-          "title": "Anthropic IPO gives America its new richest self-made woman, to donate 80% of her wealth",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
-          "date": "17 Dec 2026",
-          "summary": "Daniela Amodei's fortune rose after Anthropic listed, making her America's richest self-made woman, according to estimates. Anthropic listed in November 2026 at $1.5 trillion, and its market value later exceeded $1.7 trillion. Amodei holds about 1.4 per cent o…"
-        },
-        {
-          "title": "Mother urges schools to change morning timings amid freezing winter cold",
-          "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/we-dont-even-need-to-go-to-the-mountains-to-enjoy-real-winter-mother-asks-schools-to-change-morning-timings-for-children-in-in-freezing-winter-cold-social-media-react/articleshow/136848904.cms",
-          "date": "20 Dec 2026",
-          "summary": "Sakshi Vora called on schools to start later, pointing to thick fog, cold mornings, and the strain early routines place on families. She described parents waking before dawn, layering children’s clothing, and escorting them to bus stops. Her video sparked mixe…"
-        },
-        {
-          "title": "Dentist found hanging at Congress MP Tariq Anwar’s residence in Patna",
-          "link": "https://timesofindia.indiatimes.com/city/patna/dentist-found-hanging-at-congress-mps-residence-in-patna/articleshow/136879945.cms",
-          "date": "19 Dec 2026",
-          "summary": "Police found dentist Waris Hayat Khan hanging at MP Tariq Anwar’s Patna guesthouse on Friday. He had left home on December 17, telling his father he planned to meet friends. Police traced his phone to the property, then found him after opening a locked room. F…"
-        },
-        {
-          "title": "'Only those 20 players': Shubman Gill reveals India's ODI World Cup plan",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/only-those-20-players-shubman-gill-reveals-indias-odi-world-cup-plan/articleshow/136888121.cms",
-          "date": "20 Dec 2026",
-          "summary": "With less than a year left for the 50-over World Cup, India are looking to settle their team combinations and give the selected players enough opportunities before the tournament. India are expected to play around 17-20 ODIs before the World Cup. Their schedul…"
+          "summary": ""
         },
         {
           "title": "How Russell Wilson and Ciara built a $450 million business after Nike rejection",
@@ -304,76 +304,76 @@
           "summary": "Jaz Elle Agassi has impressed tennis fans with a new video showing her hitting forehands and backhands. Many viewers noticed similarities to Andre Agassi and Steffi Graf's playing styles. However, Jaz has not pursued professional tennis. Her parents always wan…"
         },
         {
-          "title": "BCCI, CM rural roads scheme accounts hit as Rs 92.5 cr stolen from Bank of Maharashtra",
-          "link": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
+          "title": "12 rounds fired at fashion designer Mayank Chawla's house in Delhi",
+          "link": "https://timesofindia.indiatimes.com/city/delhi/firing-at-fashion-designer-mayank-chawlas-house-in-delhis-punjabi-bagh-2-unidentified-men-fire-around-12-rounds/articleshow/136889566.cms",
+          "date": "20 Dec 2026",
+          "summary": "Two unidentified persons allegedly fired about 12 rounds at a residence in East Punjabi Bagh, Delhi, on Saturday. The gunfire damaged balcony toughened glass and a glass door, while police reported no injuries. A PCR call was received at Punjabi Bagh police st…"
+        },
+        {
+          "title": "India crowns new national jr chess champions as Ilamparthi, Shubhi clinch 2026 titles",
+          "link": "https://timesofindia.indiatimes.com/sports/chess/india-crowns-new-national-junior-chess-champions-as-ilamparthi-ar-shubhi-gupta-clinch-2026-titles/articleshow/136891157.cms",
+          "date": "20 Dec 2026",
+          "summary": "Grandmaster Ilamparthi AR and WIM Shubhi Gupta won the 2026 Indian National Junior Chess Championships in Kolkata. Ilamparthi topped the Open section with 9.5 points, while Shubhi claimed the girls’ title with nine. Both receive Rs 1 lakh. Ilamparthi overcame…"
+        },
+        {
+          "title": "Rs 6.78 crore assets unearthed after Pune officials held in Rs 40,000 bribe case",
+          "link": "https://timesofindia.indiatimes.com/city/pune/acb-raids-town-planning-dept-officials-home-lodge-room-seizes-over-rs2-5-crore-jewellery-worth-more-than-rs4-crore-in-bribery-case/articleshow/136884763.cms",
+          "date": "20 Dec 2026",
+          "summary": "The ACB seized assets worth Rs 6.78 crore during searches after three officials' arrests in Pune. Sujit Panasare, Sopan Domse and Vikas Jadhav were arrested over a Rs 40,000 bribe on Friday. Cash, gold and silver were found at Panasare’s Hadapsar home and Doms…"
+        },
+        {
+          "title": "Dentist found hanging at Congress MP Tariq Anwar’s residence in Patna",
+          "link": "https://timesofindia.indiatimes.com/city/patna/dentist-found-hanging-at-congress-mps-residence-in-patna/articleshow/136879945.cms",
+          "date": "19 Dec 2026",
+          "summary": "Police found dentist Waris Hayat Khan hanging at MP Tariq Anwar’s Patna guesthouse on Friday. He had left home on December 17, telling his father he planned to meet friends. Police traced his phone to the property, then found him after opening a locked room. F…"
+        },
+        {
+          "title": "'Not a single forged document': Congress on FIR against Sonia Gandhi in electoral rolls case",
+          "link": "https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms",
           "date": "20 Dec 2026",
           "summary": ""
         },
         {
-          "title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
-          "link": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
+          "title": "Bengal mine blast: 35 bodies recovered, Army divers join final search",
+          "link": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-35-bodies-recovered-army-divers-join-final-search-top-developments/articleshow/136890738.cms",
           "date": "20 Dec 2026",
-          "summary": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations. The complaint claims her name appeared on voter lists in 1980 and 1983, before she became an Indian citizen. Citing citizenship re…"
+          "summary": ""
         },
         {
-          "title": "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
-          "link": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms",
+          "title": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far",
+          "link": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms",
           "date": "20 Dec 2026",
-          "summary": "A dispute over a fatal border encounter near Ferozepur intensified after the BSF challenged Pakistan’s account of events on December 17. The force said the man was armed and carrying ammunition and drugs when he crossed into India and fired first. It described…"
+          "summary": ""
         },
         {
-          "title": "'We have some good memories together': Hazlewood opens up on his bond with Kohli",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-have-some-good-memories-together-josh-hazlewood-opens-up-on-his-evolving-bond-with-virat-kohli/articleshow/136877294.cms",
+          "title": "Woman gang-raped at knifepoint in Tamil Nadu; 4 including minor held",
+          "link": "https://timesofindia.indiatimes.com/city/madurai/woman-gang-raped-at-knifepoint-in-tirunelveli-4-including-minor-held/articleshow/136884455.cms",
           "date": "20 Dec 2026",
-          "summary": "Josh Hazlewood says two IPL seasons alongside Virat Kohli at RCB have changed how he remembers their international rivalry. He now recalls their time as teammates more often than their battles on the field. Australia have yet to win Test series in India, Engla…"
+          "summary": "Police in Tirunelveli arrested three men and a minor on Saturday in connection with a reported gang rape. The survivor told police she was alone at home when the suspects arrived after seeing a visitor speaking with her. They allegedly threatened her with a si…"
         },
         {
-          "title": "Those seriously hurt in road crashes to get Rs 1 lakh interim aid",
-          "link": "https://timesofindia.indiatimes.com/india/those-seriously-hurt-in-road-crashes-to-get-rs-1-lakh-interim-aid/articleshow/136884724.cms",
+          "title": "Rohit Sharma equals MS Dhoni, Sourav Ganguly in unique ODI record",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-equals-ms-dhoni-sourav-ganguly-in-unique-odi-record/articleshow/136890809.cms",
           "date": "20 Dec 2026",
-          "summary": "Government rules provide interim compensation for grievously injured road-crash victims and heirs of those killed. Insurers must pay Rs 1 lakh for grievous injuries and Rs 2 lakh to heirs. Tribunal compensation claimants may qualify, including when detailed ac…"
+          "summary": "The 39-year-old made a flying start to the series, scoring centuries in the first two ODIs. He then scored 25 off 16 balls in the third and final match at the Narendra Modi Stadium on Saturday. India won the series 2-1 after beating Sri Lanka by nine wickets i…"
         },
         {
-          "title": "After FIR on Sonia Gandhi, Congress cries ‘vendetta’, BJP slams ‘vote chori’",
-          "link": "https://timesofindia.indiatimes.com/india/explain-how-sonia-gandhi-was-in-voters-list-before-she-became-citizen-bjp-to-congress/articleshow/136884728.cms",
-          "date": "20 Dec 2026",
-          "summary": "The BJP challenged Rahul Gandhi’s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv Gandhi and questioned the documents behind…"
+          "title": "Maharashtra govt rules out probe into 1,200-acre allotment to Sule's son-in-law's firm",
+          "link": "https://timesofindia.indiatimes.com/city/pune/no-inquiry-into-allotment-of-2700-acres-to-private-firms-at-haregaon-says-maharashtra-revenue-minister-in-written-reply/articleshow/136862305.cms",
+          "date": "19 Dec 2026",
+          "summary": "Maharashtra ruled out an inquiry into leases covering 2,700 acres at Haregaon Mala for companies. Cabinet and chief minister approved land allotments in 2026 for defence and renewable energy projects. Nibe received 1,500 acres, while Vishwaraj Renewables recei…"
         },
         {
-          "title": "Madison Huang tries to steady the ship after her dad’s scandal",
-          "link": "https://timesofindia.indiatimes.com/world/us/madison-huang-tries-to-steady-the-ship-after-her-dads-scandal/articleshow/136884978.cms",
+          "title": "'Lifetime ban seems over the top': ACA chief backs Mitchell Marsh's IPL exit",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/lifetime-ban-seems-over-the-top-aca-chief-backs-mitchell-marshs-ipl-exit/articleshow/136889996.cms",
           "date": "20 Dec 2026",
-          "summary": "At Nvidia, Madison Huang’s position now reaches beyond marketing and event planning: she handles public messaging, approves her father’s images, and acts as a link to him. Staff accounts of her rise vary, ranging from praise for her capabilities to doubts abou…"
+          "summary": "Mitchell Marsh decided to leave the IPL despite being retained by Lucknow Super Giants (LSG). A day later, he was announced as a player for PSL franchise Hyderabad Kingsmen on a big three-year deal."
         },
         {
-          "title": "7 die in clashes between Awami supporters &amp; security personnel",
-          "link": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms",
+          "title": "Jordan mass execution: Nine terror convicts hanged, including church attack accused",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/jordans-biggest-mass-execution-since-2017-nine-terror-convicts-hanged-including-church-attack-accused/articleshow/136890298.cms",
           "date": "20 Dec 2026",
-          "summary": "Police and Awami League activists clashed in Gopalganj and Madaripur on Saturday, leaving seven people dead. Reports put injuries at about 60 amid violence linked to the banned party’s lockdown programme. Three people died near Baroitala, while another clash i…"
-        },
-        {
-          "title": "Can’t claim maintenance after brief live-in, says Supreme Court",
-          "link": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms",
-          "date": "20 Dec 2026",
-          "summary": "In clarifying maintenance claims, the Supreme Court distinguished enduring partnerships from short-lived cohabitation: a brief live-in arrangement alone does not create marriage rights or support obligations. A woman may seek maintenance after living together…"
-        },
-        {
-          "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
-          "link": "https://timesofindia.indiatimes.com/india/pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-card/articleshow/136884973.cms",
-          "date": "20 Dec 2026",
-          "summary": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government’s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty and access to cooking fuel, alongside chang…"
-        },
-        {
-          "title": "India &amp; France in talks for Emmanuel Macron visit in February",
-          "link": "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms",
-          "date": "20 Dec 2026",
-          "summary": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France’s presidential election. During his latest visit for the AI Impact Summit, Macron…"
-        },
-        {
-          "title": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
-          "link": "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms",
-          "date": "20 Dec 2026",
-          "summary": "Seeking to end a dispute that had lasted 25 years after Nagaraju’s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the bench resolved their claims without decid…"
+          "summary": ""
         }
       ]
     },
@@ -1152,6 +1152,18 @@
       "ok": true,
       "items": [
         {
+          "title": "'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now'",
+          "link": "https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "20 Dec 2026",
+          "summary": "A Google DeepMind engineer has resigned over AI safety concerns, after running their interpretability team for three years. \"I don't think the field is on track to solve AI safety or interpretability in time,\" Neel Nanda posted in a thread on X.com. \"AI is goi…"
+        },
+        {
+          "title": "Microsoft Tops List of 2026's Biggest Outages",
+          "link": "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "20 Dec 2026",
+          "summary": "SFGate reports: A new report on the worst tech outages of 2026 published Dec. 9 by Ookla, the parent company behind outage-tracking website Downdetector, shows that Microsoft had the most single-day outage reports in the U.S., Europe, Africa and the Middle Eas…"
+        },
+        {
           "title": "Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter",
           "link": "https://yro.slashdot.org/story/26/12/20/0057243/police-officer-used-flocks-cameras-1000-times-to-track-his-estranged-wife-and-daughter?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "20 Dec 2026",
@@ -1228,18 +1240,6 @@
           "link": "https://yro.slashdot.org/story/26/12/19/0052204/us-special-forces-soldier-arrested-for-polymarket-bets-acquitted-of-most-charges?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "19 Dec 2026",
           "summary": "A federal jury has convicted U.S. Army Special Forces soldier Gannon Ken Van Dyke of wire fraud in the first insider trading prosecution involving a prediction market. He was acquitted of four other charges, including \"unlawful use of confidential government i…"
-        },
-        {
-          "title": "Apple Delays AI Always Listening Features",
-          "link": "https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-always-listening-features?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "18 Dec 2026",
-          "summary": "Following the privacy backlash, Apple has delayed the public rollout of Live Rewind and Siri Recap, two Apple Watch features that can continuously listen to a wearer's surroundings and generate transcripts or AI summaries. \"The news signals a privacy misstep b…"
-        },
-        {
-          "title": "State Department Takes Systems Offline Amid Cybersecurity Investigation",
-          "link": "https://yro.slashdot.org/story/26/12/18/2133208/state-department-takes-systems-offline-amid-cybersecurity-investigation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "18 Dec 2026",
-          "summary": "An anonymous reader quotes a report from Ars Technica: According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline after an undisclosed \"potential security incident.\" The memo confirms that an in…"
         }
       ]
     },
@@ -1569,184 +1569,184 @@
       "ok": true,
       "items": [
         {
-          "title": "marquis added to PyPI",
-          "link": "https://pypi.org/project/marquis/",
+          "title": "pysuperjson added to PyPI",
+          "link": "https://pypi.org/project/pysuperjson/",
           "date": "20 Dec 2026",
-          "summary": "Name reserved; first real release coming soon."
+          "summary": "Read and write superjson payloads in Python: dates, maps, sets, bigints and shared references that tRPC and Next.js send, byte for byte compatible with superjson."
         },
         {
-          "title": "laceleaf added to PyPI",
-          "link": "https://pypi.org/project/laceleaf/",
+          "title": "voice-cloning-claim-audit added to PyPI",
+          "link": "https://pypi.org/project/voice-cloning-claim-audit/",
           "date": "20 Dec 2026",
-          "summary": "Name reserved; first real release coming soon."
+          "summary": "Local documentation promise checker"
         },
         {
-          "title": "rtgeomdl added to PyPI",
-          "link": "https://pypi.org/project/rtgeomdl/",
+          "title": "django-flow-explorer added to PyPI",
+          "link": "https://pypi.org/project/django-flow-explorer/",
           "date": "20 Dec 2026",
-          "summary": "Real-time pure Rust NURBS evaluation and rational fitting library with Python bindings. Inspired by geomdl; this is an independent Rust reimplementation and is not affiliated with or endorsed by the original geomdl authors."
+          "summary": "See how your Django app runs: an interactive call graph with each function's code, values, SQL queries, async views and Celery tasks"
         },
         {
-          "title": "warehouse-guard added to PyPI",
-          "link": "https://pypi.org/project/warehouse-guard/",
+          "title": "speech-emotion-recognition-claim-audit added to PyPI",
+          "link": "https://pypi.org/project/speech-emotion-recognition-claim-audit/",
           "date": "20 Dec 2026",
-          "summary": "Hook-enforced SQL and CLI guardrails for Claude Code and Cursor on Databricks, Snowflake, and dbt."
+          "summary": "Offline static documentation claim auditor"
         },
         {
-          "title": "sfdb-lint added to PyPI",
-          "link": "https://pypi.org/project/sfdb-lint/",
+          "title": "onset-detection-claim-audit added to PyPI",
+          "link": "https://pypi.org/project/onset-detection-claim-audit/",
           "date": "20 Dec 2026",
-          "summary": "Lint Snowflake SQL for silent semantic diffs on Databricks. Built for dbt migration teams."
+          "summary": "Offline documentation claim auditor for Python projects"
         },
         {
-          "title": "patriot-shield added to PyPI",
-          "link": "https://pypi.org/project/patriot-shield/",
+          "title": "mood-recognition-claim-audit added to PyPI",
+          "link": "https://pypi.org/project/mood-recognition-claim-audit/",
           "date": "20 Dec 2026",
-          "summary": "Local-first, zero-download pre-flight security scanner for GGUF, SafeTensors, Pickle, Modelfiles, and Hugging Face model packages."
+          "summary": "Offline static documentation claim auditor"
         },
         {
-          "title": "steerdeck added to PyPI",
-          "link": "https://pypi.org/project/steerdeck/",
+          "title": "arc-sq added to PyPI",
+          "link": "https://pypi.org/project/arc-sq/",
           "date": "20 Dec 2026",
-          "summary": "Live tree-of-intent observability and non-blocking executive steering with pushback for coding agents."
+          "summary": "ARC-SQ: calibration-free 3D spherical vector quantization and fused Triton inference engine for LLMs, MoE, and diffusion models"
         },
         {
-          "title": "snarl-code added to PyPI",
-          "link": "https://pypi.org/project/snarl-code/",
+          "title": "swarmauri_measurement_knowledgegrowth added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-knowledgegrowth/",
           "date": "20 Dec 2026",
-          "summary": "Find tangled code: per-file and per-function health scores to guide refactoring"
+          "summary": "Count newly demonstrated criteria in the latest revision."
         },
         {
-          "title": "cldif added to PyPI",
-          "link": "https://pypi.org/project/cldif/",
+          "title": "proxytee-mcp added to PyPI",
+          "link": "https://pypi.org/project/proxytee-mcp/",
           "date": "20 Dec 2026",
-          "summary": "Reference validator for CLDIF, the Causal Loop Diagram Interchange Format"
+          "summary": "Official Model Context Protocol (MCP) server for ProxyTee rotating residential proxies, port configuration, IP whitelisting, and live free proxy feeds."
         },
         {
-          "title": "riskrated-owasp added to PyPI",
-          "link": "https://pypi.org/project/riskrated-owasp/",
+          "title": "swarmauri_measurement_knowledgegap added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-knowledgegap/",
           "date": "20 Dec 2026",
-          "summary": "OWASP standard packs for riskrated (an adaptation of OWASP content, licensed CC BY-SA 4.0, kept apart from riskrated's Apache-2.0 code)."
+          "summary": "Count criteria disproved in every observed revision."
         },
         {
-          "title": "mylo-ml added to PyPI",
-          "link": "https://pypi.org/project/mylo-ml/",
+          "title": "agent-efficiency-inspector added to PyPI",
+          "link": "https://pypi.org/project/agent-efficiency-inspector/",
           "date": "20 Dec 2026",
-          "summary": "An educational machine learning library built for understanding and experimentation."
+          "summary": "Deterministic, framework-agnostic analysis of wasted tokens, retries and loops in AI agent traces."
         },
         {
-          "title": "tapo-term added to PyPI",
-          "link": "https://pypi.org/project/tapo-term/",
+          "title": "swarmauri_measurement_knowledgecompleteness added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-knowledgecompleteness/",
           "date": "20 Dec 2026",
-          "summary": "Tapo Terminal Power Monitor"
+          "summary": "Measure the share of criteria ever demonstrated in aligned history."
         },
         {
-          "title": "blk added to PyPI",
-          "link": "https://pypi.org/project/blk/",
+          "title": "pincher added to PyPI",
+          "link": "https://pypi.org/project/pincher/",
           "date": "20 Dec 2026",
-          "summary": "Blake's engine from Python: open, clean, compare, query and save Excel and CSV. Written in Rust, runs on your computer."
+          "summary": "Name reserved by Selim Keskin (upcoming project)."
         },
         {
-          "title": "truemarkdown-mcp added to PyPI",
-          "link": "https://pypi.org/project/truemarkdown-mcp/",
+          "title": "swarmauri_measurement_informationgain added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-informationgain/",
           "date": "20 Dec 2026",
-          "summary": "Local stdio MCP adapter for the TrueMarkdown document conversion API"
+          "summary": "Calculate mutual information between rows and columns of a joint probability table in bits."
         },
         {
-          "title": "vwin added to PyPI",
-          "link": "https://pypi.org/project/vwin/",
+          "title": "win-locksmith-py added to PyPI",
+          "link": "https://pypi.org/project/win-locksmith-py/",
           "date": "20 Dec 2026",
-          "summary": "Run a Windows program in a virtual window environment: it believes it is active and owns the mouse, while the real pointer and focus are never touched."
+          "summary": "Find processes locking files and directories on Windows"
         },
         {
-          "title": "pytest-wirehawk added to PyPI",
-          "link": "https://pypi.org/project/pytest-wirehawk/",
+          "title": "wtake added to PyPI",
+          "link": "https://pypi.org/project/wtake/",
           "date": "20 Dec 2026",
-          "summary": "pytest plugin for wirehawk: test servers and clients, and mocking of wirehawk.client requests"
+          "summary": "AI-first Windows desktop & web app visual testing, background automation, fault injection, and structured logging library"
         },
         {
-          "title": "plainkit added to PyPI",
-          "link": "https://pypi.org/project/plainkit/",
+          "title": "pysoftsensor added to PyPI",
+          "link": "https://pypi.org/project/pysoftsensor/",
           "date": "20 Dec 2026",
-          "summary": "Small, dependency-light Python helpers for Supabase, Gemini, messy Excel, lead dedupe and WhatsApp templates."
+          "summary": "Soft sensor (inferential sensor, virtual analyser) development and operation in Python: data preparation and laboratory alignment, input selection, PLS, locally weighted, just-in-time, hybrid and additive models, data reconciliation, time-aware validation with…"
         },
         {
-          "title": "agnomis-sdk added to PyPI",
-          "link": "https://pypi.org/project/agnomis-sdk/",
+          "title": "swarmauri_measurement_improvement added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-improvement/",
           "date": "20 Dec 2026",
-          "summary": "Typed Python client for the Agnomis API: authorize AI agent actions before they run"
+          "summary": "Measure the share of prior failures repaired by the latest change."
         },
         {
-          "title": "encorelab added to PyPI",
-          "link": "https://pypi.org/project/encorelab/",
+          "title": "acer-learn added to PyPI",
+          "link": "https://pypi.org/project/acer-learn/",
           "date": "20 Dec 2026",
-          "summary": "Re-desarrollar software con agentes de IA y gobierno: el agente declara, el kernel verifica."
+          "summary": "Agentic Engine for Causal Research: stage-gated causal discovery and inference across healthcare datasets"
         },
         {
-          "title": "KittiOdomEval added to PyPI",
-          "link": "https://pypi.org/project/kittiodomeval/",
+          "title": "swarmauri_measurement_f1 added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-f1/",
           "date": "20 Dec 2026",
-          "summary": "Evaluate and compare visual-odometry and SLAM trajectories on KITTI-format pose files."
+          "summary": "Calculate the harmonic mean of precision and recall from counts."
         },
         {
-          "title": "wirehawk-core added to PyPI",
-          "link": "https://pypi.org/project/wirehawk-core/",
+          "title": "kilohinta added to PyPI",
+          "link": "https://pypi.org/project/kilohinta/",
           "date": "20 Dec 2026",
-          "summary": "wirehawk native engine: C++ HTTP/1.1, HTTP/2, HTTP/3 and WebSocket transport for Python"
+          "summary": "Price-per-kilo (€/kg) helpers for grocery offers: bundle-aware normalisation and Finnish decimal-comma parsing."
         },
         {
-          "title": "wirehawk-server added to PyPI",
-          "link": "https://pypi.org/project/wirehawk-server/",
+          "title": "pagehold added to PyPI",
+          "link": "https://pypi.org/project/pagehold/",
           "date": "20 Dec 2026",
-          "summary": "wirehawk web server: HTTP/1.1, HTTP/2, HTTP/3 and WebSockets with async and sync handlers"
+          "summary": "An async, chainable browser automation framework built on CDP"
         },
         {
-          "title": "wirehawk-client added to PyPI",
-          "link": "https://pypi.org/project/wirehawk-client/",
+          "title": "liteython added to PyPI",
+          "link": "https://pypi.org/project/liteython/",
           "date": "20 Dec 2026",
-          "summary": "wirehawk HTTP client: requests-style sync and async APIs over HTTP/1.1, HTTP/2 and HTTP/3"
+          "summary": "Liteython - a minimal Python dialect with inline C/C++ and binary compilation"
         },
         {
-          "title": "misbkit added to PyPI",
-          "link": "https://pypi.org/project/misbkit/",
+          "title": "swarmauri_measurement_distancetoideal added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-distancetoideal/",
           "date": "20 Dec 2026",
-          "summary": "MISB KLV (ST 0601) toolkit: read drone metadata from video, files and live UDP/RTP/SRT streams; validate, georeference and export it. Pure Python."
+          "summary": "Measure distance to an explicit ideal using Euclidean distance or a supplied pairwise provider."
         },
         {
-          "title": "tts-axi added to PyPI",
-          "link": "https://pypi.org/project/tts-axi/",
+          "title": "commandregister added to PyPI",
+          "link": "https://pypi.org/project/commandregister/",
           "date": "20 Dec 2026",
-          "summary": "Agent-ergonomic (AXI) CLI for streaming text-to-speech via OpenAI-compatible endpoints."
+          "summary": "Register Slack slash commands in Python."
         },
         {
-          "title": "orderness added to PyPI",
-          "link": "https://pypi.org/project/orderness/",
+          "title": "swarmauri_measurement_disagreement added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-disagreement/",
           "date": "20 Dec 2026",
-          "summary": "Intelligent file organization, scanning, and duplicate detection from your terminal"
+          "summary": "Measure disagreement on aligned boolean vectors."
         },
         {
-          "title": "merotag added to PyPI",
-          "link": "https://pypi.org/project/merotag/",
+          "title": "osa-silero-vad added to PyPI",
+          "link": "https://pypi.org/project/osa-silero-vad/",
           "date": "20 Dec 2026",
-          "summary": "Traditional NLP sequence labelling models (HMM, MEMM, CRF) for training, saving, and executing."
+          "summary": "Silero VAD (local voice activity detection) engine extension for OpenSpeechAPI"
         },
         {
-          "title": "handoff-md added to PyPI",
-          "link": "https://pypi.org/project/handoff-md/",
+          "title": "academic-lite-mcp added to PyPI",
+          "link": "https://pypi.org/project/academic-lite-mcp/",
           "date": "20 Dec 2026",
-          "summary": "Write HANDOFF.md from Claude Code / Codex session logs + git state when an agent hits its usage limit."
+          "summary": "Search OpenAlex and Semantic Scholar, merge papers by DOI, and explore citations over MCP stdio."
         },
         {
-          "title": "knossos-cli added to PyPI",
-          "link": "https://pypi.org/project/knossos-cli/",
+          "title": "swarmauri_measurement_costperoutcome added to PyPI",
+          "link": "https://pypi.org/project/swarmauri-measurement-costperoutcome/",
           "date": "20 Dec 2026",
-          "summary": "Command-line client for Knossos tasks, guides and Orbit runs"
+          "summary": "Divide incurred cost by the number of successful outcomes."
         },
         {
-          "title": "mscbox added to PyPI",
-          "link": "https://pypi.org/project/mscbox/",
+          "title": "agentgate-studio added to PyPI",
+          "link": "https://pypi.org/project/agentgate-studio/",
           "date": "20 Dec 2026",
-          "summary": "Local music generation and fine-tuning trained on your own recordings"
+          "summary": "CI policy, budget, trace, and prompt-injection security gate for AI agents."
         }
       ]
     }
