@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T19:07:17Z",
+  "generated": "2026-12-20T22:58:13Z",
   "feeds": [
     {
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
@@ -196,34 +196,58 @@
       "ok": true,
       "items": [
         {
-          "title": "Chhattisgarh assembly protest: What triggered thousands to storm the House?",
-          "link": "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-triggered-thousands-to-storm-the-house/articleshow/136897896.cms",
-          "date": "20 Dec 2026",
-          "summary": "The 15-point charter and Sarva Adivasi Samaj's long struggle for tribal rights"
-        },
-        {
-          "title": "'Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence",
-          "link": "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms",
-          "date": "20 Dec 2026",
-          "summary": "Sheikh Hasina accused Bangladesh’s security forces of killing Awami League supporters during clashes in Madaripur and Gopalganj. She compared the violence to the 1919 Jallianwala Bagh massacre and warned authorities against further action targeting her party.…"
-        },
-        {
-          "title": "'Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money",
-          "link": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
+          "title": "Govt explores desi operating system for smartphones, PCs",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/govt-explores-desi-operating-system-for-smartphones-pcs/articleshow/136903928.cms",
           "date": "21 Dec 2026",
-          "summary": "Yung DSA won Bigg Boss 20, defeating Qazi Touqeer and taking home Rs 50 lakh. His friendship with Scout shifted amid disagreements involving Love Gill and Scout's partner, Kaashvi Hiranandani. Yung discussed money troubles, childhood independence and relatives…"
+          "summary": "C-DAC is seeking industry partners to develop an indigenous operating system for devices across India. The initiative aims to reduce reliance on foreign software and give India greater control over updates and security. The platform could serve smartphones, co…"
         },
         {
-          "title": "Made-in-India Hercules? Lockheed eyes India hub amid Rs 1 lakh cr IAF aircraft hunt",
-          "link": "https://timesofindia.indiatimes.com/defence/news/made-in-india-hercules-lockheed-eyes-india-for-c-130j-mega-india-hub-amid-rs-1-lakh-cr-iaf-hunt/articleshow/136901841.cms",
-          "date": "20 Dec 2026",
-          "summary": "Lockheed Martin is considering a C-130J assembly hub in India if it secures a contract to supply 60 transport aircraft to the Indian Air Force. The move would make India the first country outside the United States to assemble the aircraft. The IAF needs to rep…"
+          "title": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi",
+          "link": "https://timesofindia.indiatimes.com/india/trade-deals-will-unlock-markets-worth-rs-1500-lakh-crore-for-india-pm-modi/articleshow/136904501.cms",
+          "date": "21 Dec 2026",
+          "summary": "At a BJP meeting, Prime Minister Narendra Modi urged the party to align its approach with India’s fast-changing aspirations. He said trade agreements now span 45% of the global economy and markets worth Rs 1,500 lakh crore have been opened. Criticizing the Con…"
         },
         {
-          "title": "Dance India Dance-fame Khushboo, companion killed as scooter crushed between 2 cars",
-          "link": "https://timesofindia.indiatimes.com/city/bhopal/dance-india-dance-fame-dancer-khushboo-panchal-companion-killed-as-scooter-crushed-between-2-cars-in-ujjain/articleshow/136901659.cms",
+          "title": "Tata Sons may induct Chandra as additional director if AGM deadline missed",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-may-induct-chandra-as-additional-director-if-agm-deadline-missed/articleshow/136903931.cms",
+          "date": "21 Dec 2026",
+          "summary": "Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and officers face fines, while shareholders seek tri…"
+        },
+        {
+          "title": "‘Sonia’s name may’ve been put in roll without her knowledge’: Priyanka Gandhi",
+          "link": "https://timesofindia.indiatimes.com/india/sonias-name-mayve-been-put-in-roll-without-her-knowledge-priyanka-gandhi/articleshow/136904503.cms",
+          "date": "21 Dec 2026",
+          "summary": "Congress called Sonia Gandhi’s FIR over 1980 voter enrolment conjectural, saying no records were available. Priyanka Gandhi said Sonia may have been added without her knowledge and did not vote in 1983. She cited voter-list removals and Rahul Gandhi’s claims o…"
+        },
+        {
+          "title": "Washout forecast for winter, and it’s frosty in opposition camp",
+          "link": "https://timesofindia.indiatimes.com/india/washout-forecast-for-winter-and-its-frosty-in-opposition-camp/articleshow/136904502.cms",
+          "date": "21 Dec 2026",
+          "summary": "A divided opposition entered Parliament’s session amid disputes over attendance and priorities. Congress and Left parties called for debates on voter deletions, delimitation and tribal rights. Rahul Gandhi and Mallikarjun Kharge urged Modi to address alleged v…"
+        },
+        {
+          "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
+          "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-researcher-quits-google-warns-of-ai-chernobyl/articleshow/136904508.cms",
+          "date": "21 Dec 2026",
+          "summary": "Neel Nanda’s departure from Google DeepMind came with a stark warning: AI development was outrunning the science needed to keep it safe. He argued that hidden model reasoning was making incidents harder to diagnose, while efforts to prioritize safety had faile…"
+        },
+        {
+          "title": "‘Incompetent’ oppn ‘unconcerned’ with national interest govt’s biggest hurdle: Shah",
+          "link": "https://timesofindia.indiatimes.com/india/incompetent-oppn-unconcerned-with-national-interest-govts-biggest-hurdle-amit-shah/articleshow/136904505.cms",
+          "date": "21 Dec 2026",
+          "summary": "Speaking to BJP leaders, Amit Shah presented Narendra Modi’s tenure since 2014 as a period of development backed by stable government. He pointed to the party’s strength in Bihar, West Bengal and Odisha, and attacked Rahul Gandhi over electoral losses. Shah al…"
+        },
+        {
+          "title": "Las Vegas homeowners challenge rental rules; judge strikes down key provisions",
+          "link": "https://timesofindia.indiatimes.com/world/us/las-vegas-area-homeowners-challenged-clark-countys-short-term-rental-rules-after-struggling-to-obtain-licences-a-federal-judge-found-the-licensing-process-and-inspection-provisions-unconstitutional-but-upheld-many-limits/articleshow/136890303.cms",
           "date": "20 Dec 2026",
-          "summary": "Kathak dancer Khushboo Panchal and companion Mohit Joshi died after their scooter was crushed between cars on Ujjain’s MR-2 Road near old RTO Square Saturday. Two others were injured. Both victims died while receiving treatment at a nearby private hospital. Po…"
+          "summary": "A Nevada court ruled Clark County’s short-term rental licensing system violated due process and found residential inspections breached Fourth Amendment protections absent pre-compliance review. The county’s application portal had been closed for more than two…"
+        },
+        {
+          "title": "US Senate passes sweeping bill to tighten chip exports to China amid Nvidia scrutiny",
+          "link": "https://timesofindia.indiatimes.com/world/us/us-senate-passes-sweeping-bill-to-tighten-chip-exports-to-china-amid-nvidia-scrutiny/articleshow/136906971.cms",
+          "date": "21 Dec 2026",
+          "summary": "A new Senate-approved package aims to curb China’s access to advanced chips by tightening export oversight and urging US allies to restrict sales of semiconductor-making equipment. The legislation calls for shipment tracking and covers Dutch ASML’s DUV lithogr…"
         },
         {
           "title": "Michael Dell on 45 years of using PCs: AI is changing how we use computers",
@@ -232,40 +256,22 @@
           "summary": "Michael Dell says OpenAI and Anthropic AI tools are changing how people interact with computers. He compares these developments with the mouse introduction, marking a shift from learning software to giving instructions. Dell says computers can understand every…"
         },
         {
-          "title": "Administration delaying LAHDCs' formation to help BJP grab 3 dists: Wangchuk",
-          "link": "https://timesofindia.indiatimes.com/india/administration-delaying-lahdcs-formation-to-help-bjp-grab-3-dists-wangchuk/articleshow/136903128.cms",
+          "title": "IndiGo board okays record order for 1,000 CFM engines",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/indigo-board-okays-record-order-for-1000-cfm-engines/articleshow/136903934.cms",
           "date": "21 Dec 2026",
-          "summary": "Sonam Wangchuk criticized Ladakh’s administration for not swearing in newly elected autonomous hill council members 13 days after district election results, alleging officials had rushed to conduct the polls. Officials rejected the charge, citing statutory pro…"
+          "summary": "IndiGo’s board approved an agreement with CFM International for more than 1,000 LEAP-1 engines, a record order for the manufacturer, to power 510 Airbus A320neo family aircraft. It also backed an India maintenance, repair and overhaul facility, with CFM supply…"
         },
         {
-          "title": "UK property owner borrowed over £1.6m; court rules on lenders' recovery rights",
-          "link": "https://timesofindia.indiatimes.com/world/uk/a-british-property-owner-borrowed-over-1-6-million-from-two-lenders-and-received-mental-health-debt-protection-in-2022-four-years-later-appeal-judges-have-ruled-that-lenders-can-recover-debts-outside-the-scheme/articleshow/136901281.cms",
+          "title": "Bengal girl, 9, sets record playing 28 songs on mouth organ in an hour",
+          "link": "https://timesofindia.indiatimes.com/life-style/people/meet-toshani-khatua-the-nine-year-old-west-bengal-girl-who-played-the-tunes-of-28-hindi-and-bengali-songs-on-a-mouth-organ-in-one-continuous-hour-and-earned-a-record-from-the-india-book-of-records/articleshow/136893198.cms",
           "date": "20 Dec 2026",
-          "summary": "The Court of Appeal has ruled that two UK lenders may pursue loan principal already due, even though David Forbes was protected by a mental health moratorium. Interbay Funding and Seculink had secured their loans against several properties. The ruling distingu…"
+          "summary": "Toshani Khatua, a Class 3 student from West Bengal, earned India Book of Records recognition after performing 28 Hindi and Bengali songs on the harmonica in one hour on October 23, 2026. She learned the instrument from an early age under schoolteacher Chayan C…"
         },
         {
-          "title": "Allowed to attend LS in custody, Engineer Rashid to raise J&amp;K statehood issue",
-          "link": "https://timesofindia.indiatimes.com/india/allowed-to-attend-ls-in-custody-engineer-rashid-to-raise-jk-statehood-issue/articleshow/136903127.cms",
-          "date": "21 Dec 2026",
-          "summary": "A Delhi court has allowed MP Engineer Rashid to attend Parliament while staying in judicial custody. His party says he plans to seek restoration of Jammu and Kashmir’s statehood and an extension of Vande Bharat service to Baramulla. AIP spokesperson Inam-Ul-Na…"
-        },
-        {
-          "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning: AI may fool us",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
-          "date": "19 Dec 2026",
-          "summary": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned from Google, warning that AI is moving faster than AI safety research can keep up. He says AI models are getting better at hiding their thinking, and that reading their step-by-step reas…"
-        },
-        {
-          "title": "UK neighbours' 3ft land dispute settled by two property deeds dating to 1920",
-          "link": "https://timesofindia.indiatimes.com/world/uk/buckinghamshire-homeowners-who-had-lived-beside-the-same-fence-since-1985-have-lost-a-high-court-appeal-over-a-strip-just-over-three-feet-wide-set-by-two-deeds-signed-four-days-apart-in-1920/articleshow/136901717.cms",
+          "title": "Girl thought to be dying got 5 lakh Christmas cards in 1960; she's now 75",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-9-year-old-virginia-girl-thought-to-be-dying-in-1960-received-more-than-half-a-million-christmas-cards-so-many-that-an-air-force-plane-had-to-carry-them-she-survived-and-at-75-she-would-still-love-to-get-one/articleshow/136893335.cms",
           "date": "20 Dec 2026",
-          "summary": "A High Court judge dismissed the Dennis couple’s appeal over a boundary dispute in Buckinghamshire. The court upheld a County Court line based chiefly on Boxfield’s 1920 conveyance, signed four days earlier. Neighbours disagreed after Robin Bussell replaced a…"
-        },
-        {
-          "title": "Ancient Bible fragment predicting Jesus' return discovered after nearly 2,000 years",
-          "link": "https://timesofindia.indiatimes.com/science/archaeology/ancient-bible-passages-predicting-the-return-of-jesus-discovered-after-nearly-2000-years-egyptian-papyrus-fragment-is-among-the-earliest-known-manuscripts-of-the-book-of-revelation/articleshow/136890398.cms",
-          "date": "20 Dec 2026",
-          "summary": "First identified in 1992, Papyrus 98 has become a small but valuable witness to Revelation’s journey through history. Its surviving lines recount John’s vision of the risen Christ, with vivid references to Jesus’s robe, sash, hair, and eyes. Lincoln Blumell’s…"
+          "summary": "At nine, Virginia’s Dorothy Ridgeway wished for Christmas cards while receiving treatment in 1960. Her request crossed borders, bringing more than half a million cards that overwhelmed Hardy’s post office. An Air Force plane helped transport them. First Lady M…"
         },
         {
           "title": "Microsoft CEO's former adviser challenges his claim on 11 Copilot Cowork coders",
@@ -274,22 +280,22 @@
           "summary": "Nadella said an 11-person team was building Copilot Cowork, presenting it as an example of AI-enabled productivity. Mat Velloso challenged that account, arguing the developers relied on technology and models created by other companies. David Fowler countered t…"
         },
         {
-          "title": "Ted Turner's 330,000-acre ranch could become New Mexico's largest wildlife area",
-          "link": "https://timesofindia.indiatimes.com/world/us/ted-turners-family-has-spent-more-than-three-decades-conserving-a-330000-acre-new-mexico-ranch-a-37-million-state-grant-could-now-turn-the-private-landscape-into-the-states-largest-wildlife-area/articleshow/136900862.cms",
-          "date": "20 Dec 2026",
-          "summary": "New Mexico has approved a $37 million grant to acquire the Turner family’s 330,000-acre Armendaris Ranch, which would become the state’s largest wildlife management area. Bordering public lands and stretching along the Rio Grande, the property shelters wildlif…"
+          "title": "In 1863, Lincoln's 10-year-old son reportedly saved a turkey from Christmas dinner",
+          "link": "https://timesofindia.indiatimes.com/world/us/a-white-house-turkey-named-jack-was-reportedly-saved-from-christmas-dinner-after-abraham-lincolns-10-year-old-son-pleaded-for-its-life-in-1863/articleshow/136843259.cms",
+          "date": "21 Dec 2026",
+          "summary": ""
         },
         {
-          "title": "Indians 2nd in sex offence convictions among foreign citizens in England, Wales",
-          "link": "https://timesofindia.indiatimes.com/world/uk/indians-2nd-in-sex-offence-convictions-among-foreign-citizens-in-england-wales/articleshow/136903126.cms",
-          "date": "20 Dec 2026",
-          "summary": "Indians recorded England and Wales’ second-highest number of foreign-national sexual offence convictions in 2025, ranking first for grooming and second for stalking. They placed third in other offence categories. Foreign-national convictions climbed from 510 i…"
+          "title": "Trade deals seek to protect small businesses and farmers: Piyush Goyal",
+          "link": "https://timesofindia.indiatimes.com/india/trade-deals-seek-to-protect-small-businesses-and-farmers-piyush-goyal/articleshow/136904506.cms",
+          "date": "21 Dec 2026",
+          "summary": "Goyal said trade agreements with the United States, Canada and European Union protect farmers and small businesses. He contrasted these agreements with the ASEAN pact, which he said increased imports and harmed manufacturing and MSMEs. The deals would provide…"
         },
         {
-          "title": "'There's no money': AIFF faces Rs 51.8 crore shortfall after Brazil, Uruguay friendlies",
-          "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/there-is-no-money-aiff-faces-rs-51-8-crore-shortfall-after-hosting-brazil-uruguay-friendlies-says-newly-elected-chief/articleshow/136899037.cms",
-          "date": "20 Dec 2026",
-          "summary": "Patel, who returned as AIFF president after the federation's elective Annual General Body Meeting on Sunday, said the financial crisis would not be allowed to affect the day-to-day functioning of Indian football."
+          "title": "Probe possible role of your border forces in intrusions, India tells Pakistan",
+          "link": "https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms",
+          "date": "21 Dec 2026",
+          "summary": "India summoned a senior Pakistani diplomat to protest repeated infiltration attempts along the international border. It urged Islamabad to investigate possible links between Pakistani border forces, cross-border incursions and smuggling networks. The protest f…"
         },
         {
           "title": "Aaron Rodgers' NFL future takes a new turn amid Super Bowl comeback talk",
@@ -304,6 +310,60 @@
           "summary": "After Nike declined to back his youth apparel idea, Russell Wilson launched 3BRAND with Ciara. Wilson's hand-drawn design reportedly drove sales of 200,000–250,000 shirts in two days. He reclaimed the logo and teamed with Haddad to build a children's clothing…"
         },
         {
+          "title": "Chhattisgarh assembly protest: What triggered thousands to storm the House?",
+          "link": "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-triggered-thousands-to-storm-the-house/articleshow/136897896.cms",
+          "date": "20 Dec 2026",
+          "summary": "The 15-point charter and Sarva Adivasi Samaj's long struggle for tribal rights"
+        },
+        {
+          "title": "Allowed to attend LS in custody, Engineer Rashid to raise J&amp;K statehood issue",
+          "link": "https://timesofindia.indiatimes.com/india/allowed-to-attend-ls-in-custody-engineer-rashid-to-raise-jk-statehood-issue/articleshow/136903127.cms",
+          "date": "21 Dec 2026",
+          "summary": "A Delhi court has allowed MP Engineer Rashid to attend Parliament while staying in judicial custody. His party says he plans to seek restoration of Jammu and Kashmir’s statehood and an extension of Vande Bharat service to Baramulla. AIP spokesperson Inam-Ul-Na…"
+        },
+        {
+          "title": "'Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money",
+          "link": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
+          "date": "21 Dec 2026",
+          "summary": "Yung DSA won Bigg Boss 20, defeating Qazi Touqeer and taking home Rs 50 lakh. His friendship with Scout shifted amid disagreements involving Love Gill and Scout's partner, Kaashvi Hiranandani. Yung discussed money troubles, childhood independence and relatives…"
+        },
+        {
+          "title": "Indians 2nd in sex offence convictions among foreign citizens in England, Wales",
+          "link": "https://timesofindia.indiatimes.com/world/uk/indians-2nd-in-sex-offence-convictions-among-foreign-citizens-in-england-wales/articleshow/136903126.cms",
+          "date": "20 Dec 2026",
+          "summary": "Indians recorded England and Wales’ second-highest number of foreign-national sexual offence convictions in 2025, ranking first for grooming and second for stalking. They placed third in other offence categories. Foreign-national convictions climbed from 510 i…"
+        },
+        {
+          "title": "Administration delaying LAHDCs' formation to help BJP grab 3 dists: Wangchuk",
+          "link": "https://timesofindia.indiatimes.com/india/administration-delaying-lahdcs-formation-to-help-bjp-grab-3-dists-wangchuk/articleshow/136903128.cms",
+          "date": "21 Dec 2026",
+          "summary": "Sonam Wangchuk criticized Ladakh’s administration for not swearing in newly elected autonomous hill council members 13 days after district election results, alleging officials had rushed to conduct the polls. Officials rejected the charge, citing statutory pro…"
+        },
+        {
+          "title": "'There's no money': AIFF faces Rs 51.8 crore shortfall after Brazil, Uruguay friendlies",
+          "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/there-is-no-money-aiff-faces-rs-51-8-crore-shortfall-after-hosting-brazil-uruguay-friendlies-says-newly-elected-chief/articleshow/136899037.cms",
+          "date": "20 Dec 2026",
+          "summary": "Patel, who returned as AIFF president after the federation's elective Annual General Body Meeting on Sunday, said the financial crisis would not be allowed to affect the day-to-day functioning of Indian football."
+        },
+        {
+          "title": "'Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence",
+          "link": "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms",
+          "date": "20 Dec 2026",
+          "summary": "Sheikh Hasina accused Bangladesh’s security forces of killing Awami League supporters during clashes in Madaripur and Gopalganj. She compared the violence to the 1919 Jallianwala Bagh massacre and warned authorities against further action targeting her party.…"
+        },
+        {
+          "title": "Made-in-India Hercules? Lockheed eyes India hub amid Rs 1 lakh cr IAF aircraft hunt",
+          "link": "https://timesofindia.indiatimes.com/defence/news/made-in-india-hercules-lockheed-eyes-india-for-c-130j-mega-india-hub-amid-rs-1-lakh-cr-iaf-hunt/articleshow/136901841.cms",
+          "date": "20 Dec 2026",
+          "summary": "Lockheed Martin is considering a C-130J assembly hub in India if it secures a contract to supply 60 transport aircraft to the Indian Air Force. The move would make India the first country outside the United States to assemble the aircraft. The IAF needs to rep…"
+        },
+        {
+          "title": "Dance India Dance-fame Khushboo, companion killed as scooter crushed between 2 cars",
+          "link": "https://timesofindia.indiatimes.com/city/bhopal/dance-india-dance-fame-dancer-khushboo-panchal-companion-killed-as-scooter-crushed-between-2-cars-in-ujjain/articleshow/136901659.cms",
+          "date": "20 Dec 2026",
+          "summary": "Kathak dancer Khushboo Panchal and companion Mohit Joshi died after their scooter was crushed between cars on Ujjain’s MR-2 Road near old RTO Square Saturday. Two others were injured. Both victims died while receiving treatment at a nearby private hospital. Po…"
+        },
+        {
           "title": "'A hero for humanity': Pilot Smit Machchhar visits Abu Dhabi temple after recovery",
           "link": "https://timesofindia.indiatimes.com/world/middle-east/a-hero-for-humanity-pilot-smit-machchhar-visits-abu-dhabi-hindu-temple-after-recovery/articleshow/136902058.cms",
           "date": "20 Dec 2026",
@@ -314,66 +374,6 @@
           "link": "https://timesofindia.indiatimes.com/world/middle-east/israels-eisenkot-names-pmo-team-as-tel-aviv-clashes-test-his-new-government/articleshow/136902478.cms",
           "date": "20 Dec 2026",
           "summary": "Israel's Prime Minister Gadi Eisenkot appointed three officials to senior roles in his newly formed Prime Minister's Office. The appointments included Ronen Manelis as chief of staff, Noam Bar-Lev overseeing communications, and Gal Golan leading policy. They f…"
-        },
-        {
-          "title": "'Children made to dig own graves at gunpoint': Pak grooming gangs in UK under scanner",
-          "link": "https://timesofindia.indiatimes.com/world/uk/children-made-to-dig-own-graves-pakistani-grooming-gangs-under-scanner-10-things-we-know/articleshow/136895403.cms",
-          "date": "20 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "From trade deals to women's quota: Key takeaways from PM Modi's speech at BJP meet",
-          "link": "https://timesofindia.indiatimes.com/india/not-me-people-party-workers-deserve-credit-pm-modi-at-bjps-national-executive-meeting/articleshow/136898111.cms",
-          "date": "20 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Israel on boil: Netanyahu supporters torch vehicles, clash with police; 5 key points",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-on-boil-netanyahu-supporters-torch-vehicles-clash-with-police-5-key-points/articleshow/136900295.cms",
-          "date": "20 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "'We must remain in control': Mohan Bhagwat flags AI risks, calls for responsible use",
-          "link": "https://timesofindia.indiatimes.com/india/we-must-remain-in-control-mohan-bhagwat-flags-ai-risks-calls-for-responsible-use/articleshow/136900793.cms",
-          "date": "20 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "'Pleaded to stop selling drugs': Over 50 people attack youth in Punjab's Sangrur",
-          "link": "https://timesofindia.indiatimes.com/india/pleaded-to-stop-selling-drugs-over-50-people-allegedly-attack-youth-in-punjabs-sangrur/articleshow/136898552.cms",
-          "date": "20 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "'Immense contribution': Gambhir gets emotional as Team India member bids farewell",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/your-contribution-has-been-immense-gautam-gambhir-gets-emotional-as-long-serving-team-india-member-bids-farewell/articleshow/136897705.cms",
-          "date": "20 Dec 2026",
-          "summary": "Gautam Gambhir praised physiotherapist Kamlesh Jain for his professionalism and humility as Jain concluded a four-and-a-half-year stint with India’s team. Jain called the role fulfilling and recalled that Anil Kumble’s 2002 jaw injury, treated by Andrew Leipus…"
-        },
-        {
-          "title": "NBA icon LeBron James vows to play golf for life after hitting first hole-in-one",
-          "link": "https://timesofindia.indiatimes.com/sports/golf/top-stories/basketball-legend-lebron-james-declares-he-is-a-golfer-for-the-rest-of-my-life-after-hitting-his-first-career-hole-in-one/articleshow/136900747.cms",
-          "date": "20 Dec 2026",
-          "summary": "Philadelphia 76ers forward LeBron James revealed that even his professional golfer friends were left asking how he managed to hit his first hole-in-one. The 41-year-old aced the par-3 fifth hole at Isleworth Golf and Country Club in Florida while playing along…"
-        },
-        {
-          "title": "'Kicks, punches &amp; death threats': Retired Army man assaulted at shop over fish freshness check",
-          "link": "https://timesofindia.indiatimes.com/city/lucknow/kicks-punches-and-death-threats-retired-army-man-assaulted-at-lucknow-shop-over-fish-freshness-check/articleshow/136898744.cms",
-          "date": "20 Dec 2026",
-          "summary": "A retired Army man was allegedly assaulted after checking fish freshness at a shop in Lucknow. The incident occurred on December 3 at Fish Galaxy in the Alambagh-Nahariya area, according to police. The complaint says the shopkeeper abused Ram, then his son and…"
-        },
-        {
-          "title": "Ghaziabad BEL retiree wins 10-year fight over Rs 63 monthly pension shortfall",
-          "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-retired-bel-employee-fights-10-year-legal-battle-over-rs-63-monthly-pension-shortfall-consumer-commission-orders-bel-and-sbi-life-to-pay-arrears-with-6-annual-interest/articleshow/136898233.cms",
-          "date": "20 Dec 2026",
-          "summary": "Jagdish Kumar Ken challenged a Rs 63 monthly pension shortfall after retiring from Bharat Electronics. The Ghaziabad consumer commission ordered Bharat Electronics and SBI Life to pay arrears with interest. It restored his monthly pension to Rs 1,864 and award…"
-        },
-        {
-          "title": "4 Pakistanis killed after attack in Iran's Sistan &amp; Balochistan province, 2 injured",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
-          "date": "20 Dec 2026",
-          "summary": "Four Pakistani nationals were killed and two others were injured in an attack in Iran's Sistan and Balochistan province. Pakistan's ministry condemned the attack, but did not name perpetrators or explain how it occurred. Pakistan's diplomatic mission contacted…"
         }
       ]
     },
@@ -1152,6 +1152,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records",
+          "link": "https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "20 Dec 2026",
+          "summary": "Deadline shares news about the director of Dune: Part Three : As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there's…"
+        },
+        {
+          "title": "US Congress Renews Warrantless Wiretap Law - For Six Months",
+          "link": "https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "20 Dec 2026",
+          "summary": "It's the U.S. law that allows wiretaps without a warrant for surveilling foreign targets. It \"technically\" lapsed in June, reports Politico, but the program continued \"under a court certification\" that lasts through March of 2027. Today America's Senators appr…"
+        },
+        {
           "title": "Iran and Iraq Ban 'Grand Theft Auto VI'. More Arab Countries Also Considering Bans",
           "link": "https://games.slashdot.org/story/26/12/20/177244/iran-and-iraq-ban-grand-theft-auto-vi-more-arab-countries-also-considering-bans?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "20 Dec 2026",
@@ -1228,18 +1240,6 @@
           "link": "https://it.slashdot.org/story/26/12/19/0141245/microsoft-joins-linux-foundations-post-quantum-cryptography-alliance-speeds-its-own-transition-to-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "19 Dec 2026",
           "summary": "\"In 2025, Microsoft said it aimed to ensure Windows, Office and other products were quantum-safe enabled by 2033,\" remembers CNBC. \"In June of this year, the company said it was accelerating the deadline to 2029.\" But now Microsoft \"is pushing up its goal to s…"
-        },
-        {
-          "title": "China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks",
-          "link": "https://entertainment.slashdot.org/story/26/12/19/0016236/china-cancels-dune-part-three-preview-screenings-over-costume-designers-remarks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "19 Dec 2026",
-          "summary": "While Dune: Part Three opened Friday, Chinese film regulators \"have abruptly canceled a series of special preview screenings...\" writes The Hollywood Reporter, \"throwing the film's Dec. 31 theatrical release in the country into doubt...\" According to several s…"
-        },
-        {
-          "title": "Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline",
-          "link": "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "19 Dec 2026",
-          "summary": "In August Amazon projected it would make 1 million drone deliveries in nearly 500 cities by the end of 2026, CNBC reported: Most Prime Air packages arrive in about 60 minutes, but the company says it has completed some drone deliveries in as little as a few mi…"
         }
       ]
     },
@@ -1569,184 +1569,184 @@
       "ok": true,
       "items": [
         {
-          "title": "guardvid added to PyPI",
-          "link": "https://pypi.org/project/guardvid/",
+          "title": "simularity added to PyPI",
+          "link": "https://pypi.org/project/simularity/",
           "date": "20 Dec 2026",
-          "summary": "GuardVid for Python and Django: viewing passes, uploads, students and webhooks."
+          "summary": "Schwarzschild and Kerr photon tracing, checkerboard rendering and high-precision reference solvers"
         },
         {
-          "title": "pyhrev214 added to PyPI",
-          "link": "https://pypi.org/project/pyhrev214/",
+          "title": "dex-connector-meta-whatsapp-business added to PyPI",
+          "link": "https://pypi.org/project/dex-connector-meta-whatsapp-business/",
           "date": "20 Dec 2026",
-          "summary": "None"
+          "summary": "WhatsApp Business connector for Dex Flows"
         },
         {
-          "title": "continuous-assurance added to PyPI",
-          "link": "https://pypi.org/project/continuous-assurance/",
+          "title": "pryscraper added to PyPI",
+          "link": "https://pypi.org/project/pryscraper/",
           "date": "20 Dec 2026",
-          "summary": "Build, explore, and validate source-backed software design graphs with Design Graph."
+          "summary": "Alias for pryscraper-mcp — Pry, the self-hosted web scraping and browser automation MCP"
         },
         {
-          "title": "mycelr-hyphae added to PyPI",
-          "link": "https://pypi.org/project/mycelr-hyphae/",
+          "title": "enmorph added to PyPI",
+          "link": "https://pypi.org/project/enmorph/",
           "date": "20 Dec 2026",
-          "summary": "Mycelr open-source Hyphae protocol (coming soon)"
+          "summary": "Fast English morphological analyzer written in Rust with a Python API"
         },
         {
-          "title": "parapluie added to PyPI",
-          "link": "https://pypi.org/project/parapluie/",
+          "title": "cython-lsp added to PyPI",
+          "link": "https://pypi.org/project/cython-lsp/",
           "date": "20 Dec 2026",
-          "summary": "A stim circuit wrapper with registers"
+          "summary": "A language server for Cython, built on Cython's own parser"
         },
         {
-          "title": "cito-golf added to PyPI",
-          "link": "https://pypi.org/project/cito-golf/",
+          "title": "yeny-native added to PyPI",
+          "link": "https://pypi.org/project/yeny-native/",
           "date": "20 Dec 2026",
-          "summary": "Typed Cito Golf API client for live scoring, tournaments, rankings, strokes gained and odds"
+          "summary": "Optional native Rust accelerators for Yeny."
         },
         {
-          "title": "chotu-tts added to PyPI",
-          "link": "https://pypi.org/project/chotu-tts/",
+          "title": "yampdf added to PyPI",
+          "link": "https://pypi.org/project/yampdf/",
           "date": "20 Dec 2026",
-          "summary": "Chotu-TTS v0.3: small, fast, streaming text-to-speech (ONNX + PyTorch)."
+          "summary": "YamPdf Python binding (pre-alpha, contract v0): functional PDF generation from HTML/CSS over the native worker binary. Stdlib only; Python >=3.8; no downloads on import."
         },
         {
-          "title": "mcp-for-qgis added to PyPI",
-          "link": "https://pypi.org/project/mcp-for-qgis/",
+          "title": "taskbeast added to PyPI",
+          "link": "https://pypi.org/project/taskbeast/",
           "date": "20 Dec 2026",
-          "summary": "MCP for QGIS: MCP server that lets AI agents do real GIS work in QGIS."
+          "summary": "Lightweight asynchronous Redis task queue with delayed execution, retries, and optional payload encryption"
         },
         {
-          "title": "mcp-for-qgis-protocol added to PyPI",
-          "link": "https://pypi.org/project/mcp-for-qgis-protocol/",
+          "title": "ordecomp added to PyPI",
+          "link": "https://pypi.org/project/ordecomp/",
           "date": "20 Dec 2026",
-          "summary": "MCP for QGIS Host Protocol and tool-definition SDK (stdlib only)."
+          "summary": "Bound the nonadditive share of the predictable signal in tabular (and QSAR) regression from held-out predictions."
         },
         {
-          "title": "pg-explorer-mcp added to PyPI",
-          "link": "https://pypi.org/project/pg-explorer-mcp/",
+          "title": "cra-clock added to PyPI",
+          "link": "https://pypi.org/project/cra-clock/",
           "date": "20 Dec 2026",
-          "summary": "Read-only PostgreSQL MCP server for GigaCode CLI and other agents, with no runtime dependencies"
+          "summary": "Open-source case management for EU Cyber Resilience Act Article 14 reporting: deadlines, report drafts and evidence."
         },
         {
-          "title": "wheel-visualizer-mcp added to PyPI",
-          "link": "https://pypi.org/project/wheel-visualizer-mcp/",
+          "title": "zensical-m16t added to PyPI",
+          "link": "https://pypi.org/project/zensical-m16t/",
           "date": "20 Dec 2026",
-          "summary": "Try a wheel on a car photo or catalog vehicle with Wheel Size Visualizer"
+          "summary": "Zensical / Python-Markdown extension for m16t traceability anchors, references, section headings, table-kind badges, and terminology."
         },
         {
-          "title": "orvex-ai added to PyPI",
-          "link": "https://pypi.org/project/orvex-ai/",
+          "title": "commontraces added to PyPI",
+          "link": "https://pypi.org/project/commontraces/",
           "date": "20 Dec 2026",
-          "summary": "Orvex — Zero-Copy C++20 Tensor Compiler, Causal FlashAttention & Training Runtime"
+          "summary": "Clean your coding-agent sessions on your own machine and share them on commontraces.org."
         },
         {
-          "title": "swarmauri_evaluator_composite added to PyPI",
-          "link": "https://pypi.org/project/swarmauri-evaluator-composite/",
+          "title": "m16t-core added to PyPI",
+          "link": "https://pypi.org/project/m16t-core/",
           "date": "20 Dec 2026",
-          "summary": "Compose evidence-backed evaluations and compare verified capabilities across revisions."
+          "summary": "Python bindings for the m16t Rust traceability core."
         },
         {
-          "title": "fhl added to PyPI",
-          "link": "https://pypi.org/project/fhl/",
+          "title": "rag2g added to PyPI",
+          "link": "https://pypi.org/project/rag2g/",
           "date": "20 Dec 2026",
-          "summary": "FreeHand-Lite: a TUI-only clone of FreeHand, an agent harness that leaves the decisions to the model."
+          "summary": "Graph RAG for your files that runs in 2 GB of RAM: CPU only, no LLM, no GPU. French, English, Arabic. Web UI, HTTP API and MCP server."
         },
         {
-          "title": "serverit added to PyPI",
-          "link": "https://pypi.org/project/serverit/",
+          "title": "structdesignpy added to PyPI",
+          "link": "https://pypi.org/project/structdesignpy/",
           "date": "20 Dec 2026",
-          "summary": "Server anything."
+          "summary": "StructDesignPy ambient structural analysis for building frames"
         },
         {
-          "title": "mycelr added to PyPI",
-          "link": "https://pypi.org/project/mycelr/",
+          "title": "hostwolf-cli added to PyPI",
+          "link": "https://pypi.org/project/hostwolf-cli/",
           "date": "20 Dec 2026",
-          "summary": "Mycelr open-source libraries (coming soon)"
+          "summary": "The Hostwolf command-line tool: deploy apps, follow logs and manage databases, volumes and servers from your terminal."
         },
         {
-          "title": "cad2surf added to PyPI",
-          "link": "https://pypi.org/project/cad2surf/",
+          "title": "pydenstat added to PyPI",
+          "link": "https://pypi.org/project/pydenstat/",
           "date": "20 Dec 2026",
-          "summary": "Converts CAD files into surfaces for HyperCloudCore"
+          "summary": "Python driver for the DenStat potentiostat/galvanostat"
         },
         {
-          "title": "rattlex added to PyPI",
-          "link": "https://pypi.org/project/rattlex/",
+          "title": "xmd-engine added to PyPI",
+          "link": "https://pypi.org/project/xmd-engine/",
           "date": "20 Dec 2026",
-          "summary": "Check local prerequisites for the Rattle compiler"
+          "summary": "The XMD headless GPU engine (xmd-cli) for the xmd Python package"
         },
         {
-          "title": "betterprivacy-sdk added to PyPI",
-          "link": "https://pypi.org/project/betterprivacy-sdk/",
+          "title": "boopp added to PyPI",
+          "link": "https://pypi.org/project/boopp/",
           "date": "20 Dec 2026",
-          "summary": "Python client for BetterPrivacy and self-hosted Tarnkappe"
+          "summary": "Thin Python wrapper around the boopp desktop notifier binary."
         },
         {
-          "title": "hdesign added to PyPI",
-          "link": "https://pypi.org/project/hdesign/",
+          "title": "llm-healthcheck added to PyPI",
+          "link": "https://pypi.org/project/llm-healthcheck/",
           "date": "20 Dec 2026",
-          "summary": "Minimalist Design System (Dark-first + Light mode) for Python, FastAPI, Flask, Jinja2 and HTMX."
+          "summary": "Health checks that read the answer: detect wrong models, degraded answers and silent failures in self-hosted LLM services."
         },
         {
-          "title": "uni-plat-kit added to PyPI",
-          "link": "https://pypi.org/project/uni-plat-kit/",
+          "title": "oxxring-elastomer-mcp added to PyPI",
+          "link": "https://pypi.org/project/oxxring-elastomer-mcp/",
           "date": "20 Dec 2026",
-          "summary": "Universal Platform Kit CLI: host utilities for build machines (move busy folders onto their own APFS volume with fseventsd logging off, and more)."
+          "summary": "Zero-dependency O-ring elastomer chemical compatibility, ASTM D395 compression-set benchmark, thermal groove-lock calculator & MCP stdio server (584 compounds, 7,736 pairings)."
         },
         {
-          "title": "fanowl added to PyPI",
-          "link": "https://pypi.org/project/fanowl/",
+          "title": "memsketch added to PyPI",
+          "link": "https://pypi.org/project/memsketch/",
           "date": "20 Dec 2026",
-          "summary": "Python SDK for the FanOwl API: public social media data (TikTok, YouTube, Instagram and more), transcripts and ad libraries."
+          "summary": "Draw a memory-safety bug as a picture a maintainer can read."
         },
         {
-          "title": "pdfcog added to PyPI",
-          "link": "https://pypi.org/project/pdfcog/",
+          "title": "pxr-usd-skel-dev added to PyPI",
+          "link": "https://pypi.org/project/pxr-usd-skel-dev/",
           "date": "20 Dec 2026",
-          "summary": "PDFCog API client with LangChain and LlamaIndex tools: invoices to JSON with a totals check, PDF conversion, OCR and 51 PDF operations."
+          "summary": "C++ headers and CMake config for developing with pxr-usd-skel"
         },
         {
-          "title": "unitedstats added to PyPI",
-          "link": "https://pypi.org/project/unitedstats/",
+          "title": "sonar-integrity added to PyPI",
+          "link": "https://pypi.org/project/sonar-integrity/",
           "date": "20 Dec 2026",
-          "summary": "UnitedStats is under development; no MCP server is included yet."
+          "summary": "Exact first-return sensitivity and replay diagnostics for imaging sonar"
         },
         {
-          "title": "uni-plat-kit-testing added to PyPI",
-          "link": "https://pypi.org/project/uni-plat-kit-testing/",
+          "title": "nastwin added to PyPI",
+          "link": "https://pypi.org/project/nastwin/",
           "date": "20 Dec 2026",
-          "summary": "pytest plugin for platform-aware host tools: platform/OS/arch/tool/root markers, folder conventions and fakes for root, sudo, platform and subprocesses."
+          "summary": "Software replica of the FPGA Neuromorphic Auditory Sensor (NAS / OpenNAS)"
         },
         {
-          "title": "uni-plat-kit-core added to PyPI",
-          "link": "https://pypi.org/project/uni-plat-kit-core/",
+          "title": "consequence-boundary-audit added to PyPI",
+          "link": "https://pypi.org/project/consequence-boundary-audit/",
           "date": "20 Dec 2026",
-          "summary": "Stdlib-only building blocks for host tools: platform detection, a sudo privilege model and a dry-run step runner."
+          "summary": "Can your agent still act after permission is withdrawn? Validate a Consequential Reachability case file (frozen situation, permission graph, revocation events, actions, pre-run oracle) and recompute the revocation delta, including transitive revocation, locall…"
         },
         {
-          "title": "saml-glovebox added to PyPI",
-          "link": "https://pypi.org/project/saml-glovebox/",
+          "title": "totie added to PyPI",
+          "link": "https://pypi.org/project/totie/",
           "date": "20 Dec 2026",
-          "summary": "Typed Python client for the saml-glovebox executable: SAML 2.0 for service providers and identity providers"
+          "summary": "Sync remote files (HTTPS or Git) into a repository, pinned and verified by totie.lock."
         },
         {
-          "title": "codeai added to PyPI",
-          "link": "https://pypi.org/project/codeai/",
+          "title": "openspec-py added to PyPI",
+          "link": "https://pypi.org/project/openspec-py/",
           "date": "20 Dec 2026",
-          "summary": "AI lab practicals: search (BFS, DFS, A*, Greedy), agents, logic, Bayes and Q-learning"
+          "summary": "Lean Python implementation of the OpenSpec CLI for spec-driven development"
         },
         {
-          "title": "routingscience added to PyPI",
-          "link": "https://pypi.org/project/routingscience/",
+          "title": "arc-toolkit added to PyPI",
+          "link": "https://pypi.org/project/arc-toolkit/",
           "date": "20 Dec 2026",
-          "summary": "Placeholder: the Routing Science Python SDK is not yet released"
+          "summary": "The ARC package family in one install: arc-integrations, arc-failure-hook, arc-values, arc-examiner, and the GitHub Actions spend-guard checker, pulled as real dependencies, with a CLI that reports the installed family and its versions."
         },
         {
-          "title": "everyinfra-cli added to PyPI",
-          "link": "https://pypi.org/project/everyinfra-cli/",
+          "title": "serpent-langchain added to PyPI",
+          "link": "https://pypi.org/project/serpent-langchain/",
           "date": "20 Dec 2026",
-          "summary": "Cloud-native zero-dependency CLI for 126+ platforms (954 structured data APIs), 9 per-platform video transcripts & 17 web search tools — zero Chrome, zero cookies, zero account bans."
+          "summary": "Serpent SERP API tools for LangChain"
         }
       ]
     }
