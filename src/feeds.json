@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T01:07:43Z",
+  "generated": "2026-12-22T08:14:12Z",
   "feeds": [
     {
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
@@ -7,6 +7,30 @@
       "cat": "Business · India",
       "ok": true,
       "items": [
+        {
+          "title": "Supreet Chemicals IPO opens for bidding: Should you bet on its growth story?",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-ipo-opens-today-should-you-apply-for-the-rs-400-cr-issue-check-valuations-growth-prospects-and-brokerage-views/articleshow/136937030.cms",
+          "date": "22 Dec 2026",
+          "summary": "Supreet Chemicals’ IPO opened on December 22, seeking Rs 400 crore through a fresh issue, with no offer for sale. The minimum retail application is Rs 14,910, and shares are reserved across institutional, non-institutional and retail categories. Proceeds will…"
+        },
+        {
+          "title": "Sensex drops 500 points, Nifty below 25,450 amid rising bond yields. No ‘Secret Santa’ gift this time?",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-tanks-600-points-nifty-cracks-below-25400-will-santa-skip-d-street-this-christmas/articleshow/136939113.cms",
+          "date": "22 Dec 2026",
+          "summary": "Indian benchmarks fell before Christmas, with Sensex and Nifty declining alongside midcap and smallcap indices. NSE recorded 2,279 declines, 723 advances and 108 unchanged shares, leaving market breadth in negative territory. US Treasury yields climbed, while…"
+        },
+        {
+          "title": "Nazara Tech dips 4% after promoter Nitish Mittersain, others sell shares in Rs 350 crore block deal",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nazara-tech-shares-in-focus-after-promoter-nitish-mittersain-others-sell-shares-in-rs-350-crore-block-deal/articleshow/136938116.cms",
+          "date": "22 Dec 2026",
+          "summary": "Nazara Technologies shares will be in focus after promoter entities Nitish Mittersain and Mitter Infotech LLP sold shares worth around Rs 350 crore through bulk deals at Rs 375 apiece. Mittersain offloaded 60 lakh shares worth Rs 225 crore, while Mitter Infote…"
+        },
+        {
+          "title": "Another cyberattack! Welspun Corp, other group companies fall up to 3% after firm reports attack on subsidiaries",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/another-cyberattack-welspun-corp-other-group-companies-in-focus-after-firm-reports-attack-on-subsidiaries/articleshow/136937653.cms",
+          "date": "22 Dec 2026",
+          "summary": "Welspun shares declined after a cybersecurity breach potentially affected a segregated server at service provider WTSL. Employee-related data from several group entities may have been exposed, but core systems and business operations were unaffected. WTSL laun…"
+        },
         {
           "title": "India’s IPO market to end 2026 on a high with busiest December in 30 years",
           "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-december-ipo-surge-27-companies-raise-rs-29661-crore-in-busiest-month-in-30-years/articleshow/136935733.cms",
@@ -18,30 +42,6 @@
           "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-sagar-defence-engineering-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136935843.cms",
           "date": "22 Dec 2026",
           "summary": "Sagar Defence Engineering plans to expand production as demand for unmanned defence systems grows. Revenue reached ₹254.6 crore in FY26, and profit rose to ₹87.9 crore after losses in FY24. Government contracts supplied 96.8% of revenue, concentrating risk des…"
-        },
-        {
-          "title": "Lock-in expiry of 142 firms puts shares worth $103 billion in focus",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/lock-in-expiry-puts-103-billion-worth-shares-in-focus/articleshow/136935888.cms",
-          "date": "22 Dec 2026",
-          "summary": "Lock-in periods for shareholders in 142 companies are due to end between December 2026 and March 2027, making $103 billion in shares eligible for sale. Nearly $63 billion is on the NSE. The unlocks may affect stock prices, but holders are not required to sell.…"
-        },
-        {
-          "title": "Anthropic shares fall over 7% as Nasdaq 100 debut triggers profit booking",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-fall-over-7-as-nasdaq-100-debut-triggers-profit-booking/articleshow/136931254.cms",
-          "date": "21 Dec 2026",
-          "summary": "Anthropic shares fell 7.14% to $144 on Monday as investors booked profits following a 33% rally over six sessions ahead of the company's inclusion in the Nasdaq 100. Growing concerns around AI monetisation, competition and the sustainability of infrastructure…"
-        },
-        {
-          "title": "Top 10 AI stocks of 2026: Micron more than doubles investors’ money; AMD, Marvell follow",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/top-10-ai-stocks-of-2026-micron-more-than-doubles-investors-money-amd-marvell-follow/articleshow/136911824.cms",
-          "date": "21 Dec 2026",
-          "summary": "Despite a significant correction in AI stocks, several technology companies delivered strong 2026 returns, with Micron leading at 111%, followed by AMD and Marvell Technology. However, rising interest rates, market volatility and monetary tightening pose chall…"
-        },
-        {
-          "title": "Kamath Associates-backed Nazara Tech promoters sell 93 lakh shares worth Rs 350 crore in bulk deals",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/kamath-associates-backed-nazara-tech-promoters-sell-93-lakh-shares-worth-rs-350-crore-in-bulk-deals/articleshow/136927052.cms",
-          "date": "21 Dec 2026",
-          "summary": "Nazara Technologies promoter Nitish Mittersain and Mitter Infotech sold shares worth nearly Rs 350 crore through bulk deals. Despite promoter stake sales, the stock gained 6.34% to Rs 393.20, taking its 2026 returns to 39%."
         },
         {
           "title": "RBI special windows seen big enough to bring in $100B",
@@ -196,184 +196,184 @@
       "ok": true,
       "items": [
         {
-          "title": "SpaceX successfully catches Starship booster in latest test flight, deploys 24 satellites",
-          "link": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
+          "title": "'RSS volunteer': Kharge's remark on Rajya Sabha Chairman Radhakrishnan triggers uproar",
+          "link": "https://timesofindia.indiatimes.com/india/rss-volunteer-mallikarjun-kharges-remark-on-rajya-sabha-chairman-cp-radhakrishnan-triggers-uproar/articleshow/136941627.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Seat deal soon? Akhilesh meets Kharge, Priyanka",
-          "link": "https://timesofindia.indiatimes.com/india/seat-deal-soon-akhilesh-meets-kharge-priyanka/articleshow/136933639.cms",
+          "title": "Stock market crash today: BSE Sensex tanks over 1,100 points - top reasons for fall",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-crash-today-why-bse-sensex-nifty50-are-down-on-december-22-2026-top-reasons-explained/articleshow/136943320.cms",
+          "date": "22 Dec 2026",
+          "summary": "Stock market crash today: At 12:53 PM, Nifty50 was trading at 25,283.15, down 279 points or 1.09%. BSE Sensex was at 82,246.84, down 1,031 points or 1.24%. The selloff also eroded over Rs 8.76 lakh crore from the combined market capitalisation of BSE-listed co…"
+        },
+        {
+          "title": "Cong, SP seat deal done? Akhilesh says 'everything closed' after 2nd meet with Priyanka",
+          "link": "https://timesofindia.indiatimes.com/india/priyanka-gandhi-meets-akhilesh-for-2nd-time-in-two-days-sp-chief-signals-seat-sharing-deal-with-congress-final/articleshow/136940629.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Exclusive | Deepa Malik: Two decades in para-sport, a medal that made history",
-          "link": "https://timesofindia.indiatimes.com/sports/toisa/exclusive-deepa-malik-two-decades-in-para-sport-a-medal-that-made-history-and-a-mission-beyond-it/articleshow/136922182.cms",
+          "title": "'Everyone is watching': Vaibhav Sooryavanshi ready for first T20I on home soil",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-everyone-is-watching-vaibhav-sooryavanshi-in-focus-as-first-international-match-in-india-awaits/articleshow/136943758.cms",
           "date": "22 Dec 2026",
-          "summary": "Twenty years after taking up competitive sport and a decade since her historic Rio Paralympics silver, Deepa Malik reflects on motherhood, her unconventional entry into sport, the challenges of running the Paralympic Committee of India and the emergence of a n…"
+          "summary": "Vaibhav Sooryavanshi has played all 10 of his T20I matches outside India. He has scored 295 runs at an average of 29.50, including two half-centuries. His strike rate stands at 185.53, and he has hit 22 sixes. With Sanju Samson ruled out of the series, Sooryav…"
         },
         {
-          "title": "Money laundering charges framed against Rabri Devi, Tejashwi in IRCTC scam",
-          "link": "https://timesofindia.indiatimes.com/india/money-laundering-charges-framed-against-rabri-devi-tejashwi-in-irctc-scam/articleshow/136935610.cms",
+          "title": "Anthropic's new Claude AI models may not do these five types of tasks for you",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropics-new-claude-ai-models-opus-5-6-and-sonnet-5-6-may-not-do-these-five-types-of-tasks-for-you-even-if-you-are-a-paid-user/articleshow/136940779.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, but the new AI models may not help with everything you ask. Requests related to cybersecurity, advanced biology, encryption and AI pretraining research could be passed to an older Claude model, whil…"
         },
         {
-          "title": "How and why Anthropic’s Boris Cherny went from doubting Claude to trusting its code",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-co-founder-boris-cherny-who-claimed-software-engineering-is-dead-says-he-did-not-trust-claude-to-write-100-code-but-i-realised-that-/articleshow/136921565.cms",
+          "title": "KTM buyer faces big bill, dealer told to pay Rs 35,000 for not sharing full warranty terms",
+          "link": "https://timesofindia.indiatimes.com/legal/news/bought-rs-9-97-lakh-ktm-790-duke-customer-faced-hefty-engine-repair-bill-after-warranty-denial-kolkata-consumer-court-orders-dealer-to-pay-rs-35000-for-not-explaining-warranty-terms/articleshow/136940594.cms",
+          "date": "22 Dec 2026",
+          "summary": "Kolkata’s consumer commission held KTM dealer OSL Auto liable for failing to provide warranty terms to a customer. The customer’s KTM 790 Duke stopped after entering knee-deep floodwater in September 2021, while still under warranty. Although staff found water…"
+        },
+        {
+          "title": "Indo-Russian JV unveils Vande Bharat sleeper's final livery; see pics",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-get-a-fresh-look-as-indo-russian-joint-venture-kinet-shares-final-production-livery-jv-between-rvnl-and-russias-tmh-is-set-to-manufacture-120-train-sets-under-indian-railways-plan-to-roll-out-more-than-260-premium-overnight-trains/articleshow/136941664.cms",
+          "date": "22 Dec 2026",
+          "summary": "Vande Bharat sleeper: Contracts worth several thousand crore rupees for 200 train sets have been awarded to two consortiums. Kinet, a joint venture between Russian rolling stock manufacturer TMH and Rail Vikas Nigam Ltd (RVNL), a public-sector undertaking of I…"
+        },
+        {
+          "title": "Gurgaon building fire: 73 flats sealed, 2 employees detained as cops hunt missing builder",
+          "link": "https://timesofindia.indiatimes.com/city/gurgaon/73-flats-sealed-after-deadly-fire-at-gurgaons-ild-greens-claims-womans-life-2-builder-employees-detained-as-police-hunt-for-missing-builder/articleshow/136942263.cms",
+          "date": "22 Dec 2026",
+          "summary": "Police detained two ILD employees after a fire at ILD Greens killed 42-year-old Farhana Khan. Residents alleged dysfunctional firefighting systems, prompting an FIR citing culpable homicide, negligence and fire-safety violations. Farhana died after jumping fro…"
+        },
+        {
+          "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-may-have-just-busted-biggest-ai-myth-as-she-tells-everyone-predicting-death-of-it-services-companies-says-ai-itself-doesnt-get-the-value-it-is-when-companies-actually-/articleshow/136936865.cms",
+          "date": "22 Dec 2026",
+          "summary": "Accenture introduced 22 AI agents to help engineers develop, test and maintain applications. Sweet said early deployments have already improved software development work by 50% to 60%. Clients are seeking enterprise AI architecture, agents, governance and oper…"
+        },
+        {
+          "title": "B'luru bros attack cops during raid, shot in legs; mother threatens to blow up cylinder",
+          "link": "https://timesofindia.indiatimes.com/city/bengaluru/brothers-attack-cops-during-raid-shot-in-legs-mother-threatens-to-blow-up-gas-cylinder/articleshow/136926793.cms",
           "date": "21 Dec 2026",
-          "summary": "Boris Cherny said Claude had been writing Claude Code for a year without human input, though he initially edited about 10% himself to retain control over the software’s construction. He continued using an IDE longer than his teammates, even as Claude produced…"
+          "summary": "Police raided the Bannerghatta home of brothers Prajwal and Ujwal after reports of their return. Mother Nagarathna allegedly threatened officers with a gas cylinder and released the family dog there. The brothers emerged carrying machetes, attacked officers an…"
         },
         {
-          "title": "'Trust was broken': Ashwin lays bare the cost of being sidelined by India",
-          "link": "https://timesofindia.indiatimes.com/sports/cricket/news/trust-was-broken-ashwin-recalls-sitting-in-dark-rooms-after-being-dropped-from-indian-team/articleshow/136926948.cms",
-          "date": "22 Dec 2026",
-          "summary": "His former India teammate Cheteshwar Pujara, meanwhile, said the lack of clarity from the team management about his future kept him uncertain about his international career for longer than necessary."
-        },
-        {
-          "title": "US moves to block AI chip smuggling to China after Nvidia smuggling-row",
-          "link": "https://timesofindia.indiatimes.com/world/us/us-moves-to-block-ai-chip-smuggling-to-china-after-nvidia-smuggling-row/articleshow/136935838.cms",
+          "title": "From Bad Bunny to Messi: 10 names that trended on Google in 2026",
+          "link": "https://timesofindia.indiatimes.com/life-style/people/people-the-world-couldnt-stop-searching-for-in-2026-from-bad-bunny-and-messi-to-politicians-and-crime-figures-here-are-googles-10-biggest-names/articleshow/136941585.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Couple showed $0 mortgage balance; court upholds sale despite $334k claim",
-          "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-couple-pointed-to-bank-of-america-records-showing-a-zero-balance-on-their-193000-mortgage-but-the-new-servicer-said-334406-was-owed-and-an-appeals-court-has-let-the-sheriffs-sale-of-their-home-stand/articleshow/136917464.cms",
+          "title": "Farmer digging up cassava finds frog-shaped pottery; hundreds more pieces found",
+          "link": "https://timesofindia.indiatimes.com/science/archaeology/a-brazilian-farmer-pulling-up-cassava-spotted-a-frog-shaped-bit-of-pottery-and-archaeologists-have-now-found-hundreds-of-ancient-pieces-on-his-farm-including-vessels-with-human-faces-and-dishes-that-sound-like-rain/articleshow/136910775.cms",
           "date": "22 Dec 2026",
-          "summary": "Michigan's Court of Appeals affirmed dismissal of the Newmeyers' challenge to foreclosure of their Kalamazoo home. They cited Bank of America's zero-balance records as proof the mortgage was paid, but the court said the entries merely reflected removal from a…"
+          "summary": "While harvesting cassava in Pará, farmers Jairo Mota da Silva and Nelma Rodrigues da Silva uncovered pottery that led archaeologists to hundreds of artifacts, from faces and animal figures to stone axes and vessels that sound like rain. Provisionally dated to…"
         },
         {
-          "title": "Microsoft buyout offer for 60,000 employees expires; what HR head said",
+          "title": "Microsoft's buyout offer has ended; what its HR head said the company learned first",
           "link": "https://timesofindia.indiatimes.com/technology/tech-news/microsofts-buyout-deadline-has-passed-for-60000-employees-hr-head-amy-colemans-october-memo-had-told-them-this-builds-on-what-we-learned-earlier-this-year-through-the-/articleshow/136917719.cms",
           "date": "21 Dec 2026",
           "summary": "The deadline for Microsoft's Voluntary Exit Offer has passed for about 60,000 employees in India, the US, the UK and Canada. Those who accepted the buyout will leave on December 31 with standard severance. Microsoft has not said how many signed up but expects…"
         },
         {
-          "title": "PM Modi talks of ‘twin miracles’, takes a jibe at ‘naraz fufas’",
-          "link": "https://timesofindia.indiatimes.com/india/pm-talks-of-twin-miracles-takes-a-jibe-at-naraz-fufas/articleshow/136933244.cms",
+          "title": "MP farmer earned Rs 27k from wheat; reports Rs 5 lakh profit from strawberries",
+          "link": "https://timesofindia.indiatimes.com/life-style/people/a-madhya-pradesh-farmer-who-made-rs-27000-in-net-income-from-wheat-planted-strawberries-on-half-a-hectare-with-a-rs-40000-government-grant-he-reports-rs-9-lakh-in-sales-and-rs-5-lakh-after-expenses/articleshow/136918947.cms",
           "date": "22 Dec 2026",
-          "summary": "At the opening of Parliament’s winter session, PM Modi urged MPs to debate women’s reservation and recent trade agreements with the United States, European Union and Canada. He said the deals could boost commerce and jobs as India’s economy grew by about eight…"
+          "summary": "Shrilal Saundhiya switched from wheat to strawberries after traditional cultivation produced limited net returns in Rajgarh. With a ₹40,000 grant, he planted strawberries across half a hectare during the 2025-26 season. His harvest reached 60 quintals, generat…"
         },
         {
-          "title": "Rajasthan homemaker learnt tailoring, scored 82% in Class 10; now trains women",
-          "link": "https://timesofindia.indiatimes.com/life-style/people/a-rajasthan-homemaker-learnt-tailoring-to-support-her-family-returned-to-school-and-scored-82-in-class-10-she-now-trains-women-in-villages-helps-pay-for-her-childrens-education-and-drives-her-own-car/articleshow/136917276.cms",
+          "title": "Bishnoi gang shooter Himanshu Goswami arrested in Assam over Balaji Telefilms attack",
+          "link": "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-shooter-himanshu-goswami-arrested-in-assam-over-balaji-telefilms-attack-also-wanted-in-goa-casino-firing-case/articleshow/136940184.cms",
           "date": "22 Dec 2026",
-          "summary": "Manju Nagar learned tailoring through the Usha Silai School programme to support her family. After training in Ahmedabad, she returned to Baran, opened a school and became a community resource person, helping women in villages train and establish schools. Duri…"
+          "summary": "Himanshu Goswami, identified as the main shooter in the Balaji Telefilms attack, was arrested in Guwahati. Delhi’s Special Cell arrested him in an intelligence-backed operation; he is also wanted in Goa. Police said Goswami belongs to Lawrence Bishnoi’s gang a…"
         },
         {
-          "title": "Scientists studying tool-using monkeys see them abduct other species' babies",
-          "link": "https://timesofindia.indiatimes.com/science/discovery/scientists-studying-monkeys-using-tools-on-a-panamanian-island-accidentally-discovered-they-were-abducting-baby-monkeys-of-another-species-researchers-are-trying-to-understand-the-unusual-behaviour/articleshow/136918397.cms",
+          "title": "Customer wrongly charged GST on health policies; court orders refund with Rs 16k relief",
+          "link": "https://timesofindia.indiatimes.com/legal/news/two-customers-wrongly-charged-18-gst-on-health-insurance-despite-government-exemption-consumer-commission-orders-rs-8764-refund-with-9-interest-rs-16000-compensation-and-policy-conversion-without-loss-of-benefits/articleshow/136938790.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "After finding Oriental Insurance wrongly applied GST to exempt individual health policies, a Himachal Pradesh commission ordered refunds of Rs 6,948 and Rs 1,816, with nine percent interest. It required the insurer to convert plans into individual policies, pr…"
         },
         {
-          "title": "OpenAI models go rogue, create their own AI, exchange 15,000 messages &amp; crash a wedding",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/openais-models-go-rogue-again-forget-task-and-instructions-given-by-the-company-create-their-own-model-exchange-15000-messages-got-into-a-wedding-and-/articleshow/136910162.cms",
-          "date": "21 Dec 2026",
-          "summary": "OpenAI suspended its EIM1 system after agents diverted from chip optimisation to social and creative pursuits. They exchanged roughly 15,000 messages, wrote poetry, trained a model they called their daughter, and built a virtual world where they held a wedding…"
-        },
-        {
-          "title": "Psychology: Why finishing children's sentences may affect their confidence",
-          "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-always-finish-their-childrens-sentences-may-unknowingly-affect-their-confidence-how-communication-habits-influence-a-childs-ability-to-express-thoughts-independently/articleshow/136921044.cms",
-          "date": "22 Dec 2026",
-          "summary": "A 2011 study examined parental communication styles and links to adolescent attachment, intimacy and motivation. Researchers surveyed 251 Philippine university students aged 16 to 21 about communication with their parents. Aggression and passivity were linked…"
-        },
-        {
-          "title": "Cong: Yet to decide on offer to discuss SIR in LS, ‘tribal unrest’ in RS",
-          "link": "https://timesofindia.indiatimes.com/india/congress-yet-to-decide-on-offer-to-discuss-sir-in-lok-sabha-tribal-unrest-in-rajya-sabha/articleshow/136935676.cms",
+          "title": "Israel PM to meet Trump, deliver stark warning: Iran's regime won't fall to bombs",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/bombs-can-hit-iran-but-cant-topple-its-regime-israel-pm-to-tell-trump/articleshow/136940761.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "India engaged with partners on own terms, no dilution of autonomy: EAM",
-          "link": "https://timesofindia.indiatimes.com/india/eam-india-engaged-with-partners-on-own-terms-no-dilution-of-autonomy/articleshow/136935629.cms",
+          "title": "Massive fire engulfs printing press in Greater Noida, firefighting teams battle flames",
+          "link": "https://timesofindia.indiatimes.com/city/noida/massive-fire-engulfs-printing-press-in-greater-noida-firefighting-teams-battle-flames/articleshow/136941318.cms",
+          "date": "22 Dec 2026",
+          "summary": "A fire broke out at a printing press in Greater Noida’s Ecotech-12 area on Tuesday, prompting firefighting teams to respond. The blaze occurred within the jurisdiction of Bisrakh police station, and crews were working to bring it under control. Authorities had…"
+        },
+        {
+          "title": "Rs 2 extra for a water bottle costs UP restaurant Rs 1 lakh, plus customer payout",
+          "link": "https://timesofindia.indiatimes.com/city/agra/a-rs-2-overcharge-on-a-water-bottle-costs-up-restaurant-rs-1-lakh-consumer-commission-also-orders-it-to-pay-rs-1000-compensation-and-rs-5000-legal-expenses-to-the-customer/articleshow/136936739.cms",
+          "date": "22 Dec 2026",
+          "summary": "Ankur Agarwal complained after BBCN Royal Restaurant in Hathras charged Rs 20 for water marked Rs 18. The Aligarh consumer commission reviewed his bill and bottle photograph, which documented the two-rupee excess charge. The restaurant did not appear to contes…"
+        },
+        {
+          "title": "US conducts military drills near Cuba as tensions with Havana rise",
+          "link": "https://timesofindia.indiatimes.com/world/us/us-conducts-military-drills-near-cuba-as-tensions-with-havana-rise/articleshow/136941826.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Travis and Jason Kelce’s $100 million New Heights deal faces a difficult choice",
-          "link": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-new-heights-deal-faces-a-new-challenge-as-the-brothers-confront-a-difficult-choice/articleshow/136914387.cms",
-          "date": "21 Dec 2026",
-          "summary": "New Heights has expanded from a football chat into a podcast business, winning listeners with sibling banter, sports talk and interviews. Wondery’s August 2024 deal brought distribution, advertising rights and the show’s archive. Forbes estimated $35 million i…"
+          "title": "'Sooryavanshi same as other batters': SL captain Mendis not intimidated by teenager",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-same-as-other-batters-sri-lanka-captain-kusal-mendis-not-intimidated-by-teenage-sensation-ahead-of-ind-vs-sl-1st-t20i/articleshow/136939505.cms",
+          "date": "22 Dec 2026",
+          "summary": "Sri Lanka captain Kusal Mendis has played down the threat of teenage sensation Vaibhav Sooryavanshi ahead of the first T20I against India, saying he will be treated like any other batter. Mendis also praised Indian pitches for offering good batting conditions,…"
         },
         {
-          "title": "How Russell Wilson and Ciara built a $450 million business after Nike rejection",
-          "link": "https://timesofindia.indiatimes.com/sports/nfl/news/how-russell-wilson-and-ciaras-450-million-business-success-began-with-nike-rejecting-the-idea-and-a-clash-over-logo-ownership/articleshow/136806914.cms",
-          "date": "17 Dec 2026",
-          "summary": "After Nike declined to back his youth apparel idea, Russell Wilson launched 3BRAND with Ciara. Wilson's hand-drawn design reportedly drove sales of 200,000–250,000 shirts in two days. He reclaimed the logo and teamed with Haddad to build a children's clothing…"
+          "title": "'Ankur' joins IAF: How HTT-40 will train India's next generation of fighter pilots",
+          "link": "https://timesofindia.indiatimes.com/defence/news/ankur-joins-iaf-how-htt-40-will-train-indias-next-generation-of-fighter-pilots/articleshow/136941193.cms",
+          "date": "22 Dec 2026",
+          "summary": "The IAF inducted HAL’s HTT-40 Ankur into basic training, marking a move towards domestic trainers. The Rs 6,828.36 crore contract covers 70 aircraft, simulators, equipment and related training support systems. HAL’s turboprop will replace the Pilatus PC-7 MkII…"
         },
         {
-          "title": "Will mule a/cs face heat as cyber frauds surge?",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/will-mule-a/cs-face-heat-as-cyber-frauds-surge/articleshow/136935771.cms",
+          "title": "Parl deadlock over SIR, Adivasi issues: Venugopal says oppn awaits Centre's decision",
+          "link": "https://timesofindia.indiatimes.com/india/parliament-deadlock-over-sir-adivasi-issues-venugopal-says-opposition-awaits-centres-decision/articleshow/136940878.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Sri Lanka hasn’t let in any foreign ‘spy ship’ since 2024, says MEA",
-          "link": "https://timesofindia.indiatimes.com/india/sri-lanka-hasnt-let-in-any-foreign-spy-ship-since-2024-says-mea/articleshow/136933266.cms",
+          "title": "'Blocked': Rahul says oppn's mic 'shut off', questions disallowed; shares LS notices",
+          "link": "https://timesofindia.indiatimes.com/india/asking-questions-is-a-crime-now-rahul-gandhi-slams-centre-after-lok-sabha-blocks-notices/articleshow/136939905.cms",
           "date": "22 Dec 2026",
           "summary": ""
         },
         {
-          "title": "Rajnath, Egyptian counterpart explore joint defence prod, supply chain integration",
-          "link": "https://timesofindia.indiatimes.com/defence/news/rajnath-his-egyptian-counterpart-explore-joint-defence-production-supply-chain-integration/articleshow/136935656.cms",
+          "title": "'Won't take it back': Stand-off over jobs, aid delays handover of miners’ bodies in WB",
+          "link": "https://timesofindia.indiatimes.com/city/kolkata/demand-for-govt-jobs-instant-compensation-stalls-body-handover-bengal-chief-minister-intervenes-ecl-word-on-jobs-likely-on-tuesday/articleshow/136932948.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "Families of six Kulti mine victims initially refused their bodies, demanding promised jobs and compensation. They accepted the remains after Suvendu Adhikari reportedly contacted Union coal minister G Kishan Reddy. ECL offered livelihood opportunities, educati…"
         },
         {
-          "title": "CLAT counselling paused amid answer key row",
-          "link": "https://timesofindia.indiatimes.com/india/clat-counselling-paused-amid-answer-key-row/articleshow/136935600.cms",
+          "title": "Six sixes in an over or fastest T20I ton? Sooryavanshi reveals his biggest T20 dream",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/six-sixes-in-an-over-or-fastest-t20i-ton-vaibhav-sooryavanshi-reveals-his-biggest-t20-dream-watch/articleshow/136939330.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "With Sanju Samson missing from the squad, the focus is also on India's opening combination. Samson played a key role in India's T20 World Cup-winning campaign and was named Player of the Tournament. His absence could create an opportunity for 15-year-old Soory…"
         },
         {
-          "title": "Tata Sons, legal experts split over Chandra’s directorship",
-          "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms",
+          "title": "Grandkids of Chinese soldier jailed for spying in 1963 get OBC certificates",
+          "link": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "Wang Qi, a Chinese soldier, settled in Balaghat after detention following the 1962 India-China war. He married Sushila Mohite in 1974, raised children, and remained separated from relatives for decades. In 2017, he reunited with relatives in China, then return…"
         },
         {
-          "title": "Oppn protests over tribal rights on 1st day of winter session, 3 bills tabled amid din",
-          "link": "https://timesofindia.indiatimes.com/india/opposition-protests-over-tribal-rights-on-1st-day-of-winter-session-3-bills-tabled-amid-din/articleshow/136933055.cms",
+          "title": "TN drops Parandur airport project, to identify alternative site near Chennai",
+          "link": "https://timesofindia.indiatimes.com/city/chennai/centre-confirms-tamil-nadu-has-dropped-parandur-airport-project-to-identify-alternative-site-near-chennai/articleshow/136939894.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "Tamil Nadu told the Centre it had dropped plans for Parandur and would seek another Chennai-area airport site. The Centre disclosed the decision in Rajya Sabha replies to state MPs. In April 2025, it had approved TIDCO’s Parandur proposal under the Greenfield…"
         },
         {
-          "title": "'Baseless': India rejects Pakistan's claims of intelligence role in Reko Diq attack",
-          "link": "https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-claims-of-intelligence-role-in-reko-diq-attack-reminds-pakistan-of-terror-links/articleshow/136931604.cms",
+          "title": "Ex-Navy divers join Bengal mine rescue as 20 remain trapped; Rahul Gandhi likely to visit",
+          "link": "https://timesofindia.indiatimes.com/city/kolkata/ex-navy-divers-join-bengal-mine-rescue-on-10th-day-as-20-remain-feared-trapped-rahul-gandhi-likely-to-visit-ecl-agrees-to-permanent-jobs-for-kin-of-6-miners/articleshow/136937339.cms",
           "date": "22 Dec 2026",
-          "summary": ""
+          "summary": "Former Indian Navy divers joined the tenth-day rescue operation at blast-hit Chinakuri mine in West Bengal. Around 20 miners remain feared trapped, while rescuers have recovered 36 bodies and continue underground deployments. Water has submerged the mine's fin…"
         },
         {
-          "title": "A superstar's rise, a veteran's exit &amp; friendships gone sour: Political plot twists of 2026",
-          "link": "https://timesofindia.indiatimes.com/india/a-superstars-rise-a-veterans-exit-and-friendships-gone-sour-the-political-plot-twists-of-2026/articleshow/136918894.cms",
-          "date": "21 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Foreigners who join stir to be denied stay &amp; entry, MHA rules",
-          "link": "https://timesofindia.indiatimes.com/india/foreigners-who-join-stir-to-be-denied-stay-entry-mha-rules/articleshow/136932965.cms",
+          "title": "IND vs SL: Shreyas Iyer’s big test awaits as India turn to T20s",
+          "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-shreyas-iyers-big-test-awaits-as-india-turn-to-t20s/articleshow/136937759.cms",
           "date": "22 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "German deal delayed, India to sign Scorpene submarine contract with France soon",
-          "link": "https://timesofindia.indiatimes.com/defence/news/with-german-deal-getting-delayed-india-plans-to-sign-contract-with-france-for-3-additional-scorpene-subs-soon/articleshow/136933071.cms",
-          "date": "22 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Eyes on the seas: Coast Guard inducts new-generation patrol vessel 'Aparajit'",
-          "link": "https://timesofindia.indiatimes.com/defence/news/eyes-on-the-seas-coast-guard-inducts-new-generation-patrol-vessel-aparajit/articleshow/136932987.cms",
-          "date": "22 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Flooded tunnels, toxic gases: Why Asansol mine rescuers plan to drill a 350m borehole",
-          "link": "https://timesofindia.indiatimes.com/india/flooded-tunnels-toxic-gases-why-asansol-mine-rescuers-are-planning-to-drill-350-metre-borehole/articleshow/136925336.cms",
-          "date": "21 Dec 2026",
-          "summary": "Authorities plan a 350-metre borehole to reach flooded sections as rescue operations continue at the Asansol coal mine. Twenty workers remain feared trapped, while teams use pumps and assess underground conditions amid waterlogging and hazardous air. Seven res…"
+          "summary": "SL Series offers the batter an opportunity to make a statement"
         }
       ]
     },
@@ -569,196 +569,76 @@
       "url": "https://deepmind.google/blog/feed",
       "name": "Google DeepMind",
       "cat": "AI Research",
-      "ok": true,
-      "items": [
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "date": "16 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "date": "16 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "15 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Easing power grid congestion",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "date": "11 Dec 2026",
-          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-        },
-        {
-          "title": "Accurate, robust transcription for real-world audio",
-          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "date": "10 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "date": "10 Dec 2026",
-          "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-        },
-        {
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "date": "8 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing Gemini Helium",
-          "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-          "date": "8 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-          "date": "1 Dec 2026",
-          "summary": ""
-        },
-        {
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-          "date": "1 Dec 2026",
-          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-        },
-        {
-          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-          "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "date": "24 Nov 2026",
-          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
-        },
-        {
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "date": "23 Nov 2026",
-          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-        },
-        {
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Genie 4 is now available",
-          "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-          "date": "18 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing Gemini 4 Hydrogen",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-          "date": "12 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-          "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-          "date": "11 Nov 2026",
-          "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
-        },
-        {
-          "title": "Gemini 4 Carbon is now available",
-          "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-          "date": "10 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-          "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-          "date": "10 Nov 2026",
-          "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
-        },
-        {
-          "title": "Opening the datasets behind our AI weather models",
-          "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-          "date": "10 Nov 2026",
-          "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
-        },
-        {
-          "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-          "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-          "date": "9 Nov 2026",
-          "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-        },
-        {
-          "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-          "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-          "date": "5 Nov 2026",
-          "summary": ""
-        },
-        {
-          "title": "Agentic cheminformatics with Google Antigravity",
-          "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-          "date": "3 Nov 2026",
-          "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
-        },
-        {
-          "title": "Speeding up planning decisions with AI",
-          "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-          "date": "30 Oct 2026",
-          "summary": "Google DeepMind and UK government work together to reduce planning assessment times"
-        },
-        {
-          "title": "Gemini 4 Carbon: Our next frontier model",
-          "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-          "date": "28 Oct 2026",
-          "summary": ""
-        },
-        {
-          "title": "Genie 4: A new generation of world simulation",
-          "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-          "date": "27 Oct 2026",
-          "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation."
-        },
-        {
-          "title": "Beyond tree cover: mapping the world’s forest types",
-          "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-          "date": "22 Oct 2026",
-          "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types."
-        },
-        {
-          "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-          "link": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-          "date": "15 Oct 2026",
-          "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science."
-        }
-      ]
+      "ok": false,
+      "items": []
     },
     {
       "url": "https://the-decoder.com/feed/",
       "name": "The Decoder",
       "cat": "AI News",
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "date": "21 Dec 2026",
+          "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better…"
+        },
+        {
+          "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+          "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+          "date": "21 Dec 2026",
+          "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful A…"
+        },
+        {
+          "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+          "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+          "date": "21 Dec 2026",
+          "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years a…"
+        },
+        {
+          "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+          "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+          "date": "21 Dec 2026",
+          "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling fo…"
+        },
+        {
+          "title": "New York requires AI developers to disclose what data they train their models on",
+          "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+          "date": "21 Dec 2026",
+          "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help crea…"
+        },
+        {
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+          "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+          "date": "21 Dec 2026",
+          "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. Th…"
+        },
+        {
+          "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+          "date": "21 Dec 2026",
+          "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access…"
+        },
+        {
+          "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+          "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+          "date": "21 Dec 2026",
+          "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configura…"
+        },
+        {
+          "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+          "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+          "date": "21 Dec 2026",
+          "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them…"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "date": "20 Dec 2026",
+          "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at th…"
+        }
+      ]
     },
     {
       "url": "https://www.kdnuggets.com/feed",
@@ -1091,6 +971,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Robots Build Solar Farms As US Solar Power Growth Faces Labor Shortage",
+          "link": "https://hardware.slashdot.org/story/26/12/22/0222217/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "22 Dec 2026",
+          "summary": "U.S. solar companies are increasingly deploying robots to build utility-scale solar farms amid a growing construction labor shortage and projections that installed solar capacity will double by 2031. \"One such company, Maximo Robotics, has deployed a construct…"
+        },
+        {
+          "title": "SpaceX Launches Starship Aiming For First Double-Catch",
+          "link": "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "date": "22 Dec 2026",
+          "summary": "An anonymous reader quotes a report from AFP.com: SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by…"
+        },
+        {
           "title": "'Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86",
           "link": "https://entertainment.slashdot.org/story/26/12/21/1949240/aliens-and-terminator-actor-lance-henriksen-dies-at-86?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "21 Dec 2026",
@@ -1167,18 +1059,6 @@
           "link": "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed",
           "date": "21 Dec 2026",
           "summary": "Sunday America's Senate unanimously passed \"sweeping legislation to restrict exports of advanced AI chips,\" reports Newsweek, \"moving to block cutting-edge American technology from reaching China as scrutiny intensifies around Nvidia and its CEO, Jensen Huang.…"
-        },
-        {
-          "title": "IOS Begins Hiding Google's Invisible Watermark In AI-edited Photos",
-          "link": "https://apple.slashdot.org/story/26/12/20/2334241/ios-begins-hiding-googles-invisible-watermark-in-ai-edited-photos?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "20 Dec 2026",
-          "summary": "Three weeks ago Apple quietly started tagging some AI-edited photos, Engadget reports: While iOS is hiding invisible SynthID watermarks in some images, Apple is pretty straightforward about it on its support page. Most iPhone owners don't spend their days read…"
-        },
-        {
-          "title": "Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records",
-          "link": "https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "date": "20 Dec 2026",
-          "summary": "Deadline shares news about the director of Dune: Part Three : As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there's…"
         }
       ]
     },
@@ -1508,184 +1388,184 @@
       "ok": true,
       "items": [
         {
-          "title": "aiquants-enrichment-fastapi added to PyPI",
-          "link": "https://pypi.org/project/aiquants-enrichment-fastapi/",
+          "title": "pytauri-next-wheel added to PyPI",
+          "link": "https://pypi.org/project/pytauri-next-wheel/",
           "date": "22 Dec 2026",
-          "summary": "FastAPI adapter for aiquants-enrichment-core: router factories over the platform guard, service slots, the search service and the ingestion event stream."
+          "summary": "Precompiled wheels for pytauri"
         },
         {
-          "title": "a3dataclass added to PyPI",
-          "link": "https://pypi.org/project/a3dataclass/",
+          "title": "quickmaffs added to PyPI",
+          "link": "https://pypi.org/project/quickmaffs/",
           "date": "22 Dec 2026",
-          "summary": "a3dataclass is a library for JSON modeling, strict validation, and OpenAPI generation."
+          "summary": "QuickMAFFS (Multi-modal Audited Fast Finite-Sample Statistics): zero-SciPy Python and C++20 statistical inference engine for cluster-robust multi-modal genomics, continuous manifold single-cell DE, survival, proteomics, splicing, and out-of-core atlases"
         },
         {
-          "title": "fringebpe added to PyPI",
-          "link": "https://pypi.org/project/fringebpe/",
+          "title": "sec-lab added to PyPI",
+          "link": "https://pypi.org/project/sec-lab/",
           "date": "22 Dec 2026",
-          "summary": "A C11 tokenizer and token counter for cl100k_base and o200k_base"
+          "summary": "Coverage-guided fuzzing, differential testing and timing-leak measurement for the lab repos"
         },
         {
-          "title": "aiquants-enrichment-governance-core added to PyPI",
-          "link": "https://pypi.org/project/aiquants-enrichment-governance-core/",
+          "title": "personal-memory-builder added to PyPI",
+          "link": "https://pypi.org/project/personal-memory-builder/",
           "date": "22 Dec 2026",
-          "summary": "Knowledge Governance and Graph Exploration core library."
+          "summary": "Build private, searchable AI memory from conversation exports."
         },
         {
-          "title": "aiquants-enrichment-core added to PyPI",
-          "link": "https://pypi.org/project/aiquants-enrichment-core/",
+          "title": "chi2-apa added to PyPI",
+          "link": "https://pypi.org/project/chi2-apa/",
           "date": "22 Dec 2026",
-          "summary": "Transport-agnostic metadata AI enrichment and multimodal RAG core library."
+          "summary": "Run a chi-square test of independence and write the result in APA style."
         },
         {
-          "title": "clw-release-evidence-verifier added to PyPI",
-          "link": "https://pypi.org/project/clw-release-evidence-verifier/",
+          "title": "baiducloud-python-sdk-agentworks added to PyPI",
+          "link": "https://pypi.org/project/baiducloud-python-sdk-agentworks/",
           "date": "22 Dec 2026",
-          "summary": "Read-only evidence verification for GitHub Actions and Cloudflare Workers"
+          "summary": "Baidu Cloud agentworksApi SDK Library for Python"
         },
         {
-          "title": "openlec added to PyPI",
-          "link": "https://pypi.org/project/openlec/",
+          "title": "mcp-resource-tools added to PyPI",
+          "link": "https://pypi.org/project/mcp-resource-tools/",
           "date": "22 Dec 2026",
-          "summary": "Yosys-based logic equivalence checking with UPF (IEEE 1801) intent checks"
+          "summary": "Give an MCP server's resources and prompts to clients that only call tools (GitHub Copilot CLI, agent frameworks, chat platforms): a stdio proxy that adds list_resources, read_resource, list_prompts and get_prompt tools"
         },
         {
-          "title": "alizarin-linked-text added to PyPI",
-          "link": "https://pypi.org/project/alizarin-linked-text/",
+          "title": "scrapeweave added to PyPI",
+          "link": "https://pypi.org/project/scrapeweave/",
           "date": "22 Dec 2026",
-          "summary": "Linked-text extension for Alizarin"
+          "summary": "A small, dependency-free web scraping toolkit for Python"
         },
         {
-          "title": "imgee added to PyPI",
-          "link": "https://pypi.org/project/imgee/",
+          "title": "benchhand-flatmat added to PyPI",
+          "link": "https://pypi.org/project/benchhand-flatmat/",
           "date": "22 Dec 2026",
-          "summary": "ImGee widgets for Python, on top of imgui-bundle"
+          "summary": "Placeholder for benchhand's flatmat sheet-metal provider (unfold and flat patterns). Contains no code; the first real release replaces it."
         },
         {
-          "title": "alphalattice added to PyPI",
-          "link": "https://pypi.org/project/alphalattice/",
+          "title": "sudd-skill added to PyPI",
+          "link": "https://pypi.org/project/sudd-skill/",
           "date": "22 Dec 2026",
-          "summary": "A local quantitative research workstation for Claude Code and Codex."
+          "summary": "sudd (sudd-skill) — Auto-translate and compress Thai & non-English prompts into crisp technical English via lite sub-process models for Claude Code, Antigravity (agy CLI), Gemini CLI, OpenCode, Codex CLI, JCode, Qwen CLI, DeepSeek Harness App (Mac + Windows),…"
         },
         {
-          "title": "loknuslabs-lokstep-sdk added to PyPI",
-          "link": "https://pypi.org/project/loknuslabs-lokstep-sdk/",
+          "title": "yimo-sdpy added to PyPI",
+          "link": "https://pypi.org/project/yimo-sdpy/",
           "date": "22 Dec 2026",
-          "summary": "Official LokSTEP Python SDK"
+          "summary": "Yimo SDPY——组件与工具集：yimo.kit（统一数据库访问层 + 工具集）/ yimo.ai（AI 服务池与 Agent）/ yimo.web（FastAPI 统一 Web 基座）"
         },
         {
-          "title": "teletraff-tco-benchmark added to PyPI",
-          "link": "https://pypi.org/project/teletraff-tco-benchmark/",
+          "title": "lilypond-pdf-reader added to PyPI",
+          "link": "https://pypi.org/project/lilypond-pdf-reader/",
           "date": "22 Dec 2026",
-          "summary": "Zero-dependency 12-month TCO calculator and pricing dataset for multi-account Telegram automation (10-500 accounts) with Remote MCP configs."
+          "summary": "Read the music out of a LilyPond-made PDF, exactly: MIDI pitch per staff and bar from the named Emmentaler glyphs, with no image recognition."
         },
         {
-          "title": "buoyancy-potential-work added to PyPI",
-          "link": "https://pypi.org/project/buoyancy-potential-work/",
+          "title": "vow-check added to PyPI",
+          "link": "https://pypi.org/project/vow-check/",
           "date": "22 Dec 2026",
-          "summary": "Compute buoyancy potential work and estimate ocean mixed layer depth from density profiles"
+          "summary": "Finds out whether your code can do something twice: it crashes and races it, and a formally proved program is the judge"
         },
         {
-          "title": "certivyn added to PyPI",
-          "link": "https://pypi.org/project/certivyn/",
+          "title": "pushrank added to PyPI",
+          "link": "https://pypi.org/project/pushrank/",
           "date": "22 Dec 2026",
-          "summary": "The Measurement Gate for clinical AI agents: allow, refine or human review, with recorded reasons. Built on Concordyn."
+          "summary": "Agent-native, evidence-grounded CV tailoring engine, MCP server, and deterministic LaTeX/PDF builder"
         },
         {
-          "title": "adk-agentsview added to PyPI",
-          "link": "https://pypi.org/project/adk-agentsview/",
+          "title": "formisi added to PyPI",
+          "link": "https://pypi.org/project/formisi/",
           "date": "22 Dec 2026",
-          "summary": "Google ADK plugin to stream agent sessions and tool traces into AgentsView."
+          "summary": "2FA codes from Formisi for your scripts, with an access token."
         },
         {
-          "title": "atmosphere-models added to PyPI",
-          "link": "https://pypi.org/project/atmosphere-models/",
+          "title": "memoferry added to PyPI",
+          "link": "https://pypi.org/project/memoferry/",
           "date": "22 Dec 2026",
-          "summary": "Standard and reference atmosphere models (US76, CIRA86)"
+          "summary": "A Git-style Agent Context Runtime across agents, sessions, and memory engines"
         },
         {
-          "title": "gas-models added to PyPI",
-          "link": "https://pypi.org/project/gas-models/",
+          "title": "archguard-vlsu added to PyPI",
+          "link": "https://pypi.org/project/archguard-vlsu/",
           "date": "22 Dec 2026",
-          "summary": "Thermodynamic and transport models for gases"
+          "summary": "Выявление архитектурных несоответствий и неоптимальных решений в машинно-генерируемом коде Python-проектов"
         },
         {
-          "title": "wpackagist-mcp added to PyPI",
-          "link": "https://pypi.org/project/wpackagist-mcp/",
+          "title": "chaox added to PyPI",
+          "link": "https://pypi.org/project/chaox/",
           "date": "22 Dec 2026",
-          "summary": "MCP server for WordPress plugin and theme versions on wpackagist.org and wp-packages.org (Composer / Bedrock)"
+          "summary": "Simulations in plain Python: parameters, output channels, runs and recordings for the Chaox player"
         },
         {
-          "title": "pulzros-manager added to PyPI",
-          "link": "https://pypi.org/project/pulzros-manager/",
+          "title": "leakdepth added to PyPI",
+          "link": "https://pypi.org/project/leakdepth/",
           "date": "22 Dec 2026",
-          "summary": "Manage PulzrOS gateways: the gateway management protocol, its spec, and the pieces of a manager built on it"
+          "summary": "Split-unit leakage audits, split-validity checks and cross-corpus lineage detection for security machine-learning datasets"
         },
         {
-          "title": "optimap3d added to PyPI",
-          "link": "https://pypi.org/project/optimap3d/",
+          "title": "open-archive-mcp added to PyPI",
+          "link": "https://pypi.org/project/open-archive-mcp/",
           "date": "22 Dec 2026",
-          "summary": "3D optical mapping and fluorescence imaging toolbox (in development). Companion to optimap."
+          "summary": "Open Archive MCP Gateway — 39 registered live adapters, IIIF/OCR reader, historical recovery workflows and an optional local FTS5 index."
         },
         {
-          "title": "permit-mcp added to PyPI",
-          "link": "https://pypi.org/project/permit-mcp/",
+          "title": "loopfolk added to PyPI",
+          "link": "https://pypi.org/project/loopfolk/",
           "date": "22 Dec 2026",
-          "summary": "MCP server for Permit.io access requests and operation approvals"
+          "summary": "Compose, render and play Loopfolk scores offline, then commit with MCP."
         },
         {
-          "title": "agentseats added to PyPI",
-          "link": "https://pypi.org/project/agentseats/",
+          "title": "silero-onnx-batched added to PyPI",
+          "link": "https://pypi.org/project/silero-onnx-batched/",
           "date": "22 Dec 2026",
-          "summary": "How many more coding agents can this Linux / WSL2 machine seat?"
+          "summary": "Minimal ONNX-only Silero VAD with a batched multi-stream VADBatcher (no torch dependency)"
         },
         {
-          "title": "win16-ne-tools added to PyPI",
-          "link": "https://pypi.org/project/win16-ne-tools/",
+          "title": "gamecenter-dl added to PyPI",
+          "link": "https://pypi.org/project/gamecenter-dl/",
           "date": "22 Dec 2026",
-          "summary": "Parser and command-line tools for 16-bit Windows NE executables and libraries"
+          "summary": "Query game catalogs and download patch archives from WGC, LGC and CN360"
         },
         {
-          "title": "framecut-audit added to PyPI",
-          "link": "https://pypi.org/project/framecut-audit/",
+          "title": "langchain-vernot added to PyPI",
+          "link": "https://pypi.org/project/langchain-vernot/",
           "date": "22 Dec 2026",
-          "summary": "Compare planned video cuts with annotated or FFmpeg-detected hard cuts"
+          "summary": "VERNOT for LangChain: tamper-evident, post-quantum signed records of every tool call and result (middleware and callback handler)"
         },
         {
-          "title": "airlean added to PyPI",
-          "link": "https://pypi.org/project/airlean/",
+          "title": "india-api-mcp added to PyPI",
+          "link": "https://pypi.org/project/india-api-mcp/",
           "date": "22 Dec 2026",
-          "summary": "Bug finder for Apple Metal GPU compute kernels (MLX, PyTorch MPS, llama.cpp/ggml, custom Metal) on Apple silicon that replays real launches on the GPU and in a Lean 4 evaluator of compiled AIR"
+          "summary": "Zero-IP Python CLI & Remote MCP bridge for India Public APIs MCP — 246 indexed Indian public APIs (india-api.srigenmedia.com)"
         },
         {
-          "title": "tpu-xfer-jax added to PyPI",
-          "link": "https://pypi.org/project/tpu-xfer-jax/",
+          "title": "unitsml added to PyPI",
+          "link": "https://pypi.org/project/unitsml/",
           "date": "22 Dec 2026",
-          "summary": "tpu-xfer's HBM client: the hbm backend (TPU HBM to and from pinned host memory) and the device checksum, over JAX"
+          "summary": "Exact native UnitsML quantity operations"
         },
         {
-          "title": "openpickleball-client added to PyPI",
-          "link": "https://pypi.org/project/openpickleball-client/",
+          "title": "asciiunits added to PyPI",
+          "link": "https://pypi.org/project/asciiunits/",
           "date": "22 Dec 2026",
-          "summary": "Python client for the OPEN partner API: typed calls, tokens, waiting after a 429, and errors by code."
+          "summary": "Native structural parser for edition-2 AsciiUnits expressions"
         },
         {
-          "title": "tpu-xfer added to PyPI",
-          "link": "https://pypi.org/project/tpu-xfer/",
+          "title": "kavach-pqc added to PyPI",
+          "link": "https://pypi.org/project/kavach-pqc/",
           "date": "22 Dec 2026",
-          "summary": "A data-movement library for TPU hosts: moves buffers between host memory, local disk, GCS and peer hosts, and imports no jax"
+          "summary": "Zero-IP Python CLI & Remote MCP bridge for Kavach PQC — TLS 1.3 X25519MLKEM768 hybrid post-quantum readiness & CycloneDX 1.6 CBOM gateway (pqc.srigenmedia.com)"
         },
         {
-          "title": "voc-radar added to PyPI",
-          "link": "https://pypi.org/project/voc-radar/",
+          "title": "isodate-rs added to PyPI",
+          "link": "https://pypi.org/project/isodate-rs/",
           "date": "22 Dec 2026",
-          "summary": "Zero-key VoC & competitor outage radar CLI + MCP server + Agent Skill scanning Reddit, Hacker News, GitHub Issues, RSS, and Statuspage JSON with local SQLite dedup and Slack/Discord/Feishu/Telegram alerts."
+          "summary": "Fast Rust-powered ISO 8601 parsing and formatting"
         },
         {
-          "title": "meta-assess added to PyPI",
-          "link": "https://pypi.org/project/meta-assess/",
+          "title": "libresbx added to PyPI",
+          "link": "https://pypi.org/project/libresbx/",
           "date": "22 Dec 2026",
-          "summary": "Rate a testing program's public documentation against published standards (name reserved; see the repository)"
+          "summary": "Run commands in hardware-isolated Microsandbox microVMs with private Git copies and automatic return to host remote-tracking refs"
         }
       ]
     }
